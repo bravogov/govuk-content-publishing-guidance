@@ -1,0 +1,17 @@
+{
+  "name": "GOV.UH content and publishing guidance",
+  "short_name": "GOV.UH guidance",
+  "icons": [
+    {
+      "src": "uh/uh-header-crown-approved.png",
+      "type": "image/png",
+      "sizes": "any"
+    },
+    {
+      "src": "uh/gov-uh-site-identity-logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "monochrome"
+    }
+  ]
+}

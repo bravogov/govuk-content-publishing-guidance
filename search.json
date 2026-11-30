@@ -1,0 +1,426 @@
+[  {
+    "title": "About the guidance",
+"description": "How to use GOV.UH content and publishing guidance.",    "url": "/about-the-guidance/"
+  },  {
+    "title": "What's new",
+"description": "Updates to the GOV.UH content and publishing guidance.","section": "About the guidance",    "url": "/about-the-guidance/whats-new/"
+  },  {
+    "title": "Get a content service review",
+"description": "Learn how to get a content review from GDS for a new service.","section": "Get content advice",    "url": "/accounts-support/get-content-advice/get-content-service-review/"
+  },  {
+    "title": "Get help and advice",
+"description": "Ask for support with content design and publishing from GDS and from the cross-government content community on Slack and Basecamp.","section": "Get content advice",    "url": "/accounts-support/get-content-advice/get-help-advice/"
+  },  {
+    "title": "Get content advice",
+"description": "Find out how you can get content advice not covered in the guidance.","section": "Accounts and support",    "url": "/accounts-support/get-content-advice/"
+  },  {
+    "title": "Accounts and support",
+"description": "Access authorised publishing applications and obtain operational support.",    "url": "/accounts-support/"
+  },  {
+    "title": "Ask for limited access to drafts to be changed",
+"description": "Find out how to get limit access in Whitehall publisher changed.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-access-limit-reset/"
+  },  {
+    "title": "Ask for changes to topics",
+"description": "Suggest changes to GOV.UH topics for Whitehall content or request new ones.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-changes-topics/"
+  },  {
+    "title": "Ask for downtime messages",
+"description": "Learn how to request downtime messages on mainstream content directing users to your service.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-downtime-messages/"
+  },  {
+    "title": "Ask for an exemption from GOV.UH",
+"description": "Find out how to get permission to publish government content on a separate website or domain, and how to migrate content if your site is closing.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-exemption/"
+  },  {
+    "title": "Ask for a featured slot on the homepage",
+"description": "How to get your content featured on the GOV.UH homepage.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-featured-slot-homepage/"
+  },  {
+    "title": "Ask for a feedback page",
+"description": "Get a GOV.UH feedback page for your service before a beta assessment.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-feedback-page/"
+  },  {
+    "title": "Ask for history mode to be removed",
+"description": "Ask GDS to turn off history mode on Whitehall content.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-history-mode/"
+  },  {
+    "title": "Ask for a new organisation page",
+"description": "Ask for a new organisation or sub-organisation page for a new organisation, organisation changing name or organisation becoming part of government.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-new-organisation/"
+  },  {
+    "title": "Ask for a short URL",
+"description": "How to request a short URL when creating guidance or running a campaign.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-short-url/"
+  },  {
+    "title": "Ask for related links to be updated or removed",
+"description": "Learn how to request for related links on Whitehall content to be updated or removed.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-update-remove-related-links/"
+  },  {
+    "title": "Ask for updates to GOV.UH content",
+"description": "Find out how to request new or updated mainstream content on GOV.UH.","section": "Make content requests",    "url": "/accounts-support/make-content-requests/ask-updates-content/"
+  },  {
+    "title": "Make content requests",
+"description": "Find out how to ask GDS to add or update content on GOV.UH.","section": "Accounts and support",    "url": "/accounts-support/make-content-requests/"
+  },  {
+    "title": "Make product feature requests",
+"description": "Learn how to ask GDS for new features on apps like Whitehall Publisher or on the GOV.UH website.","section": "Accounts and support",    "url": "/accounts-support/make-product-feature-requests/"
+  },  {
+    "title": "Home",
+"description": "Read the standards for digital content and find out how to use the government’s publishing tools.",    "url": "/"
+  },  {
+    "title": "Manage accounts and training",
+"description": "Learn about getting and managing a publishing account, accessing the different publishing environments and requesting training.","section": "Accounts and support",    "url": "/accounts-support/manage-accounts-training/"
+  },  {
+    "title": "Manage accounts for your organisation",
+"description": "Learn how to view, update, reset, unsuspend and manage permissions for Signon accounts as an organisation admin, so users can access Whitehall Publisher.","section": "Manage accounts and training",    "url": "/accounts-support/manage-accounts-training/manage-accounts-organisation/"
+  },  {
+    "title": "Manage your own account",
+"description": "Learn how to manage your Signon account so you can access Whitehall Publisher, including signing in, 2-step verification (2SV) and password resets.","section": "Manage accounts and training",    "url": "/accounts-support/manage-accounts-training/manage-accounts/"
+  },  {
+    "title": "Production and Integration",
+"description": "The Production publishing environment is for publishing live content to GOV.UH, while Integration is not live, so you can use it for practising or testing content.","section": "Manage accounts and training",    "url": "/accounts-support/manage-accounts-training/production-integration/"
+  },  {
+    "title": "Publishing accounts and permissions",
+"description": "Learn what a Signon account is and about different permissions in Whitehall Publisher, including writer, editor and managing editor permissions.","section": "Manage accounts and training",    "url": "/accounts-support/manage-accounts-training/publishing-accounts-permissions/"
+  },  {
+    "title": "Request training and accounts for your organisation",
+"description": "Request and manage Signon accounts and training for people in your organisation, so they can access Whitehall Publisher.","section": "Manage accounts and training",    "url": "/accounts-support/manage-accounts-training/request-training-accounts-organisation/"
+  },  {
+    "title": "How to raise requests with Platform Office",
+"description": "How GDS support for GOV.UH works, including response times, how to write requests, when tickets are closed, and what to do if you're unhappy with a decision.","section": "Accounts and support",    "url": "/accounts-support/raise-requests/"
+  },  {
+    "title": "Report technical faults",
+"description": "Learn how to tell GDS about a technical issue or error with apps like Whitehall Publisher.","section": "Accounts and support",    "url": "/accounts-support/report-technical-faults/"
+  },  {
+    "title": "Choose an attachment file type and file name",
+"description": "Get help deciding which file types - including HTML, ODT, CVS, PDF or PDF/A - and file names to use for attachments, and follow open standards for documents.","section": "Attachments",    "url": "/formatting-content/attachments/choose-attachment-type-name/"
+  },  {
+    "title": "Attachments",
+"description": "Learn how to add file downloads to content on GOV.UH using Govspeak Markdown code, including inline links and publication boxes.","section": "Formatting content",    "url": "/formatting-content/attachments/"
+  },  {
+    "title": "Prepare attachments",
+"description": "Prepare your attachment and make it accessible before adding it to GOV.UH.","section": "Attachments",    "url": "/formatting-content/attachments/prepare-attachments/"
+  },  {
+    "title": "Prepare form attachments",
+"description": "Create form attachments for GOV.UH that are accessible and work on different devices.","section": "Attachments",    "url": "/formatting-content/attachments/prepare-form-attachments/"
+  },  {
+    "title": "Prepare official documents",
+"description": "Prepare government papers and attachments according to applicable United Hampshire parliamentary procedures.","section": "Attachments",    "url": "/formatting-content/attachments/prepare-official-documents/"
+  },  {
+    "title": "Content blocks",
+"description": "Create and update content blocks with Content Block Manager and add them to GOV.UH content.","section": "Formatting content",    "url": "/formatting-content/content-blocks/"
+  },  {
+    "title": "Images",
+"description": "Learn how to format images to use in GOV.UH content, including using alt text, copyright permissions and Govspeak Markdown.","section": "Formatting content",    "url": "/formatting-content/images/"
+  },  {
+    "title": "Formatting content",
+"description": "Learn how to format text using markdown, and how to format images, videos and attachments.",    "url": "/formatting-content/"
+  },  {
+    "title": "Acronyms",
+"description": "Add abbreviations and initialisms with Govspeak Markdown code so they include accessible alt text.","section": "Text formatting",    "url": "/formatting-content/text-formatting/acronyms/"
+  },  {
+    "title": "Addresses",
+"description": "Add addresses to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/addresses/"
+  },  {
+    "title": "Blockquotes",
+"description": "Add long quotes to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/blockquotes/"
+  },  {
+    "title": "Bold text",
+"description": "Add bold text to content for interface elements.","section": "Text formatting",    "url": "/formatting-content/text-formatting/bold/"
+  },  {
+    "title": "Bullet points",
+"description": "Add bullet points to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/bullets/"
+  },  {
+    "title": "Buttons",
+"description": "Add buttons for service start pages.","section": "Text formatting",    "url": "/formatting-content/text-formatting/buttons/"
+  },  {
+    "title": "Callouts",
+"description": "Add information, example and warning callouts, as well as call to actions for next steps.","section": "Text formatting",    "url": "/formatting-content/text-formatting/callouts/"
+  },  {
+    "title": "Charts",
+"description": "Add bar charts to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/charts/"
+  },  {
+    "title": "Contact details",
+"description": "Add information about how to contact your organisation, such as email addresses and phone numbers.","section": "Text formatting",    "url": "/formatting-content/text-formatting/contacts/"
+  },  {
+    "title": "Footnotes",
+"description": "Add footnotes to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/footnotes/"
+  },  {
+    "title": "Headings",
+"description": "Add headings to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/headings/"
+  },  {
+    "title": "Text formatting",
+"description": "Learn how to format text in GOV.UH content with Govspeak Markdown code.","section": "Formatting content",    "url": "/formatting-content/text-formatting/"
+  },  {
+    "title": "Legislative list",
+"description": "Add complicated bullet point lists to GOV.UH content with Govspeak Markdown code, so you can specify the numbering and include multiple indent levels.","section": "Text formatting",    "url": "/formatting-content/text-formatting/legislative-list/"
+  },  {
+    "title": "Links",
+"description": "Add links to GOV.UH content with Govspeak Markdown code, including email links and anchor links.","section": "Text formatting",    "url": "/formatting-content/text-formatting/links/"
+  },  {
+    "title": "Numbered lists",
+"description": "Add numbered lists to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/numbered-lists/"
+  },  {
+    "title": "Statistic headlines",
+"description": "Highlight important numbers in your content.","section": "Text formatting",    "url": "/formatting-content/text-formatting/statistic-headlines/"
+  },  {
+    "title": "Steps",
+"description": "Set out a sequence of actions for users to follow.","section": "Text formatting",    "url": "/formatting-content/text-formatting/steps/"
+  },  {
+    "title": "Subscript and superscript",
+"description": "If you're writing out chemical names or measurements in GOV.UH content, add subscript and superscript with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/subscript-superscript/"
+  },  {
+    "title": "Tables",
+"description": "Add tables to GOV.UH content with Govspeak Markdown code.","section": "Text formatting",    "url": "/formatting-content/text-formatting/tables/"
+  },  {
+    "title": "Videos",
+"description": "Add videos to GOV.UH content with Govspeak Markdown code and make sure they're accessible, such as by adding captions, transcripts and audio description.","section": "Formatting content",    "url": "/formatting-content/videos/"
+  },  {
+    "title": "Choose a content type",
+"description": "Learn which content types to use for what you're publishing.","section": "Publish, update or retire content",    "url": "/publish-update-retire-content/choose-content-type/"
+  },  {
+    "title": "About our services",
+"description": "Learn when and how to publish 'about our services' pages.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/about-services/"
+  },  {
+    "title": "Accessible documents policy",
+"description": "Learn when and how to publish an accessible documents policy page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/accessible-documents/"
+  },  {
+    "title": "Complaints procedure",
+"description": "Learn when and how to publish a complaints procedure page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/complaints-procedure/"
+  },  {
+    "title": "Equality and diversity",
+"description": "Learn when and how to publish an equality and diversity page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/equality-diversity/"
+  },  {
+    "title": "Corporate information pages",
+"description": "Learn how to publish, update or retire corporate information pages.","section": "Publish, update or retire content",    "url": "/publish-update-retire-content/corporate-information/"
+  },  {
+    "title": "Media enquiries",
+"description": "Learn when and how to publish a media enquiries page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/media-enquiries/"
+  },  {
+    "title": "Our governance and memberships",
+"description": "Learn when and how to publish a governance or membership page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/our-governance-memberships/"
+  },  {
+    "title": "Personal information charter",
+"description": "Learn when and how to publish a personal information charter.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/personal-information-charter/"
+  },  {
+    "title": "Publication scheme",
+"description": "Learn when and how to publish a publication scheme.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/publication-scheme/"
+  },  {
+    "title": "Research at [organisation name]",
+"description": "Learn when and how to publish a research page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/research/"
+  },  {
+    "title": "Statistics at [organisation name]",
+"description": "Learn when and how to publish a statistics corporate information page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/statistics/"
+  },  {
+    "title": "Terms of reference",
+"description": "Learn when and how to publish a terms of reference page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/terms-reference/"
+  },  {
+    "title": "Publish, update or retire content",
+"description": "Learn how to publish content to GOV.UH, change published content or withdraw or unpublish it.",    "url": "/publish-update-retire-content/"
+  },  {
+    "title": "Working for [organisation name]",
+"description": "Learn when and how to publish a working for page.","section": "Corporate information pages",    "url": "/publish-update-retire-content/corporate-information/working-for/"
+  },  {
+    "title": "Group pages",
+"description": "Learn when and how to use group pages, including adding terms of reference, meeting minutes and codes of conduct.","section": "Organisations and people",    "url": "/publish-update-retire-content/organisations-people/groups/"
+  },  {
+    "title": "Organisations and people",
+"description": "Learn how to publish, update or retire content types about government organisations or people.","section": "Publish, update or retire content",    "url": "/publish-update-retire-content/organisations-people/"
+  },  {
+    "title": "Organisation pages",
+"description": "Learn when and how to use organisation pages, including adding featured content and links and bulk retagging when organisations close.","section": "Organisations and people",    "url": "/publish-update-retire-content/organisations-people/organisations/"
+  },  {
+    "title": "People and role pages",
+"description": "Learn when and how to use people and role pages, including during reshuffles for ministers.","section": "Organisations and people",    "url": "/publish-update-retire-content/organisations-people/people-roles/"
+  },  {
+    "title": "Worldwide pages",
+"description": "Learn when to use worldwide pages, including world location news pages, worldwide organisations, and help and services pages.","section": "Organisations and people",    "url": "/publish-update-retire-content/organisations-people/worldwide/"
+  },  {
+    "title": "Find my nearest pages",
+"description": "Learn when and how to use 'Find my nearest' pages for postcode lookups, including using Places Manager.","section": "Other guidance content types",    "url": "/publish-update-retire-content/other-content-types/find-my-nearest/"
+  },  {
+    "title": "Other guidance content types",
+"description": "Learn how to publish, update or retire content types that do not follow the same processes as 'standard' content types.","section": "Publish, update or retire content",    "url": "/publish-update-retire-content/other-content-types/"
+  },  {
+    "title": "Licence pages",
+"description": "Learn when and how to use licence pages, including using Specialist Publisher and Licensify.","section": "Other guidance content types",    "url": "/publish-update-retire-content/other-content-types/licence-pages/"
+  },  {
+    "title": "Local transaction pages",
+"description": "Learn when and how to use local transaction pages for postcode lookups, including using Local Links Manager.","section": "Other guidance content types",    "url": "/publish-update-retire-content/other-content-types/local-transaction/"
+  },  {
+    "title": "Manuals",
+"description": "Learn when and how to use manuals.","section": "Other guidance content types",    "url": "/publish-update-retire-content/other-content-types/manuals/"
+  },  {
+    "title": "Specialist finders",
+"description": "Learn when and how to use specialist finders, including using Specialist Publisher.","section": "Other guidance content types",    "url": "/publish-update-retire-content/other-content-types/specialist-finders/"
+  },  {
+    "title": "Blogs",
+"description": "Learn when and how to publish blogs.","section": "Promotional or social content types",    "url": "/publish-update-retire-content/promotional-social/blogs/"
+  },  {
+    "title": "Campaigns",
+"description": "Learn when and how to publish campaigns.","section": "Promotional or social content types",    "url": "/publish-update-retire-content/promotional-social/campaigns/"
+  },  {
+    "title": "Promotional or social content types",
+"description": "Learn how to publish, update or retire blogs, campaigns or topical events.","section": "Publish, update or retire content",    "url": "/publish-update-retire-content/promotional-social/"
+  },  {
+    "title": "Topical event pages published before 24 April 2026",
+"description": "How to edit old topical event pages, including 'About' pages.","section": "Promotional or social content types",    "url": "/publish-update-retire-content/promotional-social/topical-events-old/"
+  },  {
+    "title": "Topical event pages",
+"description": "Learn when and how to publish topical event pages, including adding featured content.","section": "Promotional or social content types",    "url": "/publish-update-retire-content/promotional-social/topical-events/"
+  },  {
+    "title": "Calls for evidence",
+"description": "Learn when to use the call for evidence content type.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/calls-for-evidence/"
+  },  {
+    "title": "Case studies",
+"description": "Learn when to use the case study content type.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/case-studies/"
+  },  {
+    "title": "Consultations",
+"description": "Learn when to use the consultation content type.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/consultations/"
+  },  {
+    "title": "Detailed guides",
+"description": "Learn when to use the detailed guide content type.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/detailed-guides/"
+  },  {
+    "title": "Document collections",
+"description": "Learn when to use the document collection content type.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/document-collections/"
+  },  {
+    "title": "Fatality notices",
+"description": "Learn when to use the fatality notice content type.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/fatality-notices/"
+  },  {
+    "title": "Standard content types",
+"description": "Learn how to follow the common processes for standard content types such as detailed guides and consultations.","section": "Publish, update or retire content",    "url": "/publish-update-retire-content/standard-content-types/"
+  },  {
+    "title": "News articles",
+"description": "Learn when to use the news article content type, including for government responses, news stories and press releases.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/news-articles/"
+  },  {
+    "title": "Publications",
+"description": "Learn when to use the publication content type, including for corporate reports, FOI releases, forms, guidance, policy papers, research, and transparency data.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/publications/"
+  },  {
+    "title": "Publish standard content types",
+"description": "Learn how to publish and schedule standard content types, including force publishing and email notifications.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/publish-standard/"
+  },  {
+    "title": "Review standard content types",
+"description": "Learn how to review standard content types.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/review-standard/"
+  },  {
+    "title": "Send standard content types for review",
+"description": "Learn how to send standard content types for review, also called 'submit for 2nd eyes'.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/send-standard-review/"
+  },  {
+    "title": "Speeches",
+"description": "Learn when to use the speech content type, including for transcripts, speaking notes and statements to Parliament.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/speeches/"
+  },  {
+    "title": "Statistical data sets",
+"description": "Learn when to use the statistical data set content type.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/statistical-data-sets/"
+  },  {
+    "title": "Statistics",
+"description": "Learn when to use the statistics content type, including for statistics announcements.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/statistics/"
+  },  {
+    "title": "Withdraw or unpublish standard content types",
+"description": "Learn how to withdraw or unpublish standard content types, as well as how to unwithdraw and republish content.","section": "Standard content types",    "url": "/publish-update-retire-content/standard-content-types/withdraw-unpublish-standard/"
+  },  {
+    "title": "General elections",
+"description": "Understand the process for publishing on GOV.UH in the build up to a general election.","section": "Publishing during national events",    "url": "/publishing-national-events/general-elections/"
+  },  {
+    "title": "Publishing during national events",
+"description": "Learn the processes for publishing on GOV.UH during general elections, Bridge events or national emergencies.",    "url": "/publishing-national-events/"
+  },  {
+    "title": "National emergencies",
+"description": "Understand the process for publishing on GOV.UH during a national emergency.","section": "Publishing during national events",    "url": "/publishing-national-events/national-emergencies/"
+  },  {
+    "title": "Royal deaths ('bridges')",
+"description": "Understand the process for publishing on GOV.UH when a member of the royal family has died.","section": "Publishing during national events",    "url": "/publishing-national-events/royal-deaths/"
+  },  {
+    "title": "Find out what terms users are searching for",
+"description": "Use tools to see what search terms are being used on search engines like Google and the internal GOV.UH search.","section": "Find tools and resources for analysing content",    "url": "/writing-to-gov-uh-standards/find-tools-resources/find-out-terms-users-searching/"
+  },  {
+    "title": "Find out how users find your content",
+"description": "Use Google Analytics tools and UTM parameters to show you how many users come to your content from search engines, other GOV.UH pages and social media.","section": "Find tools and resources for analysing content",    "url": "/writing-to-gov-uh-standards/find-tools-resources/find-out-users-find-content/"
+  },  {
+    "title": "Find out how users interact with your content",
+"description": "Use Google Analytics tools to see page views and sessions, next pages, bounce rates, click rates for links and downloads, and feedback comments.","section": "Find tools and resources for analysing content",    "url": "/writing-to-gov-uh-standards/find-tools-resources/find-out-users-interact-content/"
+  },  {
+    "title": "Get help with content design",
+"description": "Find resources for writing content, searching through GOV.UH content and understanding content design approaches.","section": "Find tools and resources for analysing content",    "url": "/writing-to-gov-uh-standards/find-tools-resources/get-help-content-design/"
+  },  {
+    "title": "Find tools and resources for analysing content",
+"description": "Get help with writing and analysing your GOV.UH content.","section": "Writing to GOV.UH standards",    "url": "/writing-to-gov-uh-standards/find-tools-resources/"
+  },  {
+    "title": "If it's a change to an existing policy or scheme",
+"description": "Plan updates to GOV.UH guidance if an existing policy or scheme is about to change.","section": "Help users prepare for change",    "url": "/writing-to-gov-uh-standards/help-users-prepare-change/change-existing-policy-scheme/"
+  },  {
+    "title": "Help users prepare for change",
+"description": "Plan updates to GOV.UH content to reflect an upcoming change to a policy or scheme.","section": "Writing to GOV.UH standards",    "url": "/writing-to-gov-uh-standards/help-users-prepare-change/"
+  },  {
+    "title": "Writing to GOV.UH standards",
+"description": "Design clear, accessible content that meets people's needs.",    "url": "/writing-to-gov-uh-standards/"
+  },  {
+    "title": "If it's a new policy or scheme",
+"description": "Plan updates to GOV.UH guidance if a new policy or scheme is about to come into place.","section": "Help users prepare for change",    "url": "/writing-to-gov-uh-standards/help-users-prepare-change/new-policy-scheme/"
+  },  {
+    "title": "If a new set of users must do an existing thing for the first time",
+"description": "Plan updates to GOV.UH guidance if an existing policy or scheme is about to apply to new users.","section": "Help users prepare for change",    "url": "/writing-to-gov-uh-standards/help-users-prepare-change/new-users-existing-thing/"
+  },  {
+    "title": "If a policy or scheme is being removed or phased out",
+"description": "Plan updates to GOV.UH guidance if an existing policy or scheme is about to end.","section": "Help users prepare for change",    "url": "/writing-to-gov-uh-standards/help-users-prepare-change/policy-scheme-removed/"
+  },  {
+    "title": "Consider translations",
+"description": "Decide whether you need to add a translation of your content, including Welsh language translations, and see which languages are available on GOV.UH.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/consider-translations/"
+  },  {
+    "title": "Follow URL standards",
+"description": "Learn the rules when creating URLs for GOV.UH, including short URLs.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/follow-url-standards/"
+  },  {
+    "title": "Identify user needs",
+"description": "Figure out what your users need from your content, and learn how to write user stories and acceptance criteria.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/identify-user-needs/"
+  },  {
+    "title": "Plan and manage content",
+"description": "Understand how to design user-centred content for GOV.UH.","section": "Writing to GOV.UH standards",    "url": "/writing-to-gov-uh-standards/plan-manage-content/"
+  },  {
+    "title": "Manage existing GOV.UH content",
+"description": "Know what to do when updating outdated or inaccurate information or guidance on GOV.UH, such as doing content audits on Govsearch.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/manage-existing-govuk-content/"
+  },  {
+    "title": "Organise and group GOV.UH content",
+"description": "Put content together based on related topics or tasks, including on browse pages and step by step pages.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/organise-group-govuk-content/"
+  },  {
+    "title": "Plan new GOV.UH content",
+"description": "Learn how to approach creating new information or guidance for GOV.UH, including learning what content is in proposition and how to help users find new content.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/plan-new-govuk-content/"
+  },  {
+    "title": "Retire outdated content",
+"description": "Learn when to withdraw or unpublish content on GOV.UH, and when content goes into history mode.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/retire-content/"
+  },  {
+    "title": "Understand accessibility",
+"description": "Find out how to make your content accessible and learn about the accessibility regulations all GOV.UH content needs to follow.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/understand-accessibility/"
+  },  {
+    "title": "Understand content design",
+"description": "Learn the basics of designing content for GOV.UH.","section": "Plan and manage content",    "url": "/writing-to-gov-uh-standards/plan-manage-content/understand-content-design/"
+  },  {
+    "title": "A to Z style guide",
+"description": "See a list of the style points for all GOV.UH content, including how to spell and format words and phrases.","section": "Style guides",    "tokens": "updates gov uh content publishing guidance see what s new need sign have access whitehall publisher other applications ll get these emails automatically b c d e f g h j k l m n o p q r t u v w x y z top grade levels use symbol word star apostrophe plural level hyphen lower case abbreviations acronyms initialisms first time abbreviation page explain full can then refer by initials only rest example personal independence payment pip becomes always acronym code explanation available hover text stops bbc following they re much better known than wording cctv diy dvla eu gp hm when part organisation name like revenue customs html id mi5 mi6 mot mp nhs paye sorn tv uk url usa vat vpn also file types jpg pdf png qualification ba gcse phd letters used after names kc obe there are technical contexts read style guide more information evidence such search term data that suggests another your users without explaining academies programme academy title referring mossbourne community look entry titles this converters order trust work directly actual otherwise accountancy service provider business area covered money laundering regulations accounts office activation pin upper been changed outgoing correspondence from government gateway until all hard coded instances removed online services pages act parliament using planning compulsory purchase 2004 active voice rather passive will help us write concise clear about language details addresses united hampshire start each address line should town postcode separate lines commas end country before include reasonable chance user writing different note street city international destination needed addressing where possible avoid gendered pronouns he she site often makes direct appeal citizens businesses involved take action contact hmrc phone email pay car tax adoption register national subsequent mentions adviser special advisor advisory correct adjective ages hyphens unless confusion although best way avoids ambiguity class 15 16 year old students took course written aged 4 years over 50s under 18s instead make who included 50 17 agile manifesto principles processes allow list noun verb white whitelist al qa ida qaeda qaida alternative provision american english spelling grammar organise organize modelling modeling fill form out proper nouns 4th mechanized brigade pearl harbor ampersands department logo image company appears companies house animal health antisocial applied general qualifications apprenticeship road hyphenated armed forces arm length body assembly ministers artificial intelligence ai throughout attendance allowance back bacs bankers automated clearing system come widely please bank adding table bullet points lead spaces sort codes 60 70 80 account numbers very long number transfer fee within 5 working days emailing 26 10014069 public trustee banned words baseline one behavioural insights team specific named generic research youth offending bereavement billions billion million 138 phrases people 0 xx amounts less 1 sequence talking above 6 spent august 2024 increase 2 outside again 200 abbreviate blind person block black blacklist blog post article published which board judicial executive dft management bold indicate interface elements explicitly telling select enter done single quote marks non instructional button bottom sparingly too difficult know parts most attention situations emphasise front load sentences headings callouts brackets round something could either singular check document send cover possibility documents square explanatory notes reported speech placeholder thank foreign minister mr smith witnessed signature witness brexit provide historical context dates 31 december 2020 left during transition period january 2021 britain great british citizen nationalities reference nationals their activity tourists farmers them sense legal eligibility criteria with particular type nationality btec diploma steps bullets easier sure running sentence per dashes expand item put whole link phrase semicolon stop last normally complete sometimes necessary add short clarify whether some apply pension scheme examples may believe exhaustive dealt checking conditions actually listing removing consider broader terms capture scenarios creating journey specialist remaining numbered through process formatting links attachments because continuity identifier bic stands previously identification capitalised plan even publication statement church england school cabinet capital gains capitalisation capitals large quite exceptions including departments below civil job mrs dr duke cambridge second mention pope francis rt hon buildings place brand faculties institutes schools groups directorates organisations knowledge innovation group acts bills housing reform bill schemes right buy king awards enterprise committees administration committee header cells tables annual profits books quotes study skills handbook world war caps capitalise never ministry justice paper green command commons budget autumn spring 2016 sections schedules orders director deputy directorate commercial departmental policy themes sustainable communities promoting economic growth local zones ones military conventions ampersand its fine attorney ago co trade dbt culture media sport dcms education dfe energy security net zero desnz environment food rural affairs defra science technology dsit transport pensions dwp social care dhsc commonwealth development fcdo treasury hmt home ho defence mod mhclg moj worker two chair governors chairman chairwoman chairperson spencer tracy gds change changelog log chaps checkbox box chemical biological radiological nuclear cbrn materials chief constable except holder andrew trotter child benefit credit references credits childcare grant childminder childminding children fundraising event census contingencies secretariat servants classwork click don interfaces needs open options progress coalition co2 regular coastguard practice software third party processor resilience voluntary foundation competence wales legislative welfare 2008 conduct rules construction industry cis consultation responses continuous improvement contractions negative many find harder misread opposite say cannot complex conditional ve would operation core standards corporation agents describing cots meaning shelf council councils official reading borough warwick district swanage countries territories territory listed county court represents coursework covid 19 letter coronavirus condition unions critical infrastructure define workers emergency response whose prioritised same essential relation educational keyworker cross curricular learning crown curriculums curricula duty union european cyber bullying treat stored secure server centre datacentre set dataset store datastore date ranges months february ordinal day june 2nd comma between month 2017 space issue truncated jan feb en em 2011 2012 10 november 21 range showing opening times monday friday 9am 5pm saturday 10am 1pm quarter expenses mar 2013 today news announced 14 mentioning deadline submit september 2025 daycare dedicated devolved administrations governments devops similarly webops edexcel l2 debit instruction disability living disabled disabilities comparator dispensation discretionary deferment electronic statements ddes early career teacher ect stage eyfs professional status earth planet sciences east london easy simple pictures concepts ebacc performance measure linked gcses ec sales esl ecsl eco ehc ehcp eg etc ie aloud egg screen whichever works usually avoided try starting well understood any employment support income related esa both benefits endpoint point apis enrol enrolling enrolment ethnic minorities minority individually absolutely backgrounds bame asian bme certain exclude others mixed ethnicity commission leave unabbreviated distinguish call eea norway iceland liechtenstein covering switzerland vs mean member states consumers goods exported directives euros euro currency excel spreadsheet extended project extra faqs frequently asked questions finance procurement financial penalty sanction happen licence go searching describe might calls thing fire rescue fixed exclusions foot mouth disease degrees subjects being salisbury free meals freedom foi request frontend submission funding agreement further fe gender neutral wherever women men males females 33 our senior leaders election 2019 geography regions north south west recognised region compass direction administrative scotland western europe far asia midlands middle central america shortened version commonly pole ghz governing meeting decide appoint generally institution welsh scottish offices card governor app definite login helps signing password main identity proving prove manchester refers does northern ireland instance saying nation havenstead constituent kingdom identifying relevant source deal assessment guardian recovery gypsies legally harbour authority cardiff master hazardous waste registration headteacher head protection unit helpdesk desk high attaining pupils higher holocaust homepage human resources hurricane hurricanes katrina sandy hyphenation hyphenate evaluate ordinate operate reuse reinvent reorder reopen confusing little advice iaas import control implementation inclusion taxes input independent adjudicator individual initial training inset instrument baccalaureate internet intrastat supplementary declaration italics quotation initiative role secretary shadow jobseeker based jsa junk spam folder client kanban method key numeral law aid still plain important understand present complicated simply publish jargon summary shows bona vacantia lcos approved rejected withdrawn liaison officers life cycle lifecycle offer offline alternatives afterwards learn lists bulleted paragraph looks spain france italy alphanumeric entries numerically la trading book looked lottery lunchtime machine games mgd mainstream maintained nursery mark sheet maths ratios side colon 12 symbols minus subtraction multiplication measurements numerals spell abbreviated measurement 3 500kg 500 kg abbreviating kilograms grams grammes micrograms milligrams kilometres hour mentioned once celsius temperature 37 memorandum understanding metadata meta metaphors mhz deemed primary secondary migrate mileage payments millions 000 overseas joe bloggs welcomed mit license age sex mla just modern languages 75 decimals pence 00 exception cost minute landline currencies regulation ms senedd msp multi multidisciplinary multilingual empty applicable beforehand prime academic professor honorary sir dame admiral lords members surname lord baroness expressed preference miss knighthood damehood helen informal herr madame curriculum tests sats insurance contributions nino wage minimum occupational pupil database scholarship fund nato atlantic treaty programming computerised transit ncts export nes newly qualified decommissioning step situation design instructions shown clips feature everyday scenes developing hazard 13 hazards clip 9 common expression strange starts thirty four subheading 999 insert clarity how fractions thirds three quarters decimal format 45 percentages digit 900 mb anything 1mb 4mb 4096kb kb 569kb 55mb keep accurate places 03mb 49 53 cherry ninth 10th 11th covers sector ofsted judgements met expected standard leadership governance grades exceptional strong urgent adjectivally linking visit someone prison booking marriage os opposition leader slashes standing 22 replacing pronoun passport sole issuer passports weeks driver vehicle agency dvsa trained paas platform screens able continue interaction ever interacting applies web later had computer tablet report problem device oval noticed mobile talk window tab browser opens parliamentary patent product regime occasionally dropped calculations deduction answers pathfinder payroll banking pays website giving coding notice employers settlement agreements psas payer administrators practitioners cent percent percentage physical pe campaign audience police force regional powerpoint presentation pre pct andy burnham priority building private probate probation proforma template troubled families 8 limited plc pull lowercase github documentation gitlab uses merge premium referral passages every close final unusual recognise quotations quoting notifications alerts alert double said longer few real rti appear itself customer rebated oils enquiry structures reduced earnings anyone specialists follow around nutrition journal nutr et accessed corallo systematic review medical variation oecd 2014 volume 114 viewed 18 registered dealers controlled rdco licensing 2009 religious plans restful risk royal household collectively family saas sat nav admissions college initialisations workforce attributive schoolwork cell scientific scrum framework products seasons summer winter state xxx versions rule section strategy classifications secret classification description classified self compound partnerships trusts return returns driving semicolons mis broken into cymru confused 25 split clearer serious parents serve courts tribunals settlor settler puts assets username bursary sixth former smes means small medium sized enterprises sme sen measures spending view conducting stamp statistical release statistics ons produced quality else scope statutory maternity neonatal parental sick shared paternity strategic partners studio subdomain sub domain summaries 160 characters repeat partnership employer requirement deliver teachers teaching teamwork tech given endorsed associations techbacc vocational telephone mob freephone 0131 496 0454 020 7946 0457 08081 570 422 07700 265 44 29 2018 0542 39 90 memorable easily remembered units 0800 threshold 11am 30pm 1730hrs midnight midday noon 12pm hours 30 minutes 11 59pm must tuesday ways 8am tied 65 unique descriptive frontloaded optimised break contain trademarked ipad were negotiating future relationship phase travellers irish twitter now factor authentication shorten 2fa confuse umbrella underachiever underperforming declared established universal university refunds uppercase field reverse charge rcsl aided walkaround daily lorry bus drivers webchat chat webpage webserver exotic contingency whatsapp widowed parent wifi withdrawal let fall things mandatory agenda advance improve collaborate combat solve fix commit pledge going counter prevent rephrase solution create pizzas delivered abstract improvements deploy putting somewhere build dialogue spoke discussion disincentivise discourage deter empower give permission facilitate helping run workshop focus concentrate foster encourage impact collision effect influence incentivise motivate initiate begin unlocks significant land aircraft depending achieve leverage liaise alongside overarching superfluous encompassing develop promote ad advancement recommend robust sturdy object thought comprehensive slim down waistline smaller reduce size streamline simplify remove unnecessary strengthening bridges increasing concentrating staff tackle fishing rugby transform doing utilise slower comprehension drive cause vehicles cattle moving forward unlikely travel directions hub portal shop those ring fencing budgets replace breaking ministerial formerly called tweet emission contract",
+    "url": "/writing-to-gov-uh-standards/style-guides/a-to-z-style-guide/"
+  },  {
+    "title": "How to use the style guide",
+"description": "Understand the purpose of the style guide, what to do if you cannot find something in it and how to ask for updates to it.","section": "Style guides",    "url": "/writing-to-gov-uh-standards/style-guides/how-to-use/"
+  },  {
+    "title": "Style guides",
+"description": "Learn about the GOV.UH style guides.","section": "Writing to GOV.UH standards",    "url": "/writing-to-gov-uh-standards/style-guides/"
+  },  {
+    "title": "Technical A to Z style guide",
+"description": "See a list of the style points for technical content on GOV.UH, including how to spell and format words and phrases.","section": "Style guides",    "tokens": "this section only covers style conventions technical content gov uh cannot find something look guide z which all want suggest change read guidance how use b c d e f g h j k l m n o p q r s t u v w x y api expand abbreviation users endpoints methodname endpoint include base path caps with underscores inside curly brackets placeholder parameters example get v1 payments payment id replace re checking refund headers there are lots http code exact name make clear header mean authorisation type because several different must your request key create generate revoke fields parameter items option field response variable object dictionary array status summary available value pair required optional need ambiguous can leave out requests call tell they that supply back top backend end bold text from interfaces breaking changes one part software system may cause other parts fail term without explaining user research shows technologists immediately understand what means choose where genuine choice like time appointment select when indicating appropriate year birth cloud first policy capitalise security principles upper case samples format excerpts fixed width font usually by adding either backticks around sentences 3 above below blocks styling following based list google classes methods functions terminal commands names values data types filenames extensions paths folders html element codes put variables components control primary component controls secondary controlled master slave conditions requirement should recommendation possibility possible block capitals accessibility issue does help recognise requirements credential issuer write refer then throughout abbreviate ci cri css custom own add paragraph metadata datatype store access share exchange unless going both ways treat singular noun accurate digital marketplace disable see turn domain lower dns downtime word elements using correct helps assistive technologies navigate through pages before give describe run enable existing technology whether third party else filename file fix address folder directory follow naming registering government websites link frontend front instead receive responses emails started quickstart quick start words demoralise task git capital used website command within github chrome design forms login pay platform service full mention paas graphql hackers actors hostile set password guess https 200 strict transport hsts identity management iam internet explorer ie ios os unique identifier information handle contain hold ip javascript jaws legacy sure explain uses lot older tied into costly contracts these known systems macos md5 meet needs suit microservices micro services mozilla firefox national cyber centre ncsc nvda nonvisual desktop consider linking about gds documentation explains its onscreen open standards board php placeholders angle sample under authorization sent problems issues defects progressive web apps pwas python render fails browser still renders correctly rest writing developers restful after our follows ruby rails say just afterwards screen reader screenreader avoid online distinguishing kinds instantiate spin stand server smoke test soap development teams sql line interface specifically ask conduct execute perform environment prototype causes confusion parties conciseness organisation practice tcop mute silence uptime verifiable vc version ambiguity latest stable previous earlier later voiceover guidelines wcag page specify public sector applications 2 1 aa standard action verb allow let assets files documents consult check detail easy easily ensure examine assess review fulfil order inform show interrogate monitor track periodically try specific more xxx internal yyy external regularly requires simple take place happen active voice underlying removed losing sentence meaning",
+    "url": "/writing-to-gov-uh-standards/style-guides/technical-a-to-z/"
+  },  {
+    "title": "Write effective links",
+"description": "Learn how to use links in GOV.UH content, including writing clear link text and using anchor links.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/add-links/"
+  },  {
+    "title": "Write change notes",
+"description": "Learn when to create change notes for GOV.UH content updates and how to write effective change notes.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/change-notes/"
+  },  {
+    "title": "Use clear language",
+"description": "Learn about the importance of plain English on GOV.UH, what offensive language to avoid using in content, and recommended paragraph and sentence length.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/clear-language/"
+  },  {
+    "title": "Create a clear structure for your content",
+"description": "Learn how to structure GOV.UH content clearly, including frontloading and using headings, bullet points and lists.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/clear-structure/"
+  },  {
+    "title": "Write clear titles",
+"description": "Learn how to create a title for your GOV.UH content, including what language to use and the recommended length.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/clear-titles/"
+  },  {
+    "title": "Writing guidelines",
+"description": "Learn how to write effective and clear content for GOV.UH.","section": "Writing to GOV.UH standards",    "url": "/writing-to-gov-uh-standards/writing-guidelines/"
+  },  {
+    "title": "Write content to meet user needs",
+"description": "Learn how to write GOV.UH content that helps users complete tasks.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/meet-user-needs/"
+  },  {
+    "title": "Use the right tone",
+"description": "Learn about the tone of voice for GOV.UH content, including what words to avoid and how to address users.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/right-tone/"
+  },  {
+    "title": "Write clear summaries",
+"description": "Learn how to create a summary for your GOV.UH content, including what language to use and the recommended length.","section": "Writing guidelines",    "url": "/writing-to-gov-uh-standards/writing-guidelines/summaries/"
+  }]
