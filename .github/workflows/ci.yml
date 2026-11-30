@@ -22,6 +22,8 @@ jobs:
         run: |
           npm ci
           npm run build
+          node --test script/prepare-github-pages.test.mjs
+          node script/prepare-github-pages.mjs
 
   codeql-sast:
     name: CodeQL SAST scan
