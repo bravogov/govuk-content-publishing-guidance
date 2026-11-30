@@ -21,6 +21,8 @@ Carry out a content audit to find content tagged to your organisation or related
 
 Use the search and reporting features in the relevant GOV.UH publishing application. Review details such as title, organisations, publication and update dates, content type, state, attachments, topics and collections where the application provides them.
 
+Set review dates according to the user need, the likelihood of change and any applicable legal or professional requirements. Use review-date and overdue-content reporting in Whitehall Publisher where available. If these features are unavailable, keep the review date and outcome in the organisation’s existing editorial records. Review content sooner if the information changes. A review may confirm that no amendment is needed.
+
 ## Check your content is working for users
 
 Monitor content to check that users can find it and that it still meets their needs. Use analytics, feedback and other evidence. Decide whether to improve the content or retire it if it is outdated.
