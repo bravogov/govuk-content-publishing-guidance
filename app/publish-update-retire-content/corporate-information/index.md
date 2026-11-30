@@ -39,7 +39,7 @@ For an existing corporate information page:
 4. If the page needs changing, create an edition, explain the reason in its internal history, check the preview and use the normal second-eyes and authorised publishing route.
 5. Check the published page, links, accessibility, related organisation pages and contact or service routes after release.
 
-Use [Manage existing GOV.UH content](/writing-to-gov-uk-standards/plan-manage-content/manage-existing-govuk-content/) to find and audit existing pages. A scheduled review is a reminder to check the page, not permission to amend the underlying decision or to republish content without the required review.
+Use [Manage existing GOV.UH content](/writing-to-gov-uh-standards/plan-manage-content/manage-existing-govuk-content/) to find and audit existing pages. A scheduled review is a reminder to check the page, not permission to amend the underlying decision or to republish content without the required review.
 
 ## Add or edit a corporate information page
 
@@ -67,11 +67,11 @@ To edit a page:
 
 ## Add or edit attachments to a corporate information page
 
-Make sure you correctly [format attachments](https://guidance.publishing.service.gov.uk/formatting-content/attachments/) before you upload them.
+Make sure you correctly [format attachments](https://guidance.publishing.service.gov.uhrblx.com/formatting-content/attachments/) before you upload them.
 
 Select the ‘Attachments’ tab at the top of the page. You can add, edit or delete attachments from here.
 
-You can upload up to 500MB of attachments at one time. If you want to upload a single attachment larger than 500MB, [report a technical fault](https://signon.publishing.service.gov.uk/users/sign_in) to get support.
+You can upload up to 500MB of attachments at one time. If you want to upload a single attachment larger than 500MB, [report a technical fault](https://signon.publishing.service.gov.uhrblx.com/users/sign_in) to get support.
 
 
 ## Types of corporate information you can publish

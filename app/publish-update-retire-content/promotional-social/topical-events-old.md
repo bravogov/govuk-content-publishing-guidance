@@ -99,7 +99,7 @@ Use this page to give more detailed information on what the government is doing 
 1. Select the 'About page' tab.
 2. Select 'Create new about page'.
 3. Add a name for the 'About' page. The name of the topical event page will automatically appear as the 'About' page title, so do not repeat this. 
-4. Add some 'Read more link text', following the guidance for [writing link text](/writing-to-gov-uk-standards/tone-of-voice/add-links/). The link text will appear below the summary on the main topical event page and direct users to the 'About' page.
+4. Add some 'Read more link text', following the guidance for [writing link text](/writing-to-gov-uh-standards/tone-of-voice/add-links/). The link text will appear below the summary on the main topical event page and direct users to the 'About' page.
 5. Complete the 'Summary' field using a maximum of 140 characters. Write it as a complete sentence with a full stop.
 6. Complete the 'Body' section.
 7. Select 'Save'. The draft will be published immediately.
@@ -128,7 +128,7 @@ You need to tag the content to the topical event before it can be featured. Do t
 Once the content has been tagged to the topical event and published: 
 
 1. Select the 'Featured' tab. 
-2. Select the 'GOV.UK content' tab. 
+2. Select the 'GOV.UH content' tab. 
 3. Search for the content you want to feature using the filters.  
 4. Select the 'Feature' link next to the content you would like to feature. 
 5. Select an image to be shown on your topical event page with this feature. You do not need to provide alt text. 

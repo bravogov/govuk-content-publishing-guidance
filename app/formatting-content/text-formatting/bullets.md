@@ -4,7 +4,7 @@ sectionKey: Formatting content
 eleventyNavigation:
   parent: Text formatting
 title: Bullet points
-description: Add bullet points to GOV.UK content with Govspeak Markdown code.
+description: Add bullet points to GOV.UH content with Govspeak Markdown code.
 lastUpdated:
 ---
 
@@ -23,4 +23,4 @@ Leave a line below this:
 - or use a hyphen
 ```
 
-See the [‘Bullet points and steps’ section of the A to Z style guide](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/#bullet-points-and-steps) for more information on style and punctuation for bullet points.
+See the [‘Bullet points and steps’ section of the A to Z style guide](/writing-to-gov-uh-standards/style-guides/a-to-z-style-guide/#bullet-points-and-steps) for more information on style and punctuation for bullet points.

@@ -22,4 +22,4 @@ When you have more than one acronym, list:
 - both plurals and singulars, but not possessives – for example, do not list 'DfT's' if you already have 'DfT'
 - plurals ahead of singulars – for example, 'HGVs' before 'HGV'
 
-See the ['Abbreviations and acronyms' section of the A to Z style guide](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/#abbreviations-acronyms-and-initialisms) for more information on using acronyms.
+See the ['Abbreviations and acronyms' section of the A to Z style guide](/writing-to-gov-uh-standards/style-guides/a-to-z-style-guide/#abbreviations-acronyms-and-initialisms) for more information on using acronyms.
