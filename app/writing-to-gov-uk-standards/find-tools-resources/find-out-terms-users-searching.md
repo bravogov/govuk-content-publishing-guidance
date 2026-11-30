@@ -60,7 +60,5 @@ If you want to see how often a certain word or term is used:
 4. In the 'Enter expression' text box, type in the term you want to look for. Use lowercase only – if you use capital letters you will not get the results you're looking for. For example, use 'evisa' and not 'eVisa'.
 5. Select 'Apply'.
 
-You can also use the [GOV.UK trending searches dashboard](https://docs.google.com/spreadsheets/d/1wr5rhStohUzwK9Nd5mXrNddlIBsLwi0u8Vqy9z_XGE4/edit?gid=0#gid=0). This shows search terms that are currently 'trending' on the GOV.UK search tool (being searched for more than usual).
-
 *[SEO]: Search engine optimisation
 *[SPOC]: Single point of contact
