@@ -1,8 +1,8 @@
 name: Deploy content to Pages
 
 on:
-  push:
-    branches: ["main"]
+  # The source currently builds only 30 pages; the published canonical site has 159.
+  # Manual release only until the complete corpus has passed institutional review.
   workflow_dispatch:
 
 permissions:
@@ -31,10 +31,15 @@ jobs:
         run: |
           npm ci
           npm run build
-      - name: Verify and prepare GitHub Pages project-path release
+      - name: Protect the canonical GOV.UH guidance site and existing content
         run: |
           node --test script/prepare-github-pages.test.mjs
-          node script/prepare-github-pages.mjs
+          # GitHub Pages is served at guidance.publishing.service.gov.uhrblx.com,
+          # not at the repository subpath; root-relative assets must be retained.
+          test "$(find _site -type f -name '*.html' | wc -l)" -ge 159
+          grep -q 'href="/assets/styles.css"' _site/index.html
+          grep -q 'src="/assets/uh/gov-uh-site-identity-logo.svg"' _site/index.html
+          printf '%s\n' 'guidance.publishing.service.gov.uhrblx.com' > _site/CNAME
       - uses: actions/upload-pages-artifact@v3
         with:
           path: './_site'
