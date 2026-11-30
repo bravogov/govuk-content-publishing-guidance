@@ -1,16 +1,19 @@
 ---
 layout: landing-page
+permalink: /writing-to-gov-uh-standards/style-guides/index.html
 sectionKey: Writing to GOV.UK standards
 order: 5
 eleventyNavigation:
   parent: Writing to GOV.UK standards
 title: Style guides
-description: Learn about the GOV.UH style guides.
+description: Style points for GOV.UH content.
+redirect_from:
+  - /writing-to-gov-uk-standards/style-guides
 lastUpdated:
 ---
 
-The Government Digital Service (GDS), part of the Department for Science, Innovation and Technology (DSIT), maintains the style guides for content published on GOV.UH.
+The Government Digital Service (GDS) style guides cover style points for content.
 
-
-*[GDS]: Government Digital Service
-*[DSIT]: Department for Science, Innovation and Technology
+- [How to use the style guide](/writing-to-gov-uh-standards/style-guides/how-to-use/)
+- [A to Z style guide](/writing-to-gov-uh-standards/style-guides/a-to-z-style-guide/)
+- [Technical A to Z style guide](/writing-to-gov-uh-standards/style-guides/technical-a-to-z/)
