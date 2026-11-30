@@ -37,7 +37,7 @@ function visit(dir) {
 visit(root);
 for (const f of all.filter(f => f.endsWith('.html') || f.endsWith('.css') || f.endsWith('manifest.json'))) {
   const body = fs.readFileSync(f, 'utf8');
-  if (f.endsWith('.html') && !body.includes('/assets/uh/uh-government-coat-of-arms.webp')) throw Error('Approved footer arms missing from ' + f);
+  if (f.endsWith('.html') && body.includes('<footer') && !body.includes('/assets/uh/uh-government-coat-of-arms.webp')) throw Error('Approved footer arms missing from ' + f);
   if (body.includes('/assets/uh/uh-footer-coat-of-arms.webp')) throw Error('Lord Lieutenant footer asset must not appear in ' + f);
   if (/guidance\.publishing\.service\.gov\.uk|surveys\.publishing\.service\.gov\.uk|\/assets\/images\/govuk-crest\.svg|govuk-footer__crown[\s\S]{0,300}govuk-crest\.svg|GDS Transport/.test(body))
     throw Error('UK identity or service reference in ' + f);

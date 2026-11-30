@@ -5,29 +5,29 @@ order: 3
 eleventyNavigation:
   parent: Attachments
 title: Prepare form attachments
-description: Create form attachments for GOV.UK that are accessible and work on different devices.
+description: Create form attachments for GOV.UH that are accessible and work on different devices.
 lastUpdated:
 ---
 
-Read the guidance on [choosing the right file type](/formatting-content/attachments/choose-attachment-type-name/). This recommends you save any form attachments as both ODT and another editable format like DOCX or PDF.
+Choose accessible editable formats supported by the publishing service, such as ODT and DOCX. Use a fillable PDF only where its fields, keyboard access and screen-reader operation have been tested.
 
-If you have access to proprietary software, such as Microsoft Office, use it to create your source document then convert to an ODT file. 
+If you have access to proprietary software, such as Microsoft Office, use it to create your source document then convert to an ODT file.
 
-Creating a form using the ODT file type has limits. For example, you will not be able to add graphics or complicated steps to your form.
+ODT supports text, images and form controls, but complex layouts and controls may behave differently after conversion. Keep the form straightforward and test it in the applications users are likely to have.
 
 ## Write instructions for the form
 
-Include simple instructions in your form. Clear labels on form fields will help the user follow instructions. The simpler you can make your form, the fewer instructions you'll need.
+Include simple instructions in your form. Clear labels on form fields will help the user follow instructions. The simpler you can make your form, the fewer instructions you’ll need.
 
-If your form requires a lot of instructions, put them in a separate attachment. If you're working on the publication content type, add the instructions as an HTML attachment.
+If your form requires a lot of instructions, put them in a separate attachment. If you’re working on the publication content type, add the instructions as an HTML attachment.
 
 ## Avoid certain elements
 
-It is best to remove as much formatting as possible in an ODT form. 
+It is best to remove as much formatting as possible in an ODT form.
 
-The ODT file type does not have radio buttons. Use tick boxes instead.
+Do not assume that a control supported by the authoring software will work after conversion. Test radio buttons, tick boxes and text fields with keyboard navigation and assistive technology; use an accessible alternative when necessary.
 
-A table with multiple columns can be difficult to navigate in any format. When a user is zoomed in, it's often difficult to see if you have a 'two question, two answer column' format. Build your forms in a normal reading layout, with one column for questions on the left and one for answers on the right to avoid this problem.
+Avoid using tables solely for visual layout. Present each question and its response field in a logical reading order. Where a table is necessary for data, provide proper headings and verify the keyboard and screen-reader reading order.
 
 You should not use nested tick boxes because they can create access problems for screen reading software. Make your tick boxes into a list or redesign the question to avoid this problem.
 
@@ -38,10 +38,10 @@ Macros are sets of actions in a document or spreadsheet that can be automated an
 You should not use macros in attachments because there are:
 
 - security issues with macros
-- accessibility issues with macros – an attachment containing a macro cannot be saved as an ODT file
+- accessibility and compatibility problems caused by automation that may not work in the user’s software
 
-For alternatives to macros, read about how to 'Reduce your dependence on macros' in the [guidance on using macros from the National Cyber Security Centre website](https://www.ncsc.gov.uk/guidance/macro-security-for-microsoft-office).
+For alternatives to macros, read about how to ‘Reduce your dependence on macros’ in the guidance on using macros from the National Cyber Security Centre website.
 
 ## Make numbered lists manually
 
-You should add the numbers manually in a list as automatic listing will add more numbers as users add their answers. You can stop your editing software from creating automatic lists by clearing formatting, and then typing in the number you need.
+Use native numbered lists for ordinary instructions. If question numbers must remain stable while a user enters responses, use a form layout that preserves the numbering and test it before publication.

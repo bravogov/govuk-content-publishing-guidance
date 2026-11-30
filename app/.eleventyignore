@@ -22,11 +22,7 @@ accounts-support/manage-accounts-training/production-integration.md
 accounts-support/manage-accounts-training/request-training-accounts-organisation.md
 accounts-support/raise-requests/index.md
 accounts-support/report-technical-faults/index.md
-formatting-content/attachments/choose-attachment-type-name.md
 formatting-content/attachments/index.md
-formatting-content/attachments/prepare-attachments.md
-formatting-content/attachments/prepare-form-attachments.md
-formatting-content/attachments/prepare-official-documents.md
 formatting-content/content-blocks/index.md
 formatting-content/images/index.md
 formatting-content/text-formatting/acronyms.md
@@ -46,7 +42,6 @@ formatting-content/text-formatting/steps.md
 formatting-content/text-formatting/subscript-superscript.md
 formatting-content/text-formatting/tables.md
 formatting-content/videos/index.md
-publish-update-retire-content/choose-content-type/index.md
 publish-update-retire-content/corporate-information/about-services.md
 publish-update-retire-content/corporate-information/accessible-documents.md
 publish-update-retire-content/corporate-information/complaints-procedure.md
@@ -114,7 +109,6 @@ writing-to-gov-uk-standards/plan-manage-content/organise-group-govuk-content.md
 writing-to-gov-uk-standards/plan-manage-content/plan-new-govuk-content.md
 writing-to-gov-uk-standards/plan-manage-content/retire-content.md
 writing-to-gov-uk-standards/plan-manage-content/understand-accessibility.md
-writing-to-gov-uk-standards/plan-manage-content/understand-content-design.md
 writing-to-gov-uk-standards/style-guides/a-to-z-style-guide.md
 writing-to-gov-uk-standards/style-guides/how-to-use.md
 writing-to-gov-uk-standards/style-guides/index.md
@@ -122,7 +116,6 @@ writing-to-gov-uk-standards/style-guides/technical-a-to-z.md
 writing-to-gov-uk-standards/writing-guidelines/add-links.md
 writing-to-gov-uk-standards/writing-guidelines/change-notes.md
 writing-to-gov-uk-standards/writing-guidelines/clear-language.md
-writing-to-gov-uk-standards/writing-guidelines/clear-structure.md
 writing-to-gov-uk-standards/writing-guidelines/clear-titles.md
 writing-to-gov-uk-standards/writing-guidelines/meet-user-needs.md
 writing-to-gov-uk-standards/writing-guidelines/right-tone.md

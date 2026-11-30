@@ -10,24 +10,23 @@ description: Learn how to follow the common processes for standard content types
 lastUpdated:
 ---
 
-Some content types on GOV.UH have similar processes for how you'll create, update or retire them. These 'standard' types are:
+Some content types on GOV.UH have similar processes for how you’ll create, update or retire them. These ‘standard’ types are:
 
-* calls for evidence
-* case studies
-* consultations
-* detailed guides
-* document collections
-* fatality notices
-* news articles
-* publications
-* speeches
-* statistical data sets
-* statistics
+- calls for evidence
+- case studies
+- consultations
+- detailed guides
+- document collections
+- news articles
+- publications
+- speeches
+- statistical data sets
+- statistics
 
-This section of guidance covers these content types, as well as the common processes for:
+This guidance covers these content types and the relevant editorial processes. The issuing institution remains responsible for substantive clearance and the authorised publisher for the publication action:
 
-* sending content for '2nd eyes' (2i)
-* reviewing content that's been sent for '2nd eyes' (2i)
-* publishing content
-* withdrawing or unpublishing content
-
+- submitting content for any editorial second review required by the current workflow
+- undertaking the required editorial review without inventing an additional policy approval stage
+- publishing content
+- withdrawing or unpublishing content
+- managing content in history mode
