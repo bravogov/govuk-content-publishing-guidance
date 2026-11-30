@@ -22,8 +22,10 @@ if (occurrences !== 3 && occurrences !== 6) throw Error('Unexpected upstream cre
 // font-face rules (four file references) and other Transport declarations.
 // Remove the font declarations, use a system font and retain the exact crest gate.
 const restrictedFaces = css.match(/@font-face\{[^}]*\}/g) || [];
-if (restrictedFaces.length !== 2 ||
-    !restrictedFaces.every(face => face.includes('GDS Transport') && face.includes('/assets/fonts/'))) {
+// Arial output has no restricted font faces; a pinned legacy output may retain two.
+// All other font-face layouts and any residual Transport/font asset links still fail.
+if (restrictedFaces.length !== 0 && (restrictedFaces.length !== 2 ||
+    !restrictedFaces.every(face => face.includes('GDS Transport') && face.includes('/assets/fonts/')))) {
   throw Error('Unexpected GOV.UK font declarations: ' + restrictedFaces.length);
 }
 const safeCss = css.replace(/@font-face\{[^}]*\}/g, '')
