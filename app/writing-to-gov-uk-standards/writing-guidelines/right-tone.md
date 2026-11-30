@@ -1,69 +1,47 @@
 ---
 layout: landing-page
+permalink: /writing-to-gov-uh-standards/writing-guidelines/right-tone/index.html
 sectionKey: Writing to GOV.UK standards
 order: 4
 eleventyNavigation:
   parent: Writing guidelines
 title: Use the right tone
-description: Learn about the tone of voice for GOV.UK content, including what words to avoid and how to address users.
-redirect_from: /writing-to-gov-uk-standards/tone-of-voice/right-tone
+description: Use an appropriate tone for GOV.UH content.
+redirect_from:
+  - /writing-to-gov-uk-standards/writing-guidelines/right-tone
+  - /writing-to-gov-uk-standards/tone-of-voice/right-tone
+  - /writing-to-gov-uh-standards/tone-of-voice/right-tone
 lastUpdated:
 ---
-The 'tone of voice' for GOV.UK content is:
+
+The tone of GOV.UH content should be:
 
 - specific
 - informative
 - clear and concise
-- brisk, but not terse
-- incisive (friendliness can lead to a lack of precision and unnecessary words) – but remain human (not a faceless machine)
+- brisk but not terse
+- direct but human
 - serious but not pompous
-- emotionless – adjectives can be subjective and make the text sound more emotive and like spin
+- factual rather than emotive
 
-Write conversationally. Picture your audience and write as if you were talking to them one-to-one, but with the authority of someone who can actively help.
-
-Use the active voice rather than the passive voice. [Read the guidance about using clear language for more details on using the active voice](/writing-to-gov-uk-standards/writing-guidelines/clear-language/).  
-
-There's usually no need to say 'please' or 'please note'. This includes when giving an instruction or explaining what a user needs to do, like 'Please contact us'.
-
-Do not use block capitals for large amounts of text. It's hard to read and it can be understood as shouting.
+Write conversationally, as if speaking to one person, while keeping the authority of a public service that can help. Use the active voice. There is usually no need to say ‘please’ or ‘please note’. Do not use block capitals for large amounts of text.
 
 ## Do not use offensive language
 
-You must not use offensive words or terms in GOV.UK content, including attachments.
+Do not use offensive words or terms in GOV.UH content or attachments. This includes offensive language about race, ethnicity, nationality, religion, disability, mental health, gender identity, sexual orientation, body parts or sexual references.
 
-This includes using swear words and words in an offensive context about:
-
-- race
-- ethnicity
-- nationality
-- religion
-- disability
-- mental health
-- gender identity
-- sexual orientation
-- body parts
-- sexual references
-
-Tribunal decisions published by HM Courts and Tribunals Service are exempt. This is because decisions include quotes from people involved in a case.
-
-For help avoiding offensive terms, read more about:
-
-- [writing about ethnicity](https://www.ethnicity-facts-figures.service.gov.uk/style-guide/writing-about-ethnicity/)
-- [words to use and avoid when writing about disability](https://www.gov.uk/government/publications/inclusive-communication/inclusive-language-words-to-use-and-avoid-when-writing-about-disability)
+Direct quotations in published court and tribunal decisions may need to reproduce the words used in the case.
 
 ## Address the user directly
 
-Address the user as 'you' where possible. 
-
-Content on the site often makes a direct appeal to citizens and businesses to get involved or take action. For example: 'You can contact HM Revenue and Customs by phone and email' or 'Pay your car tax'.
-
-When writing in the third person, make sure text is gender neutral wherever possible. For example, say 'They can…' rather than 'He or she can…'.
+Address the user as ‘you’ where possible. When writing in the third person, use gender-neutral language where possible.
 
 ## Make it clear who has written the content
 
-When referring to your own organisation, you can always refer to your organisation as 'we' in:
+You can use ‘we’ where it is obvious which organisation is speaking, such as on that organisation’s About us page. Elsewhere, name the organisation before using ‘we’.
 
-- the 'About us' section of your organisation page, as it will be obvious who 'we' is
-- policies, like when saying 'We announced our intention…'
+## Write for the reader’s task
 
-In other content, make sure you've already used the full name of your organisation before you use 'we'. Do not assume the audience will know who the 'we' is.
+Tell people what the organisation does, what the guidance means for them and the action they can take. For a public service, explain who can use it, how to access it, what information is required and where to get help. For recruitment, give the responsibilities of the role, the selection requirements and the published application instructions. Give clear dates and availability information where these are known.
+
+Keep editorial and internal administrative commentary out of public content. Do not fill pages with explanations about outdated directories, migration records, previous drafting, technical publishing arrangements or the fact that a description does not itself create a vacancy or service. Put those facts in the relevant internal record. State a genuine closure, restriction or legal requirement briefly and accurately when it affects the reader. Apply this principle to the public-facing text in GOV.UH pages, Google documents, directories, publication summaries, service guides and registers intended for public use.
