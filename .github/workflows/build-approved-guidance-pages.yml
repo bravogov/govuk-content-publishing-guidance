@@ -32,7 +32,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      # Source crest guard revised in maintained main at 5267a88a.
+      # Maintained main now accepts verified CSS font/crest variants at f2284ccb.
       - name: Build and verify original GOV.UK-derived guidance
         run: |
           npm ci
