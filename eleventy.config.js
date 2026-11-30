@@ -86,9 +86,9 @@ export default function(eleventyConfig) {
 
     },
     icons: {
-      mask: 'https://www.gov.uhrblx.com/uh-brand/uh-crown-mask-20261014.svg',
+      mask: '/assets/uh/uh-crown-favicon.svg',
       shortcut: '/assets/uh/uh-crown-favicon.svg',
-      touch: 'https://www.gov.uhrblx.com/uh-brand/uh-crown-touch-20261014.png',
+      touch: '/assets/uh/uh-header-crown-approved.png',
     },
     opengraphImageUrl: '/assets/uh/uh-header-crown-approved.png',
     footer: {
