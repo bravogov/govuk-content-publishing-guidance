@@ -14,7 +14,9 @@ const cssPath = path.join(root, 'assets/styles.css');
 const css = fs.readFileSync(cssPath, 'utf8');
 const ukCrest = '/assets/images/govuk-crest.svg';
 const occurrences = css.split(ukCrest).length - 1;
-if (occurrences !== 3) throw Error('Unexpected upstream crest CSS: ' + occurrences);
+// Current pinned Eleventy/GOV.UK build repeats the three footer crest CSS declarations twice.
+// Keep an exact count so an upstream drift cannot reintroduce the UK crest unnoticed.
+if (occurrences !== 6) throw Error('Unexpected upstream crest CSS: ' + occurrences);
 if (/GDS Transport|\/assets\/fonts\//.test(css)) throw Error('Restricted font still referenced');
 fs.writeFileSync(cssPath, css.replaceAll(ukCrest, '/assets/uh/uh-header-crown-approved.png'));
 const manifestPath = path.join(root, 'assets/manifest.json');
