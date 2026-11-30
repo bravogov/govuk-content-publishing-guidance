@@ -14,9 +14,23 @@ const cssPath = path.join(root, 'assets/styles.css');
 const css = fs.readFileSync(cssPath, 'utf8');
 const ukCrest = '/assets/images/govuk-crest.svg';
 const occurrences = css.split(ukCrest).length - 1;
-if (occurrences !== 3) throw Error('Unexpected upstream crest CSS: ' + occurrences);
-if (/GDS Transport|\/assets\/fonts\//.test(css)) throw Error('Restricted font still referenced');
-fs.writeFileSync(cssPath, css.replaceAll(ukCrest, '/assets/uh/uh-header-crown-approved.png'));
+// Current pinned Eleventy/GOV.UK build repeats the three footer crest CSS declarations twice.
+// Keep an exact count so an upstream drift cannot reintroduce the UK crest unnoticed.
+if (occurrences !== 6) throw Error('Unexpected upstream crest CSS: ' + occurrences);
+// The pinned upstream stylesheet contains two non-reusable GOV.UK Transport
+// font-face rules (four file references) and other Transport declarations.
+// Remove the font declarations, use a system font and retain the exact crest gate.
+const restrictedFaces = css.match(/@font-face\{[^}]*\}/g) || [];
+if (restrictedFaces.length !== 2 ||
+    !restrictedFaces.every(face => face.includes('GDS Transport') && face.includes('/assets/fonts/'))) {
+  throw Error('Unexpected GOV.UK font declarations: ' + restrictedFaces.length);
+}
+const safeCss = css.replace(/@font-face\{[^}]*\}/g, '')
+  .replaceAll('"GDS Transport"', 'Arial')
+  .replaceAll("'GDS Transport'", 'Arial')
+  .replaceAll(ukCrest, '/assets/uh/uh-header-crown-approved.png');
+if (/GDS Transport|\/assets\/fonts\//.test(safeCss)) throw Error('Restricted font still referenced');
+fs.writeFileSync(cssPath, safeCss);
 const manifestPath = path.join(root, 'assets/manifest.json');
 fs.writeFileSync(manifestPath, JSON.stringify({
   name: 'GOV.UH content and publishing guidance',
