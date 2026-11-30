@@ -14,9 +14,10 @@ const cssPath = path.join(root, 'assets/styles.css');
 const css = fs.readFileSync(cssPath, 'utf8');
 const ukCrest = '/assets/images/govuk-crest.svg';
 const occurrences = css.split(ukCrest).length - 1;
-// Current pinned Eleventy/GOV.UK build repeats the three footer crest CSS declarations twice.
-// Keep an exact count so an upstream drift cannot reintroduce the UK crest unnoticed.
-if (occurrences !== 6) throw Error('Unexpected upstream crest CSS: ' + occurrences);
+// The pinned GOV.UK Eleventy build emits three crest background references.
+// Some pinned build environments duplicate those three rules (six total).
+// Enforce only those two audited layouts so an unknown upstream change fails.
+if (occurrences !== 3 && occurrences !== 6) throw Error('Unexpected upstream crest CSS: ' + occurrences);
 // The pinned upstream stylesheet contains two non-reusable GOV.UK Transport
 // font-face rules (four file references) and other Transport declarations.
 // Remove the font declarations, use a system font and retain the exact crest gate.
