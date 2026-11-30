@@ -32,6 +32,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      # Source crest guard revised in maintained main at 5267a88a.
       - name: Build and verify original GOV.UK-derived guidance
         run: |
           npm ci
