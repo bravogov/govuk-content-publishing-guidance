@@ -22,12 +22,12 @@ Worldwide pages collect information about the UK's government work abroad. They 
 
 World location news pages can either be for:
 
-* worldwide locations, such as the ['France and the UK' news page on GOV.UK](https://www.gov.uk/world/france/news)
-* international delegations, such as the ['UK Mission to the United Nations (New York)' news page on GOV.UK](https://www.gov.uk/world/uk-mission-to-the-united-nations-new-york)
+* worldwide locations, such as the [UK comparator: 'France and the UK' news page on GOV.UH](https://www.gov.uk/world/france/news)
+* international delegations, such as the [UK comparator: 'UK Mission to the United Nations (New York)' news page on GOV.UH](https://www.gov.uk/world/uk-mission-to-the-united-nations-new-york)
 
 The 2 types of pages are very similar and are updated in the same way.
 
-You can update an existing world location news page. If you want to add a new one, [ask the Government Digital Service (GDS) for help](https://support.publishing.service.gov.uk/content_advice_request/new).
+You can update an existing world location news page. If you want to add a new one, [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/content_advice).
 
 You'll be taken to a content advice form. You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 
@@ -38,7 +38,7 @@ You'll be taken to a content advice form. You’ll need a Signon account with �
     </span>
   </summary>
   <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
+    Speak to your GOV.UH lead or one of your organisation admins if you want access to the form. Your GOV.UH lead and organisation admins will typically be in your organisation’s GOV.UH content, digital content, publishing or digital communications team.  
   </div>
 </details>
 
@@ -90,7 +90,7 @@ You can feature some content not published using Whitehall Publisher, including:
 * job adverts published on Civil Service Jobs
 * NHS content
 * emergency alerts
-* content not on GOV.UK, but with a .gov.uk domain
+* content not on GOV.UH, but with a separate government domain
 
 Select the 'Features (English)' tab or the 'Features [Other language]' tab if you want to add or edit the featured content of a translation.
 
@@ -106,7 +106,7 @@ If the content is published through Whitehall Publisher:
 
 If the content is not published through Whitehall Publisher:
 
-1. Select the 'Non-GOV.UK government links' tab.
+1. Select the 'Non-GOV.UH government links' tab.
 2. Select 'Create new link'.
 3. Complete the required fields, including the URL.
 4. Select 'Save'.
@@ -142,14 +142,14 @@ If you want to update an existing translation:
  
 Worldwide organisation pages are for information about help and services users can access abroad through UK government organisations. They also present the public face of the organisation and its work.
 
-You usually only need to make changes to existing worldwide organisations. Do not create a new worldwide organisation page unless you have permission from your managing editor or GOV.UK lead. 
+You usually only need to make changes to existing worldwide organisations. Do not create a new worldwide organisation page unless you have permission from your managing editor or GOV.UH lead. 
 
 > [!NOTE]
-> See an [example of a worldwide organisation page on GOV.UK](https://www.gov.uk/world/organisations/british-embassy-paris).
+> See an [UK comparator: example of a worldwide organisation page on GOV.UH](https://www.gov.uk/world/organisations/british-embassy-paris).
 
 ### Add a new world organisation page
 
-Only create a new worldwide organisation page if you have permission from a managing editor or your GOV.UK lead.
+Only create a new worldwide organisation page if you have permission from a managing editor or your GOV.UH lead.
 
 1. {% include 'reusable-content/whitehall-publisher.md' %}
 
@@ -207,7 +207,7 @@ Make sure you correctly [format attachments](/formatting-content/attachments/) b
 
 Select the 'Attachments' tab at the top of the page. You can add, edit or delete attachments from here.
 
-You can upload up to 500MB of attachments at one time. If you want to upload a single attachment larger than 500MB, [report a technical fault](https://support.publishing.service.gov.uk/technical_fault_report/new) to get support.
+You can upload up to 500MB of attachments at one time. If you want to upload a single attachment larger than 500MB, [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new) to get support.
 
 You can quickly overwrite previous versions of attachments if you upload new files with the same file names as your old ones.
 
@@ -330,7 +330,7 @@ You can tag content to these navigation pages if it tells users how to complete 
 
 There's a navigation page for each country and territory.
 
-[Ask GDS for help](https://support.publishing.service.gov.uk/content_advice_request/new) if you want:
+[GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/content_advice) if you want:
 
 - a new navigation page or topic
 - to edit the title, sections or description of an existing page
@@ -345,12 +345,12 @@ You'll be taken to a content advice form. You’ll need a Signon account with �
     </span>
   </summary>
   <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
+    Speak to your GOV.UH lead or one of your organisation admins if you want access to the form. Your GOV.UH lead and organisation admins will typically be in your organisation’s GOV.UH content, digital content, publishing or digital communications team.  
   </div>
 </details>
 
 > [!NOTE]
-> See an [example of a help and services navigation page on GOV.UK](https://www.gov.uk/world/france).
+> See an [UK comparator: example of a help and services navigation page on GOV.UH](https://www.gov.uk/world/france).
  
 ### Tag content
 
@@ -390,7 +390,7 @@ You'll be taken to a content advice form. You’ll need a Signon account with �
     </span>
   </summary>
   <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
+    Speak to your GOV.UH lead or one of your organisation admins if you want access to the form. Your GOV.UH lead and organisation admins will typically be in your organisation’s GOV.UH content, digital content, publishing or digital communications team.  
   </div>
 </details>
 

@@ -57,7 +57,7 @@ You can feature some content not published using Accord (Whitehall Publisher), i
 * services
 * job adverts published on Civil Service Jobs
 * emergency alerts
-* content not on GOV.UH, but with a .gov.uk domain
+* content not on GOV.UH, but with a separate government domain
 
 ### Feature content published using Accord (Whitehall Publisher)
 

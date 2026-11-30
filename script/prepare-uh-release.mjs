@@ -11,10 +11,15 @@ if (armsSHA !== '66cd5d449026855d0eb6308e1f62787be6cf90748b22da3194b22d5734de564
 const wordmark = fs.readFileSync(path.join(root, 'assets/uh/gov-uh-site-identity-logo.svg'), 'utf8');
 if (!wordmark.includes('href="data:image/png;base64,')) throw Error('Header crown must be embedded in the GOV.UH mark');
 const cssPath = path.join(root, 'assets/styles.css');
-const css = fs.readFileSync(cssPath, 'utf8');
+let css = fs.readFileSync(cssPath, 'utf8');
+// The upstream plugin has reintroduced two licensed UK font-face definitions.
+// Remove both definitions and use the permitted system font consistently.
+const restrictedFaces = css.match(/@font-face\{[^{}]*font-family:"GDS Transport"[^{}]*\}/g) || [];
+if (restrictedFaces.length !== 2) throw Error('Unexpected restricted font-face declarations: ' + restrictedFaces.length);
+css = css.replace(/@font-face\{[^{}]*font-family:"GDS Transport"[^{}]*\}/g, '').replaceAll('GDS Transport', 'Arial');
 const ukCrest = '/assets/images/govuk-crest.svg';
 const occurrences = css.split(ukCrest).length - 1;
-if (occurrences !== 3) throw Error('Unexpected upstream crest CSS: ' + occurrences);
+if (occurrences !== 6) throw Error('Unexpected upstream crest CSS: ' + occurrences);
 if (/GDS Transport|\/assets\/fonts\//.test(css)) throw Error('Restricted font still referenced');
 fs.writeFileSync(cssPath, css.replaceAll(ukCrest, '/assets/uh/uh-header-crown-approved.png'));
 const manifestPath = path.join(root, 'assets/manifest.json');

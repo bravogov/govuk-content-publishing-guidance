@@ -57,7 +57,7 @@ For example, when promoting the Civil Service Fast Stream organisation page, [`g
 
 ### Organisation and group pages
 
-Each government department, agency or arm’s length body on GOV.UH can have a single short URL to use when promoting itself. Read the [URL standards](/writing-to-gov-uk-standards/plan-manage-content/follow-url-standards) on how organisation short URLs should be formatted.
+Each government department, agency or arm’s length body on GOV.UH can have a single short URL to use when promoting itself. Read the [URL standards](/writing-to-gov-uh-standards/plan-manage-content/follow-url-standards) on how organisation short URLs should be formatted.
 
 ## Asking for a short URL
 
@@ -87,7 +87,7 @@ Include in your request:
 * how many government organisations will promote the short URL
 * if there’s a deadline for when the short URL must go live
 
-Platform Office will work with you to decide on a short URL. You can make suggestions. They should meet the [URL standards](/writing-to-gov-uk-standards/plan-manage-content/follow-url-standards) for GOV.UH.
+Platform Office will work with you to decide on a short URL. You can make suggestions. They should meet the [URL standards](/writing-to-gov-uh-standards/plan-manage-content/follow-url-standards) for GOV.UH.
 
 ### If you want to track usage of the short URL
 
@@ -111,7 +111,7 @@ You can use a [campaign URL builder](https://ga-dev-tools.google/campaign-url-bu
 If you want to track multiple UTM parameters, like if you’re using it in both print and radio campaigns, you’ll need multiple short URLs.
 
 > [!NOTE]
-> Read more about how to track the use of links with UTM parameters in [guidance about collecting data about user journeys](/writing-to-gov-uk-standards/find-tools-resources/find-out-users-find-content/).
+> Read more about how to track the use of links with UTM parameters in [guidance about collecting data about user journeys](/writing-to-gov-uh-standards/find-tools-resources/find-out-users-find-content/).
 
 ## What happens next
 
