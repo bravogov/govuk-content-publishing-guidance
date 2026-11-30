@@ -1,0 +1,49 @@
+name: Release GOV.UH guidance from maintained source
+
+on:
+  push:
+    branches: [gh-pages]
+    paths:
+      - .github/workflows/build-approved-guidance-pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: govuh-guidance-published-pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out reviewed content from maintained main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Build and verify original GOV.UK-derived guidance
+        run: |
+          npm ci
+          npm run build
+          node --test script/prepare-github-pages.test.mjs
+          node script/prepare-github-pages.mjs
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload completed static release
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy approved release
+        uses: actions/deploy-pages@v4
+        id: deployment
