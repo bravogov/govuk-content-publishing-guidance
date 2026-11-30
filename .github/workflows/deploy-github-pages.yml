@@ -27,11 +27,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Install dependencies & build
+      - name: Install dependencies & build original release
         run: |
-          npm install
+          npm ci
           npm run build
+      - name: Verify and prepare GitHub Pages project-path release
+        run: |
+          node --test script/prepare-github-pages.test.mjs
+          node script/prepare-github-pages.mjs
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: './_site'
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Deploy to GitHub Pages
