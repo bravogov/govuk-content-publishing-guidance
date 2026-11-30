@@ -1,4 +1,4 @@
-name: Release GOV.UH guidance from maintained source
+name: Build the approved GOV.UH guidance into the independent Pages site
 
 on:
   push:
@@ -8,46 +8,49 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: govuh-guidance-published-pages
+  group: govuh-guidance-static-branch
   cancel-in-progress: false
 
 jobs:
   build-and-publish:
     runs-on: ubuntu-24.04
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check out reviewed content from maintained main branch
+      - name: Check out the maintained GOV.UH guidance source
         uses: actions/checkout@v4
         with:
           ref: main
+          path: source
+          persist-credentials: false
+      - name: Check out the existing GitHub Pages branch
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: published
       - name: Set up Node 24
         uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
-      # Maintained main now accepts verified CSS font/crest variants at f2284ccb.
-      - name: Build and verify original GOV.UK-derived guidance
+          cache-dependency-path: source/package-lock.json
+      - name: Build and verify the original UH-adapted content
+        working-directory: source
         run: |
           npm ci
           npm run build
           node --test script/prepare-github-pages.test.mjs
           node script/prepare-github-pages.mjs
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload completed static release
-        uses: actions/upload-pages-artifact@v3
-        with:
-          name: github-pages-${{ github.run_attempt }}
-          path: _site
-      - name: Deploy approved release
-        uses: actions/deploy-pages@v4
-        id: deployment
-        with:
-          artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Update only the generated static files
+        run: |
+          rsync -a source/_site/ published/
+          touch published/.nojekyll
+          cd published
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Approved generated output already matches the Pages branch"
+          else
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish verified native GOV.UH guidance"
+            git push origin HEAD:gh-pages
+          fi
