@@ -7,9 +7,6 @@ description: Read the standards for digital content and find out how to use the 
 includeInBreadcrumbs: true
 eleventyExcludeFromCollections: false
 inverseMasthead: true
-whatsNewDate: 2 November 2026
-whatsNewHeadline: Updated corporate information publishing guidance and corrected the Publications guidance link
-whatsNew: Read more about [recent changes to the guidance](/about-the-guidance/whats-new/).
 gridItems:
   - title: A to Z style guide
     description: Style, spelling and grammar conventions for GOV.UH.
