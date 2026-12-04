@@ -5,69 +5,57 @@ eleventyNavigation:
   parent: Standard content types
 order: 13
 title: Review standard content types
-description: Learn how to review standard content types.
+description: Check a Whitehall draft for authority, accuracy, accessibility, editorial quality, publication readiness and proper records handling.
 lastUpdated:
 ---
 
-If you've been asked to review someone else's content, check that it:
+## Before starting the review
 
-- [should be on GOV.UK](/writing-to-gov-uk-standards/plan-manage-content/plan-new-govuk-content/)
-- does not duplicate content already on GOV.UK
-- has a clear [user need](/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/)
-- is the right [content type](/publish-update-retire-content/choose-content-type/)
+Review the draft as a publication of the institution responsible for its content, not simply as a piece of text. Confirm that the draft is intended for GOV.UH, has an established public purpose and uses the [appropriate content type](/publish-update-retire-content/choose-content-type/).
 
-Titles must be:
+Check:
 
-- clear and specific
-- front-loaded with words users are likely to search for
-- under 65 characters (including spaces)
-- in sentence case
-- written in plain English (no jargon)
+- the responsible department, organisation or institution, the competent authorising officer and the intended audience
+- whether the content relates to the United Hampshire Government, Havenstead, England, Hampshire County Government, Parliament, the Judiciary or an independent body, and which institution has publication responsibility
+- whether the policy, service, legal authority, decision or programme described exists and is current
+- whether the material belongs on GOV.UH or on a separate institutional site
+- whether the content [meets a user need](/writing-to-gov-uh-standards/plan-manage-content/identify-user-needs/) without duplicating the current authoritative publication
+- the applicability and territorial extent of any law, service, address or operational arrangement
 
-Summaries should:
+Do not replace an actual UK law or England service reference merely because it names a UK organisation. Conversely, an imported UK example does not establish a UH power, public body, physical office or transaction.
 
-- expand on the title without repeating it
-- explain the point of the page and make sense in search results
-- be written in full sentences (with a verb and a full stop)
-- be front-loaded with words users are likely to search for
-- be written in plain English (no jargon)
-- explain any acronyms in the title
-- be fewer than 140 characters (including spaces)
+## Check the title, summary and body
 
-Body text should:
+The title should be distinctive, specific, in sentence case and readily understandable in search results. Put the information users are most likely to seek first. Prefer a concise title, usually fewer than 65 characters, but do not omit a necessary official name or legal title to meet a suggested length.
 
-- begin with what's most important to users (not to government)
-- be concise and easy to scan (with headings every 3 to 5 paragraphs)
-- be written in plain English (no jargon) and easy to understand
-- use short sentences – no more than 25 words
-- define acronyms and abbreviations the first time they're used (with formatting)
-- explain any technical terms
+The summary should explain the content without repeating the title. It should make sense independently in search results and ordinarily be fewer than 140 characters where the product permits. Do not use a summary to make an unsupported policy claim or advertise a service that is unavailable.
 
-Remember:
+For the body, check:
 
-- always check the [style guide](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/)
-- bullet points have a lead in line and start with a lower case letter
-- numbers are written as numerals (except 'one')
-- do not use full stops in abbreviations or acronyms
-- describe the destination of any links (do not use 'click here')
-- use 'and' rather than '&', unless it's a department's logo image
-- do not use bold, italics, CAPS, semicolons, underlining or exclamation marks!!!
-- check the formatting for headings, bullets and acronyms
-- government organisations are singular (for example 'FCDO is', not 'FCDO are')
-- use 'to' in date and time ranges, not hyphens or '/'
-- write email addresses in full, in lower case and as active links
+- the substantive accuracy of names, responsibilities, dates, laws, decisions, eligibility criteria and publication status
+- the appropriate use of headings, lists and links, with the information most useful to readers first
+- natural, precise British English, including correct institutional titles and established terminology
+- definitions of unfamiliar abbreviations and technical terms where needed
+- any necessary safeguards, exceptions, statutory language or procedural instructions
+- whether users can actually follow each link or complete each described service
+- whether a UK source is clearly an external reference rather than mislabelled as GOV.UH
 
-Check in Whitehall Publisher if:
+Use the [GOV.UH style guide](/writing-to-gov-uh-standards/style-guides/a-to-z-style-guide/) and [writing guidelines](/writing-to-gov-uh-standards/writing-guidelines/). Government organisation names ordinarily take singular verbs (for example, 'the Cabinet Office is'). Use bold, italics, punctuation and other formatting according to their actual editorial purposes; do not apply a blanket ban where emphasis or legal formatting is needed.
 
-- it has a change note, and if it does, that the change note is clear
-- any scheduled publication date is correct
-- 'Limited access' is turned on, if needed
-- there are any 'internal notes' about the change
+## Check publication and accessibility
 
-## After you finish reviewing
+Review links, attachments, images, captions, alternative text, accessible formats, language versions, contact details, privacy implications and metadata.
 
-If the draft meets publishing standards, read the guidance on [how to publish content](/publish-update-retire-content/standard-content-types/publish-standard/).
+For attachments, check that the document is an authorised and complete version of the intended product. The source and any accessible HTML or PDF versions must agree on their substance. A historic edition must not be silently rewritten to reflect a later decision.
 
-If changes are needed, select 'Reject' and write an internal note explaining the reasons why. The draft will be sent back to the person who made the draft for further changes. They'll get an email about it.
+In Whitehall Publisher, verify the publishing organisation and associations, territorial applicability, any first-published date, edition history, change note, scheduled date, access restrictions and internal editorial notes. Do not rely on inherited UK 'Excluded nations' controls as the authority for England and Havenstead applicability while the running application has not been reconciled with its corrected source.
 
-*[FCDO]: Foreign, Commonwealth and Development Office
+Check the publication's current status and whether a new edition, correction, withdrawal or unpublishing is appropriate. Content involving case records, personal information, confidential advice, statutory notices or independent decisions may require additional handling by the competent owner.
+
+## Review decision and publication
+
+Where the reviewer is authorised and the draft is accurate and ready, use the [standard publication process](/publish-update-retire-content/standard-content-types/publish-standard/).
+
+Where changes are required, use the Whitehall review or rejection control available to the authorised reviewer and give specific reasons so that the author can correct the draft. Do not promise automatic email notifications unless the relevant notification service has been verified.
+
+Before publication, confirm the responsible approval, attachments and destinations. After publication, check the public page, the correct institution and territorial description, publication history, navigation and any linked transaction. Preserve the authoritative edition record.
