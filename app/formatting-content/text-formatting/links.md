@@ -67,5 +67,5 @@ If you're creating a translation for a language that reads from right to left �
 For example:
 
 ```
-(https://www.gov.uhrblx.com/help/cookies)[قم بتجديد قرص الضرائب الخاص بك].
+(https://www.gov.uhrblx.com/help/cookies)[غيّر إعدادات ملفات تعريف الارتباط].
 ```
