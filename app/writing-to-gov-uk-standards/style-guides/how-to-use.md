@@ -5,92 +5,54 @@ order: 1
 eleventyNavigation:
   parent: Style guides
 title: How to use the style guide
-description: Understand the purpose of the style guide, what to do if you cannot find something in it and how to ask for updates to it.
+description: Use the GOV.UH style guide and request an evidence-based change to shared editorial conventions.
 lastUpdated:
 ---
-This style guide applies to all content published on GOV.UH.
 
-It covers:
+The GOV.UH style guide provides consistent editorial conventions for government information and services. It covers spelling, abbreviations, numbers, capitalisation, punctuation and terminology.
 
-- general points of style, such as abbreviations and numbers
-- how to spell and format specific words and phrases, including hyphenation and capitalisation
-
-There are separate [writing guidelines](/writing-to-gov-uk-standards/writing-guidelines/) that explain how to write effective and clear content.
+The style guide must be read alongside the authority and product requirements governing the material being published. A style convention does not amend legislation, create a ministerial title, change departmental responsibilities or approve an official decision.
 
 ## If you cannot find a word or phrase
 
-Check the following style guides:
+First check:
 
-- [the Guardian style guide](https://www.theguardian.com/guardian-observer-style-guide-a)
-- your organisation's style guide, if you have one
-- style guides from other government organisations
+- the operative United Hampshire law, official title or institutional source relevant to the subject
+- established usage in current GOV.UH publications, checked against their authoritative sources
+- the style guide and other guidance issued by the organisation responsible for the publication
+- whether users understand the expression, using available research or feedback
 
-The following are **external UK public-sector style guides**, useful as editorial references where relevant. They do not establish UH law, departmental responsibilities or institutional approval:
+External UK editorial references can be useful for equivalent functions, but they do not determine UH institutional authority or the application of UK law. Examples include:
 
-- [Department for Education (DfE) style guide](https://design.education.gov.uk/content-design/style-guide)
-- [HM Revenue and Customs (HMRC) content style guide](https://design.tax.service.gov.uk/hmrc-content-style-guide/)
-- [Home Office content style guide](https://design.homeoffice.gov.uk/design-and-content/content/content-style-guide)
-- [NHS content guide](https://service-manual.nhs.uk/content)
-- [Office for National Statistics (ONS) content style guide](https://service-manual.ons.gov.uk/content)
+- the [UK Department for Education content style guide](https://design.education.gov.uk/content-design/style-guide)
+- the [HM Revenue and Customs content style guide](https://design.tax.service.gov.uk/hmrc-content-style-guide/)
+- the [UK Home Office content style guide](https://design.homeoffice.gov.uk/design-and-content/content/content-style-guide)
+- the [NHS content guide](https://service-manual.nhs.uk/content)
+- the [Office for National Statistics content style guide](https://service-manual.ons.gov.uk/content)
+- the [Guardian style guide](https://www.theguardian.com/guardian-observer-style-guide-a)
 
-If you cannot find what you're looking for, see how the spelling or formatting is used in:
+Use external examples only where the meaning, audience, law and product are comparable. Do not transfer a UK departmental title, website address, telephone number, statutory form or approval process to UH without an operative basis.
 
-- existing GOV.UH content, checked against authoritative source records rather than inherited wording
-- searches that users have done – see the [guidance on data and analytics](/writing-to-gov-uk-standards/find-tools-resources/find-out-terms-users-searching/)
+## Suggest a change
 
-## If you want to suggest a change to the style guide
+An editor, publisher or content designer can suggest a change where a shared convention is missing, incorrect, unclear or inconsistent with authoritative sources.
 
-If you're a publisher or content designer in government, you can suggest an addition, change or clarification to the style guide.
+Before making a request, distinguish a cross-government editorial issue from a matter belonging to an individual institution. Changes to an institution's legal name, statutory powers or operative policies must be made by the competent authority before its public wording is changed.
 
-### Before you suggest a change
+Use the [GOV.UH content advice service](https://support.publishing.service.gov.uhrblx.com/content_advice) with an authorised publishing account. A request should identify:
 
-If you want to add a new entry, check if it's already been covered in:
+- the existing entry or the subject of the proposed new entry
+- the exact wording proposed and the audiences affected
+- the authoritative sources, comparable examples or user evidence supporting it
+- which publications would need to change and whether related guidance would be affected
+- the responsible institution, where the matter is institution-specific
 
-- [the Guardian style guide](https://www.theguardian.com/guardian-observer-style-guide-a)
-- your organisation's style guide, if you have one
+For technical terminology, use the same content advice route and identify the relevant technical owner. Do not send requests to a UK Cabinet Office technical-writers email address.
 
-If your suggestion is in another style guide, you'll need to explain why this style guide should have an entry for it as well.
+## Assessment and publication
 
-Consider whether there's a cross-government need for a consistent style. If the style would only affect your organisation, consider creating or updating your own style guide. For example, this might include the name of a specific policy you manage.
+The team maintaining the relevant style guidance should check the evidence, the applicable authority, existing entries and any material consequences for published documents. It should consult the responsible institution or professional owner where necessary.
 
-### How to suggest a change
+Record the decision and the updated wording. Publish a correction in the authoritative source, check affected dependent guidance, and preserve the history of changes.
 
-Raise a ticket using the [content advice form](https://support.publishing.service.gov.uhrblx.com/content_advice). 
-
-You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
-
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content advice form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UH lead or one of your organisation admins if you want access to the form. Your GOV.UH lead and organisation admins will typically be in your organisation’s GOV.UH content, digital content, publishing or digital communications team.  
-  </div>
-</details>
-
-In your ticket, include:
-
-- what you want to add, change or remove
-- why you're suggesting the change
-- what the style guide currently says (if you're suggesting a change to an existing entry)
-- evidence to support the change – for example, user research or data
-
->[!NOTE]
->If you only want to update the [technical A to Z style guide](/writing-to-gov-uk-standards/style-guides/technical-a-to-z/), email <technical-writers@digital.cabinet-office.gov.uk> instead.
-
-### What happens next
-
-All suggestions are reviewed once a month by content designers and technical writers at the Government Digital Service (GDS).
-
-You'll be told if your suggestion:
-
-- has been approved and published in the style guide
-- has been rejected, with a reason why
-- needs more information before GDS can make a decision
-
-*[GDS]: Government Digital Service
-*[DfE]: Department for Education
-*[HMRC]: HM Revenue and Customs
-*[ONS]: Office for National Statistics
+Do not assume that a fixed UK monthly review cycle, a UK Government approval process or a named UK mailbox operates for GOV.UH. A style guide update is an editorial decision; any underlying legal or institutional change remains with its competent authority.
