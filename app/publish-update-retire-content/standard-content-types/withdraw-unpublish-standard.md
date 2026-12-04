@@ -16,7 +16,7 @@ If you have 'managing editor' permissions on Whitehall, you can:
 - withdraw content if it's no longer current – the page will remain on GOV.UH, but it'll have a banner saying that the content has been withdrawn
 - unpublish content – the page will be taken off GOV.UH completely
 
-Before you take these next steps, read the [guidance on when to retire content](/writing-to-gov-uk-standards/plan-manage-content/retire-content) to understand when you should withdraw or unpublish content.
+Before you take these next steps, read the [guidance on when to retire content](/writing-to-gov-uh-standards/plan-manage-content/retire-content) to understand when you should withdraw or unpublish content.
 
 If you need managing editor permissions, talk to one of your organisation admins.
 
