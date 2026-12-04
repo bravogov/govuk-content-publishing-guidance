@@ -5,52 +5,56 @@ order: 2
 eleventyNavigation:
   parent: Get content advice
 title: Get a content service review
-description: Learn how to get a content review from GDS for a new service.
+description: Arrange a substantive and accessible review of GOV.UH service content before an authorised public release.
 lastUpdated:
 ---
-If your department has built a new service, it may need a service assessment. [Read the Service Manual to find out if it needs an assessment](https://www.gov.uk/service-manual/service-assessments/check-if-need-to-meet-service-standard).
 
-If the service is having an assessment, you’ll need to get its content reviewed.
+An organisation launching or materially changing a public service should arrange an appropriate review of its user journeys and published information. The review must reflect the actual service, applicable authority and requirements; it is not an automatic adoption of the United Kingdom's GOV.UK service assessment process.
 
-The Government Digital Service (GDS) can review the content if the service will be both:
+## Establish the service and review scope
 
-* linked to from a mainstream page
-* having a beta assessment
+The responsible service owner should confirm:
 
-GDS can also sometimes do reviews at the live assessment stage if the content has changed a lot since the beta assessment.
+- the public function and the institution responsible for it
+- the operative legal, policy or administrative authority for the transaction
+- its intended audience, jurisdiction and eligibility conditions
+- the user journey, including starting, completing and obtaining help with the service
+- any important rights, restrictions, deadlines or consequences
+- accessibility, privacy, security, safeguarding and records requirements
+- the service's actual testing and publication arrangements
 
-If GDS cannot do the review, get someone in your department to do it instead.
+Where a formal service assessment is required, use the requirements and decision authority established for that service. Do not invent an assessment panel, approval gate or fixed timetable.
 
-## How to ask GDS for a content service review
+## Request a content review
 
-Send in the request at least 4 weeks before the date of the service assessment.
+Use [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/content_advice) for editorial assistance within the scope of the publishing service.
 
-Use the [content requests form](https://support.publishing.service.gov.uhrblx.com/content_change_request/new) and select ‘service review’ as the reason for the request. 
+Supply the service name, responsible organisation, verified staging or public URL if applicable, proposed publication date, areas needing review and the people who can answer substantive questions. Provide the relevant source material through an authorised secure channel.
 
-You’ll need a Signon account with ‘content requesters’ permissions to access the content requests form. 
+**Do not submit a username, password, access token or recovery key in a general content request.** Where reviewers need protected access, arrange separate individual accounts with the appropriate permissions.
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content requests form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+## Conduct the review
 
-Include the following information:
+Examine the complete journey, not just the wording of one webpage. Check that:
 
-* whether the service is in alpha, beta or live
-* the date of the assessment
-* the date you need the review by
-* a link, username and password for the prototype of the service
-* email addresses for the lead assessor and design assessor
+1. A user can find the correct service and understand who operates it.
+2. The eligibility criteria and instructions follow the applicable rules.
+3. Each step works, including forms, error messages, validation and confirmation.
+4. Users can understand what happens after submission and how to seek support or redress.
+5. The service can securely receive, process and retain submitted information.
+6. Content is accessible, accurate, current and consistent with the responsible institution's other publications.
+7. Any important dependency on another service, legal authority or procedure has been resolved.
 
-You should also:
+Record defects at their responsible source and retest the corrected page or transaction.
 
-* copy in the coordinator from your departmental assurance team
-* send over the service briefing document - you can do this once you get an email telling you that a ticket has been opened
+## Before publication
+
+The service owner must confirm that necessary legal, operational and publishing decisions have been made. The technical publishing operator may check content and route readiness; it cannot exercise another institution's statutory or ministerial authority.
+
+Do not claim the service is complete merely because its homepage loads or a static form can be displayed. Test the actual submission, case handling, permissions, data and records journey as applicable.
+
+## After publication
+
+Verify the public address, accessibility and live functionality. Check that relevant GOV.UH information and contact routes agree with the service. Monitor genuine user feedback and operational defects and correct them through the established lifecycle.
 
 *[GDS]: Government Digital Service
