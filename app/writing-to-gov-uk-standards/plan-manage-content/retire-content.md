@@ -103,7 +103,7 @@ See an [example of what history mode looks like](https://www.gov.uk/government/p
 
 History mode is applied to content when:
  
-+ there's a new government, such as after a general election or if there's a new Prime Minister 
++ there's a new government, such as after a general election or a change of Chief Minister 
 + the 'first published' date of the content (or the 'delivered on' date for a speech) is during a previous government 
 + it’s a [standard content type on Whitehall Publisher](/publish-update-retire-content/standard-content-types/) which is eligible for history mode
 
