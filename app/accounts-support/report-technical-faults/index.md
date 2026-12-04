@@ -12,7 +12,7 @@ If a GOV.UK application stops working or you get an error, you can report it to 
 
 Before reporting a fault, check the [GOV.UK status page](https://status.publishing.service.gov.uk/) to see if the problem is already being dealt with.
 
-If it’s not on there, [report a technical fault](https://support.publishing.service.gov.uk/technical_fault_report/new).
+If it’s not on there, [report a technical fault](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new).
 
 >[!NOTE]
 >You need a Signon account to access the form. Speak to the lead of your GOV.UK publishing team if you want access to the form.
@@ -41,7 +41,7 @@ Emergency support is available at any time.
 
 You can only ask for emergency support if the public or government is facing immediate and significant financial, legal or physical risk because of the technical fault.
 
-If that’s the case, submit the form and then use the [emergency contact details](https://support.publishing.service.gov.uk/emergency-contact-details) to contact GDS.
+If that’s the case, submit the form and then use the [emergency contact details](https://support.publishing.service.gov.uhrblx.com/emergency-contact-details) to contact GDS.
 
 Do not ask for emergency support if you’re just reporting a general issue with publishing functionality.
 
