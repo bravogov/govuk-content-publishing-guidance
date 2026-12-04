@@ -5,139 +5,59 @@ order: 3
 eleventyNavigation:
   parent: Publishing during national events
 title: National emergencies
-description: Understand the process for publishing on GOV.UK during a national emergency.
+description: Publish verified emergency information within United Hampshire government responsibilities.
 lastUpdated:
 ---
 
-The government will use GOV.UK to publish information for the public in the event of a national emergency.
+This guidance explains the editorial steps for publishing verified emergency information on GOV.UH. It does not confer emergency powers or responsibility for operational response.
 
-## Who is involved
+A physical emergency affecting England's transport, roads, buildings or other devolved services is normally a matter for Hampshire County Government (HCG) and the relevant competent authority. Do not treat Havenstead as having equivalent physical infrastructure. Publish such information on GOV.UH only where a United Hampshire government function or cross-country responsibility actually requires it.
 
-A lead agency will co-ordinate publishing. The Civil Contingencies Secretariat decides which agency this is.
+## Identify the responsible authority
 
-The lead agency must make sure that:
+The organisation responsible under the applicable emergency arrangements supplies and verifies the information. Its authorised communications or publishing lead identifies what users need, the source, the effective time, the affected services or country, and any safeguards.
 
-+ GOV.UK provides a single source of government information on the emergency
-+ there is a high quality user journey between information published by different agencies responding to the emergency
+The publishing team must distinguish an official decision from an allegation or an unconfirmed report. Confirm who owns updates and how an incorrect message will be corrected or withdrawn.
 
-The Cabinet Office Briefing Room (COBR) is also likely to be involved.
+## Publish a destination page
 
-The Government Digital Service (GDS) can provide emergency support. If needed, they can put the GOV.UK homepage into national emergency mode.
+Use the existing [Accord (Whitehall Publisher) guidance](/publish-update-retire-content/standard-content-types/news-articles/) where a news article is the appropriate product. Another established content type may be more suitable for a continuing service incident.
 
-## What to do
+The page should explain:
 
-The lead agency should nominate a co-ordinator - for example, the head of its digital team.
+- what has happened, based on verified information
+- which United Hampshire services or responsibilities are affected
+- what users need to do and when
+- where verified updates will appear
+- how and when the notice will be reviewed or withdrawn
 
-The co-ordinator should then work through the following steps:
+Do not fabricate transport closures, telephone hotlines, physical offices or access routes. Where the incident affects an England service, link to the relevant HCG information if a verified public destination exists.
 
-1. Create a destination page on GOV.UK.
-2. Contact GDS to deploy the GOV.UK 'national emergency' homepage (if needed).
-3. Organise further publishing with other agencies.
+## Request any sitewide alert
 
-## Step 1: Create a destination page on GOV.UK
+A national alert on the GOV.UH homepage or across the site is a separate publishing action. Confirm that the alert facility is working, that the request has the required institutional authorisation, and that the incident merits such prominence.
 
-The government will promote a single page on GOV.UK as the destination for users who need information about the emergency.
+Use the actual [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/emergency-contact-details) arrangements available to authorised Signon users. Do not assume that an emergency telephone number, round-the-clock helpdesk or fixed deployment time exists.
 
-It should start with important information for the public, and then link out to more detailed information. The [Woolwich newsroom article](https://www.gov.uk/government/news/woolwich-incident-government-response) is a good example of this.
+If a sitewide alert cannot be published, use the available verified publication and notification routes. Record the authorisation, message, publication time and withdrawal criteria.
 
-A link to the destination page should be given to the news media.
+### Writing the alert
 
-### How to publish the page
+Use a brief headline and plain, actionable wording. Keep the content accessible on small screens and assistive technology. A mobile device is an access method, not evidence that Havenstead has telephone services.
 
-The co-ordinator from the lead agency needs to publish the page in Whitehall Publisher.
-
-Typically the page will use the [news article type](/publish-update-retire-content/standard-content-types/news-articles/), but this is flexible. For example, a co-ordinator could use:
-
-- a [topical event page](/publish-update-retire-content/promotional-social/topical-events/) (this requires GDS approval)
-- a [travel advice page](https://www.gov.uk/foreign-travel-advice), in the case of an overseas crisis
-- an existing guide, in the case of a farming crisis
-
-The page's title should include keywords specific to the incident, but be broad enough to allow for updates, for example:
-
-+ Woolwich incident: government response
-+ Woolwich incident: government updates
-+ Woolwich incident: government information and advice
-
-The new page should go live straight away once published.
-
-### Updating the page
-
-The page should be updated frequently as the emergency situation changes.
-
-Make sure the page does not become cluttered. When you add new information, check the page is still well-organised and users can find what they need.
-
-For significant changes, change notes must be used to describe how the page has changed. The updated page will then appear in GOV.UK latest news feeds and email alerts.
-
-Updates should go live within 5 minutes of publishing.
-
-## Step 2: Contact GDS to deploy the GOV.UK 'national emergency' homepage
-
-Only do this if the emergency poses an immediate risk to life and demands immediate mass public action.
-
-The co-ordinator in the lead agency needs to call the GDS emergency phone number.
-
-They can find the phone number under 'Update GOV.UK following a national emergency' on the [emergency contact details page](https://support.publishing.service.gov.uk/emergency-contact-details). They need a [Signon account](/accounts-support/manage-accounts-training/publishing-accounts-permissions/) to access that page.
-
-GDS will confirm their identity and verify that the emergency is of an appropriate scale to deploy the GOV.UK emergency homepage.
-
-It takes 30 minutes to deploy the emergency homepage.
-
-The emergency homepage features a prominent red banner. The banner also appears in a less prominent form at the top of every page on GOV.UK.
-
-### What goes on the banner
-
-The co-ordinator will need to provide:
-
-+ wording for the banner
-+ a link to the destination page created in Step 1
-
-Follow the banner wording guidance. GDS can provide out-of-hours content design support. The emergency contact will be able to put the co-ordinator in touch.
-
-### Banner wording
-
-The banner is made up of 3 parts:
-
-+ headline - 30 characters or less
-+ body text - 2 sentences or less, including any important, practical messages for users
-+ link - an optional link to the destination page
-
-Strip any formatting (such as bold text) from the banner wording.
-
-Content for the banner should be brief and clear. Users are likely to:
-
-+ be in stressful situations
-+ need to take immediate action
-+ read the banner on a mobile phone
-
-Because the banner will display on every page of GOV.UK, it will also affect how usable the whole site is.
-
-Examples:
+Example of **illustrative wording only**, not a report of a current incident:
 
 > [!NOTE]
-> Headline: London security incident
-> Body text: There has been a major incident in central London. Public transport is suspended in Zone 1.
-> Link: Find out about the government's response to the incident.
+> **Headline:** Important service notice
+>
+> **Text:** An essential United Hampshire online service is unavailable. Use the linked guidance for verified information and the next update.
+>
+> **Link:** Read the latest service information.
 
-> [!NOTE]
-> Headline: Flooding in south west England
-> Body text: There are severe floods and storms across the south west of England. The M5 motorway is closed.
-> Link: Find out about the government's response to the flooding.
+## Coordinate updates
 
-## Step 3: Organise further publishing with other agencies
+The responsible organisation and the GOV.UH publishing team should use established, secure channels to coordinate further updates, reviews and any withdrawal.
 
-As soon as possible after a severe crisis has been identified, the lead agency and a member of the GOV.UK programme team should arrange a conference call. The conference call will include representatives from the digital teams in relevant departments.
+Keep a single authoritative destination where appropriate. Publish changes accurately, link from the relevant organisation pages, and check that other institutions' messages do not contradict the authorised information. Do not claim that another government organisation has acted or that a physical service is affected without evidence.
 
-GDS will choose a single content-related point of contact to help with any further publishing.
-
-This conference call, and follow-up calls and documentation, will establish:
-
-+ promotion of the agreed single destination from departmental homepages and social media
-+ content responsibilities of different departments
-
-If the emergency is severe, GDS can also help with analysis of:
-
-+ search terms used by citizens, to ensure content is optimised
-+ performance of destination content (bounce rates, user journeys)
-
-*[COBR]: Cabinet Office Briefing Room
 *[GDS]: Government Digital Service
