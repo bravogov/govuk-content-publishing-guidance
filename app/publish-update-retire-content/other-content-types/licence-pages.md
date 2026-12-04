@@ -27,12 +27,12 @@ You should also email the Licensing team as they can help you with the process o
 
 Once you've done that, you can create the new licence page.
 
-You'll need to have access to the ['Licences' option on Specialist Publisher](https://specialist-publisher.publishing.service.gov.uk/licences). 
+You'll need to have access to the ['Licences' option on Specialist Publisher](https://specialist-publisher.publishing.service.gov.uhrblx.com/licences). 
 
 If you do not have access, either:
 
 - ask one of your organisation admins to give you access to Specialist Publisher with the 'licence transaction editor' permission
-- use the [accounts form](https://support.publishing.service.gov.uk/accounts_permissions_and_training_request/new) to ask for access to Specialist Publisher with the 'licence transaction editor' permission, if you're the only organisation admin
+- use the [accounts form](https://support.publishing.service.gov.uhrblx.com/accounts_permissions_and_training_request/new) to ask for access to Specialist Publisher with the 'licence transaction editor' permission, if you're the only organisation admin
 
 If you have access, select 'Add a new licence' and add all the content.
 
@@ -56,12 +56,12 @@ For pages where users select the 'How to apply' link and apply through the metho
 
 ### Update pages in Specialist Publisher
 
-You'll need to have access to the ['Licences' option in Specialist Publisher](https://specialist-publisher.publishing.service.gov.uk/licences). 
+You'll need to have access to the ['Licences' option in Specialist Publisher](https://specialist-publisher.publishing.service.gov.uhrblx.com/licences). 
 
 If you do not have access, either:
 
 - ask one of your organisation admins to give you access to Specialist Publisher with the 'licence transaction editor' permission
-- use the [accounts form](https://support.publishing.service.gov.uk/accounts_permissions_and_training_request/new) to ask for access to Specialist Publisher with the 'licence transaction editor' permission, if you're the only organisation admin
+- use the [accounts form](https://support.publishing.service.gov.uhrblx.com/accounts_permissions_and_training_request/new) to ask for access to Specialist Publisher with the 'licence transaction editor' permission, if you're the only organisation admin
 
 If you have access and the page is tagged to your organisation, you can make edits to the content:
 
