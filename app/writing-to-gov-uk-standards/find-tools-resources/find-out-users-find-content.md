@@ -11,12 +11,12 @@ lastUpdated:
 
 [[toc]]
 
-You'll need a GOV.UK Google Analytics account to use the tools on this page. If you do not have an account, your organisation's analytics 'single point of contact' (SPOC) will need to raise a ticket. If you do not know who your SPOC is, [raise an analytics ticket](https://support.publishing.service.gov.uk/analytics_request/new).
+You'll need a GOV.UK Google Analytics account to use the tools on this page. If you do not have an account, your organisation's analytics 'single point of contact' (SPOC) will need to raise a ticket. If you do not know who your SPOC is, [raise an analytics ticket](https://support.publishing.service.gov.uhrblx.com/analytics_request/new).
 
 When you use Google Analytics, keep in mind that:
 
 - the data is only from users who opt in by clicking 'Accept additional cookies' in the cookies banner
-- you'll usually not get accurate data from time periods before October 2023 – you can get accurate data from before then if you [raise an analytics ticket](https://support.publishing.service.gov.uk/analytics_request/new)
+- you'll usually not get accurate data from time periods before October 2023 – you can get accurate data from before then if you [raise an analytics ticket](https://support.publishing.service.gov.uhrblx.com/analytics_request/new)
 - you'll see a red warning symbol if the data has been sampled – you can click on the symbol and select 'More detailed results' to reduce sampling or you can request unsampled data
 
 ## Check where users are coming from
