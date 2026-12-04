@@ -78,7 +78,7 @@ Use the speech content type if you’re publishing content from a minister or a 
 - ministerial speech or statement intended for public release, with any formal parliamentary statement recorded separately by Parliament
 - authored article
 
-Do not introduce a specialist content type that is outside the established United Hampshire service and publication scope.
+Do not introduce a specialist content type that is outside the established UH service and publication scope.
 
 ## If you’re providing information about the government’s work
 
@@ -123,7 +123,7 @@ For other statistical data, use the statistics announcements and statistics publ
 
 ## If you’re collecting information about a worldwide organisation
 
-Use worldwide organisation pages only for bodies actually established by competent United Hampshire authority and covered by an approved publication arrangement.
+Use worldwide organisation pages only for bodies actually established by competent UH authority and covered by an approved publication arrangement.
 
 Use one of the worldwide pages content types.
 

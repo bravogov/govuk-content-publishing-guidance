@@ -10,7 +10,7 @@ lastUpdated:
 
 A publication scheme lists the classes of information that the organisation makes available. Most government organisations are required to have a publication scheme.
 
-For United Hampshire organisations, check the Information Commission's issued Model Publication Scheme and prepare an organisation-specific Guide to Information using the categories below. Check the organisation's actual publications, records, information rights arrangements and competent adoption decision before describing a scheme as adopted. Do not use another department's search links, contact details or procedures as if they belong to your organisation.
+For UH organisations, check the Information Commission's issued Model Publication Scheme and prepare an organisation-specific Guide to Information using the categories below. Check the organisation's actual publications, records, information rights arrangements and competent adoption decision before describing a scheme as adopted. Do not use another department's search links, contact details or procedures as if they belong to your organisation.
 
 Use the template in the next section and, where appropriate:
 

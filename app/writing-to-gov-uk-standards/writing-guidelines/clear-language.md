@@ -24,9 +24,9 @@ There will also be some users who do not have English as their first language, p
 
 The GOV.UH audience includes:
 
-- anyone living in United Hampshire
-- United Hampshire citizens living abroad
-- people abroad who want to do business in or travel to United Hampshire
+- anyone living in UH
+- UH citizens living abroad
+- people abroad who want to do business in or travel to UH
 
 This means the government must communicate in a way that most people understand.
 

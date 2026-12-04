@@ -5,13 +5,13 @@ order: 3
 eleventyNavigation:
   parent: Publishing during national events
 title: National emergencies
-description: Publish verified emergency information within United Hampshire government responsibilities.
+description: Publish verified emergency information within UH government responsibilities.
 lastUpdated:
 ---
 
 This guidance explains the editorial steps for publishing verified emergency information on GOV.UH. It does not confer emergency powers or responsibility for operational response.
 
-A physical emergency affecting England's transport, roads, buildings or other devolved services is normally a matter for Hampshire County Government (HCG) and the relevant competent authority. Do not treat Havenstead as having equivalent physical infrastructure. Publish such information on GOV.UH only where a United Hampshire government function or cross-country responsibility actually requires it.
+A physical emergency affecting England's transport, roads, buildings or other devolved services is normally a matter for Hampshire County Government (HCG) and the relevant competent authority. Do not treat Havenstead as having equivalent physical infrastructure. Publish such information on GOV.UH only where a UH government function or cross-country responsibility actually requires it.
 
 ## Identify the responsible authority
 
@@ -26,7 +26,7 @@ Use the existing [Accord (Whitehall Publisher) guidance](/publish-update-retire-
 The page should explain:
 
 - what has happened, based on verified information
-- which United Hampshire services or responsibilities are affected
+- which UH services or responsibilities are affected
 - what users need to do and when
 - where verified updates will appear
 - how and when the notice will be reviewed or withdrawn
@@ -50,7 +50,7 @@ Example of **illustrative wording only**, not a report of a current incident:
 > [!NOTE]
 > **Headline:** Important service notice
 >
-> **Text:** An essential United Hampshire online service is unavailable. Use the linked guidance for verified information and the next update.
+> **Text:** An essential UH online service is unavailable. Use the linked guidance for verified information and the next update.
 >
 > **Link:** Read the latest service information.
 

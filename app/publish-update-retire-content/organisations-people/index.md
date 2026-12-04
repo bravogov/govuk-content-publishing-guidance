@@ -17,4 +17,4 @@ These are:
 * group pages (for groups within organisations, such as policy advisory groups)
 * organisation pages (such as departments, agencies or arms length bodies)
 * people and role pages (such as ministers or senior department staff)
-* worldwide pages (which cover United Hampshire Government organisations operating abroad, news stories about the work they do and links to services they run)
+* worldwide pages (which cover UH government organisations operating abroad, news stories about the work they do and links to services they run)

@@ -5,11 +5,11 @@ order: 4
 eleventyNavigation:
   parent: Attachments
 title: Prepare official documents 
-description: Prepare government papers and attachments according to applicable United Hampshire parliamentary procedures.
+description: Prepare government papers and attachments according to applicable UH parliamentary procedures.
 lastUpdated:
 ---
 
-Official documents include papers formally presented or laid before the United Hampshire Parliament under the applicable procedure. A Government publication is not a parliamentary paper merely because it concerns Parliament. Types include:
+Official documents include papers formally presented or laid before the UH Parliament under the applicable procedure. A Government publication is not a parliamentary paper merely because it concerns Parliament. Types include:
 
 - command papers
 - papers presented to, or ordered for publication by, the House of Commons
@@ -23,14 +23,14 @@ You should create and attach different accessible versions of the document. That
 - HTML versions
 - accessible PDF or PDF/A versions where a fixed-layout, print or archival copy is required
 
-Follow the United Hampshire guidance on publishing accessible documents and the requirements of the institution responsible for the authoritative paper.
+Follow the UH guidance on publishing accessible documents and the requirements of the institution responsible for the authoritative paper.
 
 ## Create a new official document
 
 All versions of official documents must contain the:
 
 - title
-- correct rights holder and licensing statement; do not describe third-party content as United Hampshire Crown copyright
+- correct rights holder and licensing statement; do not describe third-party content as UH Crown copyright
 - ISBN or other publication identifier where actually assigned and applicable
 
 You’ll need to add additional details to the document depending on what type of official document they are.
@@ -39,7 +39,7 @@ You’ll need to add additional details to the document depending on what type o
 
 Command papers must also have:
 
-- the correct presentation statement, naming the responsible United Hampshire authority and the parliamentary procedure actually used
+- the correct presentation statement, naming the responsible UH authority and the parliamentary procedure actually used
 - the actual date of presentation or laying, supported by the authoritative parliamentary record
 - the official paper number, but only where the authorised numbering arrangements assign one
 
@@ -47,13 +47,13 @@ Command papers must also have:
 
 papers presented to, or ordered for publication by, the House of Commons must also have:
 
-- the correct statement of presentation or laying, citing the United Hampshire enactment or parliamentary procedure that applies
+- the correct statement of presentation or laying, citing the UH enactment or parliamentary procedure that applies
 - the date on which the House actually ordered publication, if such an order was made
 - the House paper number, if assigned by the competent parliamentary authority
 
 ### Unnumbered act papers
 
-Papers laid pursuant to an enactment must identify the applicable United Hampshire provision and the actual laying or presentation procedure. Do not claim that the ordinary Houses received a transitional paper unless the required parliamentary act occurred.
+Papers laid pursuant to an enactment must identify the applicable UH provision and the actual laying or presentation procedure. Do not claim that the ordinary Houses received a transitional paper unless the required parliamentary act occurred.
 
 ## Update already published official documents
 

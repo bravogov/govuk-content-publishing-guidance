@@ -398,7 +398,7 @@ The different options for describing 'closed' organisations each generate slight
   <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">No longer part of central government</th>
       <td class="govuk-table__cell">Organisation is still operational, but no longer part of central government.</td>
-      <td class="govuk-table__cell">“[name of organisation] is now independent of the United Hampshire Government”. [Note: link to the organisation’s website in the text summary field].</td>
+      <td class="govuk-table__cell">“[name of organisation] is now independent of the UH Government”. [Note: link to the organisation’s website in the text summary field].</td>
       <td class="govuk-table__cell">Design Council</td>
     </tr>
   <tr class="govuk-table__row">

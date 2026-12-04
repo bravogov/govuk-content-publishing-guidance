@@ -41,7 +41,7 @@ You need to choose a file type based on the purpose of your attachment and the c
 | Easy Read documents | Provide an accessible version in a format suitable for the intended audience. HTML may be appropriate; use a tested PDF where the layout requires it |
 | Formal decisions and other fixed-layout official records | Use an authoritative, accessible publication format. PDF/A supports preservation but is not a security mechanism or proof against alteration |
 | Statistical data | Use either ODS (if people need to read the data) or CSV (if machines need to read the data) |
-| Official papers presented or laid under applicable United Hampshire parliamentary procedure | Use accessible HTML and an authoritative PDF or PDF/A where the paper requires a fixed-layout record |
+| Official papers presented or laid under applicable UH parliamentary procedure | Use accessible HTML and an authoritative PDF or PDF/A where the paper requires a fixed-layout record |
 
 The following file formats may be appropriate for particular products. Their presence in this list does not establish that the current GOV.UH service accepts them; confirm the supported formats with the publishing team:
 

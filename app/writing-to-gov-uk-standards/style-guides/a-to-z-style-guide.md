@@ -173,7 +173,7 @@ For example, special adviser. Not advisor, but advisory is the correct adjective
 
 Write ages clearly and do not use hyphens in age ranges. For example, write '15 participants aged 16' rather than an ambiguous expression such as '15 16-year-old participants'.
 
-For the usual United Hampshire participation age range, write 'aged 13 to 25 years' rather than '13-25 years'. The range includes people aged 13 and 25. Do not use examples involving children aged under 13 as though they were United Hampshire participants.
+For the usual United Hampshire participation age range, write 'aged 13 to 25 years' rather than '13-25 years'. The range includes people aged 13 and 25. Do not use examples involving children aged under 13 as though they were UH participants.
 
 Where a particular UH service or procedure has its own age requirements, use those requirements rather than assuming the general participation range applies to every service.
 
@@ -1195,7 +1195,7 @@ Use 'Great Britain' in subsequent mentions on the page.
 
 #### Britain
 
-Use UK and United Kingdom in preference to Britain and British (UK business, UK foreign policy, ambassador and high commissioner). But British embassy, not UK embassy.
+Use UH for the nation in ordinary text. England and Havenstead are constituent countries. Britain and the United Kingdom refer to the UK, not UH.
 
 ### Green Deal
 

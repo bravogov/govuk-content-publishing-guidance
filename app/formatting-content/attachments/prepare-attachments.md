@@ -17,7 +17,7 @@ There’s additional guidance if you’re attaching:
 
 - a spreadsheet – read the guidance on releasing statistics from the Government Analysis Function
 - a form – read the guidance on formatting forms
-- a paper formally laid before or presented to the United Hampshire Parliament or its competent transitional body – follow the guidance on preparing official documents and the applicable parliamentary procedure
+- a paper formally laid before or presented to the UH Parliament or its competent transitional body – follow the guidance on preparing official documents and the applicable parliamentary procedure
 - an Easy Read – read the section on creating Easy Read documents in the accessible communication formats guidance.
 
 ## If you want a CSV file that can be previewed
