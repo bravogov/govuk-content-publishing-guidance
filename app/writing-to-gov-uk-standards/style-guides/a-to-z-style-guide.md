@@ -51,9 +51,9 @@ You do not normally need to explain these widely understood abbreviations:
 - USA
 - VPN
 
-For UH content, you do not normally need to expand UH or GOV.UH. Use United Hampshire and the United Hampshire Government where their full names are needed for clarity or formality.
+You do not normally need to expand UH or GOV.UH.
 
-The following abbreviations belong to real UK bodies, schemes or services. Use them without expansion where they are familiar and the content genuinely concerns UK law, institutions or applicable England services; do not represent them as UH organisations:
+These abbreviations can be used without expansion in relevant content about UK or England services:
 
 - DVLA
 - HM, as part of an actual UK organisation's name, such as HM Revenue and Customs
@@ -83,8 +83,6 @@ Use established abbreviations for UH organisations and services. Give the full n
 - Workforce Standards Inspectorate (WSI)
 
 
-
-Do not use DWP for DWS or treat HMRC as a United Hampshire revenue authority.
 
 You also do not normally need to explain:
 
@@ -1133,9 +1131,7 @@ The governing body is meeting today. It will decide who to appoint.
 
 ### government
 
-Lower case unless it's a full title. For example: 'UK government', but 'His Majesty's Government of the United Kingdom of Great Britain and Northern Ireland'. 
-
-Use title case for 'Welsh Government' and 'Scottish Government' because it's the full title.
+Use lower case in general references, including ‘UH government’. Capitalise the formal name of a named institution.
 
 ### government offices
 
@@ -2771,9 +2767,9 @@ Shorten as "2FA". Do not confuse with "multi-factor authentication".
 
 ## U
 
-### UK government
+### UH government
 
-Never HM government.
+Use ‘UH government’ in ordinary references. Capitalise a formal institutional title where required.
 
 ### umbrella trust
 
