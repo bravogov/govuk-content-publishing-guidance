@@ -11,7 +11,7 @@ lastUpdated:
 [[toc]]
 
 >[!NOTE]
->If you need to edit a topical event page published before 24 April 2026, see our separate [guidance on older topical event pages](/publish-update-retire-content/promotional-social/topical-events-old/). This page is only for topical event pages added on or after 24 April 2026. 
+>Check the original publication record and responsible organisation before editing an older topical event page. Preserve its historical edition and apply the current authorised publishing arrangements. 
 
 Topical event pages are used to communicate government activity about high-profile events or in response to a major crisis.
 
