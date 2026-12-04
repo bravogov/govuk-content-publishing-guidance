@@ -16,24 +16,24 @@ See an [example of a local transaction page](https://www.gov.uk/pay-council-tax)
 
 ## Add or remove a local transaction page
 
-[Send a content request to the Government Digital Service (GDS)](https://support.publishing.service.gov.uk/content_change_request/new).
+[Send a content request to the Government Digital Service (GDS)](https://support.publishing.service.gov.uhrblx.com/content_change_request/new).
 
 ## Update content
 
 Any updates to the page other than the search results must be done by GDS, similar to how mainstream pages are updated.
 
-[Send a content request to GDS](https://support.publishing.service.gov.uk/content_change_request/new).
+[Send a content request to GDS](https://support.publishing.service.gov.uhrblx.com/content_change_request/new).
 
 > [!NOTE]
-> If you want to update the address or contact details found in the results of ['Contact your local registration office'](https://www.gov.uk/contact-electoral-registration-office), you need to [raise a technical fault request](https://support.publishing.service.gov.uk/technical_fault_report/new) instead. The GDS content team cannot update them.
+> If you want to update the address or contact details found in the results of ['Contact your local registration office'](https://www.gov.uk/contact-electoral-registration-office), you need to [raise a technical fault request](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new) instead. The GDS content team cannot update them.
 
 ## Manage links
 
-You will need access to [Local Links Manager](https://local-links-manager.publishing.service.gov.uk/services).
+You will need access to [Local Links Manager](https://local-links-manager.publishing.service.gov.uhrblx.com/services).
 
 If you do not have access, one of your organisation admins can help with this.
 
-If you're the only organisation admin, use the [accounts form](https://support.publishing.service.gov.uk/change_existing_user_request/new) to ask for access to Local Links Manager.
+If you're the only organisation admin, use the [accounts form](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new) to ask for access to Local Links Manager.
 
 ### Check links
 
@@ -87,7 +87,7 @@ You cannot mark links as 'Missing' using this method. You'll need to go to each 
 
 ### Update the name of a council
 
-If the wrong council shows up when users enter a particular postcode, [send a technical fault report to GDS](https://support.publishing.service.gov.uk/technical_fault_report/new).
+If the wrong council shows up when users enter a particular postcode, [send a technical fault report to GDS](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new).
 
 This might be because:
 
