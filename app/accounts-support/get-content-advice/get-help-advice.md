@@ -26,7 +26,7 @@ It may be a quick question about content you’re working on or a request for a 
 * clearly explain what you need
 * give a deadline
   
-[Ask for advice from GDS](https://support.publishing.service.gov.uk/content_advice_request/new).
+[Ask for advice from GDS](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new).
 
 You’ll need a Signon account with ‘content requesters’ permissions to access the content advice form. 
 
@@ -44,7 +44,7 @@ You’ll need a Signon account with ‘content requesters’ permissions to acce
 
 ### Emergency support for publishing requests 
 
-If you have an emergency relating to publishing to GOV.UK, use the [GOV.UK emergency contact details](https://support.publishing.service.gov.uk/emergency-contact-details). You’ll need a Signon account to access those details.
+If you have an emergency relating to publishing to GOV.UK, use the [GOV.UK emergency contact details](https://support.publishing.service.gov.uhrblx.com/emergency-contact-details). You’ll need a Signon account to access those details.
 
 You should only use these emergency contact details when:
 
