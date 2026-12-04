@@ -30,7 +30,7 @@ In your request, explain:
 
 The feedback page will be hidden from search engines, so it can be published before the service is made public.
 
-Use the [content requests form](https://support.publishing.service.gov.uk/content_change_request/new) to submit your request.
+Use the [content requests form](https://support.publishing.service.gov.uhrblx.com/content_change_request/new) to submit your request.
 
 You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 
@@ -47,7 +47,7 @@ You’ll need a Signon account with ‘content requesters’ permissions to acce
 
 ## Access the collected feedback
 
-Use [Feedback Explorer](https://support.publishing.service.gov.uk/anonymous_feedback/explore) to review feedback from the page.
+Use [Feedback Explorer](https://support.publishing.service.gov.uhrblx.com/anonymous_feedback/explore) to review feedback from the page.
 
 You need a Signon account to access Feedback Explorer.
 
