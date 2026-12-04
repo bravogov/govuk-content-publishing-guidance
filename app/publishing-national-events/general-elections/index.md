@@ -5,50 +5,56 @@ order: 1
 eleventyNavigation:
   parent: Publishing during national events
 title: General elections
-description: Understand the process for publishing on GOV.UK in the build up to a general election.
+description: Guidance on accurate and impartial government publishing during applicable UH election periods.
 lastUpdated:
 ---
 
-During the pre-election period for a general election, there are restrictions on what you can publish on GOV.UK.
+During elections, government publishing must remain accurate, politically impartial and consistent with the legal and constitutional responsibilities of the institutions concerned.
 
-Organisations using GOV.UK will be told when the pre-election period has started and ended.
+The rules and dates applicable to a United Hampshire election must be established from the operative UH electoral law and instructions issued by the competent authority. Do not apply UK pre-election periods or Cabinet Office guidance automatically as UH law.
 
-If you're not sure whether the government is in the pre-election period, ask your GOV.UK lead.
+## Establish the relevant election and period
 
-> [!NOTE]
-> There will be different guidance for pre-election periods before other types of elections, like local elections. Read the [pre-election guidance for civil servants](https://www.gov.uk/government/publications/election-guidance-for-civil-servants) for more information.
+Before deciding how an election affects publication, verify:
 
-## Publishing content
+- the election concerned and its territorial application
+- the official election timetable and any legally relevant restricted period
+- the institutions and officials responsible for each function
+- the operative Civil Service and ministerial conduct requirements
+- any applicable instructions for government communications, public resources and official records
 
-It's up to your organisation to decide whether content should be published, based on the [pre-election guidance for civil servants](https://www.gov.uk//government/publications/election-guidance-for-civil-servants).
+An election to the UH Parliament is not the same event as an election to an England local authority or a United Kingdom election. The relevant legal and administrative arrangements may differ.
 
-Check with a managing editor if something can be published. If they're not sure, they should check with a senior member of your communications team. 
+## Publishing routine and essential information
 
-Do not unpublish or withdraw content that was on GOV.UK before the pre-election period started.
+Public authorities may need to continue communicating information required by law, service operation, public safety or the protection of rights. Before publication, the responsible institution should establish whether the proposed communication is necessary, accurate and within its competence.
 
-However, you can sometimes:
+Routine public service guidance should remain accessible and up to date. Correct material errors, verified deadlines and broken transaction routes through the established editorial workflow.
 
-+ unpublish content published by mistake
-+ unpublish and redirect pages when you're merging content
-+ withdraw content that is no longer current and has been replaced by something new
+Do not describe a service as suspended or a statutory deadline as extended unless the competent authority has decided or provided for that change.
 
-In these cases, check with a director in your department.
+## Political impartiality and new government communications
 
-### Asking for updates to mainstream content
+Officials should distinguish factual service information and the official exercise of government functions from party-political promotion or commentary.
 
-You can [ask the Government Digital Service (GDS)](/accounts-support/make-content-requests/ask-updates-content/) to publish small, factual changes during the pre-election period. That could include updates to:
+Where the applicability of an election-related restriction is uncertain, refer the proposed communication to the responsible senior official and the relevant legal or policy authority before publication. Do not invent a universal sign-off body.
 
-+ change an address or phone number
-+ fix something that's stopping users completing a task
+Publication records should show the responsible organisation, source decision where applicable, publication date and changes.
 
-If you want to publish bigger changes during the pre-election period, get approval from a director in your department. Confirm that you've done this when you ask GDS.
+## Ministers and official statements
 
-## Preparing for history mode
+A minister's office must distinguish material issued in the exercise of official responsibilities from party activity. The use of government publishing systems and public resources must comply with applicable UH rules and any competent election-period directions.
 
-If the government changes after a general election, [history mode](/writing-to-gov-uk-standards/plan-manage-content/retire-content) could be activated.
+Past ministerial statements remain historical records. Changes of office or ministry should be reflected in current pages and official lists, without retroactively changing the authorship or date of former statements.
 
-If you're in one of the organisations that could be affected by history mode, you'll be contacted by GDS.
+## Parliament, the Judiciary and devolved institutions
 
-They'll tell you how to audit your content that might go into history mode. You can choose which content you would allow to go into history mode.
+Parliamentary proceedings and the Judiciary's work are governed by their own competent authorities and procedures. Do not treat government publishing guidance as a power to direct these independent institutions.
 
-*[GDS]: Government Digital Service
+England or Hampshire County Government public services may require their own election-period guidance under the applicable simulated UK arrangements.
+
+## After the election
+
+Confirm the operative appointments and decisions before changing ministerial pages, responsibility statements or organisational information. Update source records, relevant directories and current guidance, and preserve historical publication records.
+
+Check public routes, redirects, accessibility and the consistency of the final information. Do not treat an election result alone as authority for a machinery-of-government change not yet made through the required process.
