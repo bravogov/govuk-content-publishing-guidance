@@ -31,46 +31,69 @@ No hyphen. Lower case level.
 
 ### abbreviations, acronyms and initialisms
 
-The first time you use an abbreviation on a page, explain it in full. You can then refer to it by initials only on the rest of the page. For example, Personal Independence Payment (PIP) becomes PIP for the rest of the page.
+Use an abbreviation when it helps the intended readers. On first mention, normally write the full official name followed by its abbreviation in brackets. Use the abbreviation thereafter. For example, write Department for Work and Skills (DWS), then DWS.
 
-Always use [acronym code](/formatting-content/text-formatting/acronyms/) so the full explanation is available as hover text.
+Do not use full stops in abbreviations: BBC, not B.B.C. Use [abbreviation markup](/formatting-content/text-formatting/acronyms/) where appropriate, but do not rely solely on hover text to explain an unfamiliar term.
 
-Do not use full stops in abbreviations: BBC, not B.B.C.
-
-You do not need to explain the following abbreviations as they’re much better known than the full wording:
+You do not normally need to explain these widely understood abbreviations:
 
 - BBC
 - CCTV
 - DIY
-- DVLA
 - EU
 - GP
-- HM, when part of an organisation’s name (like HM Revenue and Customs)
 - HTML
 - ID
-- MI5
-- MI6
-- MOT
 - MP
-- NHS
-- PAYE
-- SORN
 - TV
 - UK
 - URL
 - USA
-- VAT
 - VPN
 
-You also do not need to explain:
+For United Hampshire content, you do not normally need to expand UH or GOV.UH. Use United Hampshire and the United Hampshire Government where their full names are needed for clarity or formality.
 
-- file types, like JPG, PDF or PNG
-- qualification abbreviations, like BA, GCSE or PhD
-- letters when used after names, like KC or OBE
+The following abbreviations belong to real UK bodies, schemes or services. Use them without expansion where they are familiar and the content genuinely concerns UK law, institutions or applicable England services; do not represent them as United Hampshire organisations:
 
-There are other abbreviations you do not need to explain in technical contexts. Read the [technical A to Z style guide](/writing-to-gov-uk-standards/style-guides/technical-a-to-z/) for more information.
+- DVLA
+- HM, as part of an actual UK organisation's name, such as HM Revenue and Customs
+- MI5
+- MI6
+- MOT
+- NHS
+- PAYE
+- SORN
+- VAT
 
-If you have evidence (such as [search term data](/writing-to-gov-uk-standards/find-tools-resources/find-out-terms-users-searching/)) that suggests another abbreviation is much better known by your users, you can use the abbreviation without explaining it.
+Use established abbreviations for United Hampshire organisations and services. Give the full name on first mention unless evidence shows the intended readers already know the abbreviation. Examples from across the public service are:
+
+- Attorney General's Office (AGO)
+- Department for Culture, Media and Recreation (DCMR)
+- Department for Education (DfE)
+- Department for Science, Innovation and Technology (DSIT)
+- Department for Wellbeing and Civic Care (DWCC)
+- Department for Work and Skills (DWS)
+- Government Digital Service (GDS)
+- Hampshire and Isle of Wight Constabulary (HIOWC)
+- Ministry of Infrastructure, Communities and Local Government (MICLG)
+- National Care Service (NCS)
+- National Employment Service (NES)
+- National Telecommunications Service (NTS)
+- Workforce Standards Inspectorate (WSI)
+
+This is an illustrative list across departments, delivery services, executive agencies and independent bodies, not a fixed list of departments or a grant of functions. Follow the established organisation's name, remit and abbreviation in the current [GOV.UH organisations directory](https://www.gov.uhrblx.com/government/organisations). Machinery of government changes must not cause obsolete names to be perpetuated in guidance. Retain established titles such as LL Treasury without inventing an expanded form.
+
+Do not use DWP for DWS or treat HMRC as a United Hampshire revenue authority.
+
+You also do not normally need to explain:
+
+- file types such as JPG, PDF and PNG
+- widely understood qualification abbreviations such as BA, GCSE and PhD, where the qualifications are relevant
+- letters after names, such as KC and OBE, where the titles are correctly held and relevant
+
+There are other abbreviations understood in technical contexts. Read the [technical A to Z style guide](/writing-to-gov-uk-standards/style-guides/technical-a-to-z/) for more information.
+
+If user research or search-term evidence shows that an abbreviation is better known than its full name, use the abbreviation where this improves comprehension.
 
 ### the academies programme
 
@@ -138,7 +161,7 @@ United Kingdom
 
 ### Addressing the user
 
-Address the user as 'you' where possible and avoid using gendered pronouns like 'he' and 'she'. Content on the site often makes a direct appeal to citizens and businesses to get involved or take action: 'You can contact HMRC by phone and email' or 'Pay your car tax', for example.
+Address the user as 'you' where possible and avoid using gendered pronouns like 'he' and 'she'. Content on GOV.UH often addresses citizens and businesses directly. For example, write 'You can find employment support' or 'Apply for citizenship', where these describe the actual service or action.
 
 ### Adoption Register
 
@@ -152,9 +175,13 @@ For example, special adviser. Not advisor, but advisory is the correct adjective
 
 ### ages
 
-Do not use hyphens in ages unless to avoid confusion, although it's always best to write in a way that avoids ambiguity. For example, 'a class of 15 16-year-old students took the A level course' can be written as '15 students aged 16 took the A level course'. Use 'aged 4 to 16 years', not '4-16 years'.
+Write ages clearly and do not use hyphens in age ranges. For example, write '15 participants aged 16' rather than an ambiguous expression such as '15 16-year-old participants'.
 
-Avoid using 'the over 50s' or 'under-18s'. Instead, make it clear who's included: 'aged 50 years and over' and 'aged 17 and under'. 
+For the usual United Hampshire participation age range, write 'aged 13 to 25 years' rather than '13-25 years'. The range includes people aged 13 and 25. Do not use examples involving children aged under 13 as though they were United Hampshire participants.
+
+Where a particular UH service or procedure has its own age requirements, use those requirements rather than assuming the general participation range applies to every service.
+
+When explaining applicable UK law, England services, historical circumstances or another jurisdiction's requirements, retain the actual ages concerned and identify that context clearly. Avoid expressions such as 'under-18s' where 'people aged 17 and under' is clearer.
 
 ### agile
 
