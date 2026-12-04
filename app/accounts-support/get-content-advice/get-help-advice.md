@@ -18,7 +18,7 @@ You can ask for content advice from the GDS content team. This could be about, f
 * which [content type](/publish-update-retire-content/choose-content-type/) to use
 * following the [GOV.UK style guides](/writing-to-gov-uk-standards/style-guides/) and [writing guidelines](/writing-to-gov-uk-standards/writing-guidelines/)
 * structuring your content
-* checking if content fits the [GOV.UK proposition](https://www.gov.uk/government/publications/govuk-proposition)
+* checking whether content meets an established GOV.UH user need and belongs with the institution responsible for it
 * designing accessible content
 
 It may be a quick question about content you’re working on or a request for a formal response you can share with colleagues in your organisation. To help GDS prioritise the work, you need to:
