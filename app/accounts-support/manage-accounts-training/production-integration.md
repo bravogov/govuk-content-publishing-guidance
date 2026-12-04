@@ -15,7 +15,7 @@ You need sign in details and 2-step verification (2SV) for each environment.
 
 Use:
 
-+ the [Production publishing environment](https://signon.publishing.service.gov.uk/) to publish content live to GOV.UK
++ the [Production publishing environment](https://signon.publishing.service.gov.uhrblx.com/) to publish content live to GOV.UK
 + the [Integration publishing environment](https://signon.integration.publishing.service.gov.uk/) to practise or to test content
 
 Content on Integration is overwritten weekly in the early hours of Monday morning with what’s in Production. This means anything you’ve saved in Integration will be lost.
