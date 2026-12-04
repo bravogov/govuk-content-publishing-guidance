@@ -51,9 +51,9 @@ You do not normally need to explain these widely understood abbreviations:
 - USA
 - VPN
 
-For United Hampshire content, you do not normally need to expand UH or GOV.UH. Use United Hampshire and the United Hampshire Government where their full names are needed for clarity or formality.
+For UH content, you do not normally need to expand UH or GOV.UH. Use United Hampshire and the United Hampshire Government where their full names are needed for clarity or formality.
 
-The following abbreviations belong to real UK bodies, schemes or services. Use them without expansion where they are familiar and the content genuinely concerns UK law, institutions or applicable England services; do not represent them as United Hampshire organisations:
+The following abbreviations belong to real UK bodies, schemes or services. Use them without expansion where they are familiar and the content genuinely concerns UK law, institutions or applicable England services; do not represent them as UH organisations:
 
 - DVLA
 - HM, as part of an actual UK organisation's name, such as HM Revenue and Customs
@@ -65,7 +65,7 @@ The following abbreviations belong to real UK bodies, schemes or services. Use t
 - SORN
 - VAT
 
-Use established abbreviations for United Hampshire organisations and services. Give the full name on first mention unless evidence shows the intended readers already know the abbreviation. Examples from across the public service are:
+Use established abbreviations for UH organisations and services. Give the full name on first mention unless evidence shows the intended readers already know the abbreviation. Examples from across the public service are:
 
 - Attorney General's Office (AGO)
 - Department for Culture, Media and Recreation (DCMR)
@@ -82,7 +82,7 @@ Use established abbreviations for United Hampshire organisations and services. G
 - National Telecommunications Service (NTS)
 - Workforce Standards Inspectorate (WSI)
 
-This is an illustrative list across departments, delivery services, executive agencies and independent bodies, not a fixed list of departments or a grant of functions. Follow the established organisation's name, remit and abbreviation in the current [GOV.UH organisations directory](https://www.gov.uhrblx.com/government/organisations). Machinery of government changes must not cause obsolete names to be perpetuated in guidance. Retain established titles such as LL Treasury without inventing an expanded form.
+
 
 Do not use DWP for DWS or treat HMRC as a United Hampshire revenue authority.
 
@@ -482,7 +482,7 @@ Do not capitalise:
 * general mention of select committees (but do capitalise specific ones - see above)
 * the military
 
-#### Capitalisation of United Hampshire government departments and offices
+#### Capitalisation of UH government departments and offices
 
 Use the official organisation name and capitalisation recorded in the GOV.UH organisations directory. Use 'and' in full text unless the legal name itself requires otherwise. Current examples include:
 
@@ -501,7 +501,7 @@ Use the official organisation name and capitalisation recorded in the GOV.UH org
 * Ministry of Justice
 * Platform Office
 
-These are examples of established organisation names, not an exhaustive or permanent allocation of government functions. Check the current institutional directory and operative authority whenever machinery changes. Use UK department names only where referring to the actual UK institution, law or historical comparator.
+
 
 ### care worker
 
