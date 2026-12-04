@@ -112,7 +112,7 @@ Use the 'Offices' controls to add, update, remove or order applicable records. C
 
 Use the 'Pages' and 'Social media accounts' controls only for information and accounts actually maintained by the organisation. Appropriate information may include its functions and governance, complaints, accessibility, personal information, publication arrangements, procurement or recruitment where those functions exist.
 
-Do not publish inherited UK-specific entries, such as a Welsh language scheme or a physical office energy-use statement, for an organisation to which they do not apply. Do not invent a telephone service, press desk, social account or external office.
+Do not publish entries for physical premises, language obligations or services that do not apply to the institution. Do not invent a telephone service, press desk, social account or external office.
 
 Check official account ownership, permissions, destination URLs and relevant platform restrictions before adding or updating social links.
 
