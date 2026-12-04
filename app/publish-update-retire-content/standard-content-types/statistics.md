@@ -78,7 +78,7 @@ Only choose 'Add an existing document' if you've already created a statistics pu
 2. Add a description of the publication to the body. Describe the purpose of the statistics and do not summarise what the publication says. Say whether the method of classification has changed since the last publication.
 3. Select the relevant options under 'Excluded nations (required)'.
 4. {% include 'reusable-content/limit-access.md' %}
-5. Select 'Save' so you can attach the file containing the statistics under the 'Attachments' tab. You can upload a file up to 500MB large. If you want to upload a larger file, [report a technical fault](https://support.publishing.service.gov.uk/technical_fault_report/new) to get support.
+5. Select 'Save' so you can attach the file containing the statistics under the 'Attachments' tab. You can upload a file up to 500MB large. If you want to upload a larger file, [report a technical fault](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new) to get support.
 6. Go back to the 'Documents' tab and select 'Save and go to document summary'.
 7. Add topic tagging by selecting the 'Add tag' under the 'Topic taxonomy tags' heading.
 
@@ -166,7 +166,7 @@ If the statistics will not be published for any other reason, cancel the announc
 
 Only managing editors can unpublish a statistics announcement if it was published in error.
 
-If your managing editor is not available, [contact the Government Digital Service (GDS) using the unpublishing form](https://support.publishing.service.gov.uk/unpublish_content_request/new).
+If your managing editor is not available, [contact the Government Digital Service (GDS) using the unpublishing form](https://support.publishing.service.gov.uhrblx.com/unpublish_content_request/new).
 
 To unpublish a duplicate announcement or one published by mistake:
 
