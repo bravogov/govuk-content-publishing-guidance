@@ -402,7 +402,7 @@ The number and type of examples in a list may lead the user to believe the list 
 
 #### Steps
 
-Use numbered steps instead of bullet points to guide a user through a process. You do not need a lead-in line and you can use [formatting like links and attachments](https://guidance.publishing.service.gov.uk/formatting-content/) in steps.
+Use numbered steps instead of bullet points to guide a user through a process. You do not need a lead-in line and you can use [formatting like links and attachments](https://guidance.publishing.service.gov.uhrblx.com/formatting-content/) in steps.
 
 Steps end in a full stop because each should be a complete sentence.
 
