@@ -23,7 +23,7 @@ Use specialist finders for document collections that:
 Do not use them for:
 
 + complex content with numbered or named chapters or clauses – these are more suited to [manuals](/publish-update-retire-content/other-content-types/manuals/)
-+ grouping pages that contain different types of content – these are more suited to [topic pages](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/organise-group-govuk-content/)
++ grouping pages that contain different types of content – these are more suited to [topic pages](https://guidance.publishing.service.gov.uhrblx.com/writing-to-gov-uk-standards/plan-manage-content/organise-group-govuk-content/)
 + collections that will have fewer than 100 documents and will not be used or updated regularly – these are more suited to [document collections](/publish-update-retire-content/standard-content-types/document-collections/)
 
 > [!NOTE]
@@ -31,7 +31,7 @@ Do not use them for:
 
 ## Ask for a new specialist finder
 
-Use the [content advice form](https://support.publishing.service.gov.uk/content_advice_request/new) to make your request.
+Use the [content advice form](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) to make your request.
 
 You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 
@@ -65,7 +65,7 @@ If no one in your organisation has access to Specialist Publisher already, you'l
 
 You can ask for changes if both:
 
-+ you have access to [Specialist Publisher](https://specialist-publisher.publishing.service.gov.uk/)
++ you have access to [Specialist Publisher](https://specialist-publisher.publishing.service.gov.uhrblx.com/)
 + your organisation is tagged to the specialist finder you want to change
 
 If you can ask for changes, go to Specialist Publisher and choose the specialist finder you want to change. Select 'Finder setup'.
@@ -80,7 +80,7 @@ It will usually take developers up to 1 month to make the changes. You can ask f
 
 If you expect multiple changes over a period of time, it'll be easier if you group these together in your request.
 
-If you need access to Specialist Publisher, ask one of your organisation admins. Your organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  If they cannot give you access themselves, they can [submit an account change request](https://support.publishing.service.gov.uk/change_existing_user_request/new).
+If you need access to Specialist Publisher, ask one of your organisation admins. Your organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  If they cannot give you access themselves, they can [submit an account change request](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new).
 
 ## Writing and formatting requirements for specialist finders
 
