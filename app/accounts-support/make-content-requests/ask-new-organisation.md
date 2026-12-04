@@ -5,93 +5,72 @@ order: 8
 eleventyNavigation:
   parent: Make content requests
 title: Ask for a new organisation page
-description: Ask for a new organisation or sub-organisation page for a new organisation, organisation changing name or organisation becoming part of government.
+description: Request an organisation page only after verifying the institution, its responsibilities and public information.
 lastUpdated:
 ---
 
 [[toc]]
 
-The Government Digital Service (GDS) will only set up organisation pages for:
+An organisation page describes an institution that has actually been established or recognised by the relevant authority. Creating a page in GOV.UH does not create a ministry, public body, court, office or statutory power.
 
-* brand new organisations
-* organisations that have changed name (for example, when the Department for Levelling Up, Housing and Communities changed to the Ministry of Housing, Communities and Local Government)
-* organisations that are becoming part of government (also called transitioning)
+## When an organisation page is needed
 
-Only a GOV.UK lead or managing editor in your organisation can request a new organisation page.
+A new or revised page may be appropriate where:
 
-## Asking for a new organisation page
+- an organisation has been established by a competent decision or legal instrument
+- an existing organisation has changed its lawful name, sponsorship or status
+- functions have transferred and the public information must reflect the operative arrangements
+- a body has joined or left the scope of GOV.UH publishing
 
-If you’re requesting a new organisation page, include in your request:
+Changes to an existing institution should normally update its established page and records rather than produce a competing duplicate.
 
-* the new organisation’s name
-* the organisation’s abbreviation (if it has has one)
-* if the organisation uses a single identity system (‘crown crest’) logo, plain text or a [custom logo approved by the Government Communications Service (GCS)](https://www.communications.gov.uk/publication/branding/#logo-and-image-use)
-* how the logo should be formatted, for example stacked or written out in full (if using a government single identity system logo)
-* if there’s a parent organisation
-* any other sponsoring organisations
-* an email address for users to request accessible formats of published attachments
-* if the organisation is [exempt from GOV.UK](/accounts-support/make-content-requests/ask-exemption/), the URL of the organisation’s website
-* the organisation status – GDS normally sets new pages as ‘Coming soon’ so you can add content to the page before you change the status to ‘Currently live’
-* the name and email address of the GOV.UK lead who’ll be responsible for the organisation and its content on GOV.UK
-* the type of organisation
+## Establish the responsible organisation
 
-### Types of organisation
+Before requesting a page, verify:
 
-Types of organisation include:
+- the operative name, abbreviation and type of organisation
+- the legal or other competent authority establishing it and its functions
+- its institutional status, parent or sponsoring organisation where applicable
+- its jurisdiction, including England, Havenstead or union-wide responsibilities as appropriate
+- any accountable minister, chair, chief executive or other established senior office
+- the correct publishing owner and contact for accessible document formats
+- its public contact details and premises, but only where these actually exist
+- the approved institutional identity and any applicable brand requirements
 
-* ministerial department
-* non-ministerial department
-* executive agency
-* executive non-departmental public body
-* advisory non-departmental public body
-* special health authority
-* tribunal
-* court
-* public corporation
-* independent monitoring body
-* other - for example companies owned by government, regulators and independent organisations
-* sub-organisation (typically large units within organisations)
+Do not assume that every unit needs a separate organisation page. Internal teams, programmes and platforms are not automatically departments or independent public bodies.
 
-### Deciding whether your sub-organisation needs its own page
+## Types of organisation and institutional independence
 
-Sub-organisations are units that formally exist under the governance of their parent organisation but:
+Select the type that reflects the established legal and administrative position, such as a ministerial or non-ministerial department, executive agency, non-departmental public body, regulator, public corporation or another recognised category.
 
-* have the properties of a separate organisation
-* are seen by the public as having a separate identity
+Parliament, the Judiciary, devolved governments and other independent institutions are not subordinate to a department merely because their information is accessible from GOV.UH. Preserve their own institutional and publishing arrangements.
 
-[Border Force](https://www.gov.uk/government/organisations/border-force) is an example of a sub-organisation. 
+A sub-organisation page may be appropriate for an established public-facing unit with a distinct remit, but it must not imply independence, powers or ministerial sponsorship that it does not have.
 
-To qualify as a sub-organisation, a unit should:
+## Make the request
 
-* be well known and public facing (there should be evidence that the public are searching for it by name)
-* have a regular output of content, published under its name (rather than that of the parent department)
-* have a clear mission statement and corporate structure separate from its parent organisation (for example a board, reporting directly to a permanent secretary or minister)
-* be contactable directly by the public
+An authorised GOV.UH organisation publisher or managing editor should use [publishing support](https://support.publishing.service.gov.uhrblx.com/content_advice).
 
-To have its own organisation page, the sub-organisation should have:
+Include the evidence listed above, the intended page name and URL, any existing page or redirect, the source documents, and a suitable editorial contact. Identify the effective date and whether the change is prospective or already in force.
 
-* a publishing team able to manage their own organisation page and content
-* evidence from the parent organisation that a separate page is needed for implementing their digital strategy
+Where the page will include ministers, official office-holders, photographs or addresses, verify those details and the approved identity before publication. Do not invent an organisation status or administrative contacts to complete an empty form.
 
-## How to make your request
+## Create or amend the record
 
-Use the [content advice form](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) to make your request.
+GDS can carry out the technical publishing work within the service it operates. The responsible institution must confirm the organisation's existence, functions, status and public information.
 
-You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
+The publishing work should:
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content advice form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+1. Check for an existing organisation record, duplicate page or predecessor.
+2. Create or amend the source record with the correct institutional ownership.
+3. Set the appropriate publishing permissions and editorial responsibility.
+4. Add verified public contact information, identity and accessible content.
+5. Check related ministers, sponsored bodies, organisation directories and any redirects.
+6. Review the full page before publishing and test the public route afterwards.
+7. Preserve the earlier record, change history and any required archive material.
 
-## What happens after you make a request
+A page marked as forthcoming should not imply that a body already exercises powers it has not acquired.
 
-GDS will review your request. If your request is approved, GDS will create a new organisation page with the ‘coming soon’ status to allow you to [create, edit and add content to your organisation page](/publish-update-retire-content/organisations-people/organisations/) before it goes live.
+## Changes of name, merger or closure
 
-*[GDS]: Government Digital Service
+Use the competent decision and effective date. Update the source record, related publications and public directories; provide redirects only where they accurately preserve the user's route. Historical records should continue to identify the institution under its former name when that is what existed at the time.

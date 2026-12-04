@@ -5,44 +5,58 @@ order: 4
 eleventyNavigation:
   parent: Accounts and support
 title: Report technical faults
-description: Learn how to tell GDS about a technical issue or error with apps like Whitehall Publisher.
+description: How to report and follow up technical faults affecting GOV.UH publishing applications and public journeys.
 lastUpdated:
 ---
-If a GOV.UK application stops working or you get an error, you can report it to the Government Digital Service (GDS).
 
-Before reporting a fault, check the [GOV.UK status page](https://status.publishing.service.gov.uk/) to see if the problem is already being dealt with.
+Use [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new) to report a fault with a publishing service, including Whitehall Publisher, Manuals Publisher, Content Publisher or another GOV.UH publishing application.
 
-If it’s not on there, [report a technical fault](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new).
+Staff forms may require an authorised Signon account. Public users should use the contact or support route supplied by the service they are trying to access.
 
->[!NOTE]
->You need a Signon account to access the form. Speak to the lead of your GOV.UK publishing team if you want access to the form.
+## Before reporting a fault
 
-When you report it:
+Check whether the problem concerns the publishing system, a specific content record, a public website or the service to which a page links. Verify the intended URL and whether the issue can be reproduced.
 
-- give as much context as possible
-- explain what you were trying to do and what happened
-- include links to the content you’re trying to publish or change
-- take screenshots of the problem (if possible) and send them as attachments in reply to the acknowledgement email you get after submitting the form
+Do not rely on the United Kingdom's GOV.UK publishing status service to determine the availability of GOV.UH. A GOV.UH status route should only be used as an information source when it is operating and publishes verified service information.
 
-## If it’s an urgent fault
+## What to include
 
-Urgent faults are things like bugs that affect the site’s usability or your ability to edit and publish content. 
+Provide:
 
-If the fault is urgent, report the fault as usual but:
+- the exact application, public URL and page or record identifier
+- the action you attempted and the result you expected
+- the observed error, including an error code, time and timezone
+- how often the problem occurs and whether other users are affected
+- the effect on publication, access, accessibility or a live transaction
+- relevant screenshots, technical details and reproducible steps
+- any recent authorised change that may be connected to the fault
 
-- write URGENT in the title of the report
-- explain the impact on users if the issue is not resolved immediately 
+Do not share passwords, recovery keys, authentication tokens or confidential casework in a general support form.
 
-If GDS becomes aware of a problem affecting large numbers of GOV.UK publishers, they will post regular updates on the [Basecamp community](https://3.basecamp.com/4322319/projects/15005645). Read about [how to access the Basecamp community](/accounts-support/get-content-advice/get-help-advice/).
+## If the fault is urgent
 
-## If you need emergency support
+Explain the actual consequences and any deadline. Identify whether an essential service is unavailable, content is materially wrong, records are at risk, or users cannot complete an established transaction.
 
-Emergency support is available at any time.
+Report the problem through publishing support and the relevant operational incident route. Do not assume that a UK Basecamp community, telephone number or incident rota operates for GOV.UH.
 
-You can only ask for emergency support if the public or government is facing immediate and significant financial, legal or physical risk because of the technical fault.
+A publishing-system fault does not itself authorise a policy change or an emergency action by another institution.
 
-If that’s the case, submit the form and then use the [emergency contact details](https://support.publishing.service.gov.uhrblx.com/emergency-contact-details) to contact GDS.
+## Investigation and correction
 
-Do not ask for emergency support if you’re just reporting a general issue with publishing functionality.
+The appropriate technical team should distinguish the reported symptom from the cause, examine the relevant application and records, and identify any upstream or downstream service affected.
+
+Where an authorised correction is made:
+
+1. Preserve the necessary logs, affected records and previous configuration or version.
+2. Fix the problem in its responsible source or service, not merely by hiding the error.
+3. Check permissions, linked applications, content and the affected public journey.
+4. Verify the result after deployment and record the changes made.
+5. Inform affected publishers through the established communications route.
+
+If the fix depends on another organisation's authority or a service owner, identify that dependency and refer it to the appropriate decision-maker.
+
+## Follow up
+
+Use the existing support reference if one is supplied. An incident should not be described as resolved solely because an application responds: the affected operation and user journey must also work.
 
 *[GDS]: Government Digital Service

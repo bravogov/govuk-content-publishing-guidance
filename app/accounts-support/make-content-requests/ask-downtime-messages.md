@@ -5,69 +5,59 @@ order: 6
 eleventyNavigation:
   parent: Make content requests
 title: Ask for downtime messages
-description: Learn how to request downtime messages on mainstream content directing users to your service.
+description: How to request, publish and remove accurate notices for GOV.UH services affected by planned or unplanned downtime.
 lastUpdated:
 ---
-If your service is going to be down for 2 hours or more, you should add a downtime message to GOV.UK content that links to it.
 
-You should also add a downtime message to the service itself if possible.
+A service owner should arrange an appropriate notice when planned maintenance or an unexpected failure is likely to prevent users completing an important task. The message should appear on the affected service where possible, and on relevant GOV.UH pages that direct users to it.
 
-## Who to ask for a downtime message
+Do not apply unsupported UK rules about a minimum number of hours or a fixed number of working days' notice.
 
-Who you ask depends on where you want to add the downtime message.
+## Establish what is affected
 
-To add a downtime message to the service itself or to 'Whitehall' content, ask your organisation's GOV.UK publishing team to do it for you.
+Confirm:
 
-To add a downtime message to 'mainstream' content, ask the Government Digital Service (GDS).
+- the affected public service, responsible organisation and actual public URL
+- whether the service is unavailable, degraded or affected only in part
+- the users and transactions affected, including any statutory or time-limited obligations
+- the start of the disruption and expected end, if known, with timezone
+- any verified alternative route, support contact or action the user needs to take
+- who can authorise the operational information and who can publish the notice
 
-Content is mainstream if it:
+Do not announce a service recovery time unless the responsible technical or operational team has confirmed it.
 
-- does not have ‘government’, ‘guidance’ or ‘find-licences' in its URL
-- is not part of a specialist finder, like any of the content in [‘Air Accidents Investigation Branch reports’](https://www.gov.uk/aaib-reports)
+## Where to publish the notice
 
-## How GDS adds downtime messages
+The responsible service owner should arrange the notice on the transaction or application itself. The organisation's authorised publishing team may need to update its own guidance, contact page or departmental information.
 
-Most downtime messages will take this format:
+For a mainstream GOV.UH page, use [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/content_change_request/new). Identify every affected public page and the exact section or link that directs users to the disrupted service.
 
-‘This service will be unavailable from [date and time] to [date and time].'
+A notice on GOV.UH does not replace an operational incident response, public safety warning or the institution's own service communications.
 
-If the service is down and you do not know when it will be up again, GDS can use one of the following:
+## Write the downtime message
 
-- ‘This service is currently unavailable.'
-- ‘This service will be temporarily unavailable from [date and time].'
+Use short, factual language. Examples include:
 
-GDS generally does not add downtime messages to mainstream content if:
+> This service is unavailable. We will update this page when access has been restored.
 
-- the downtime is very short – under 2 hours (unless you send data showing it would affect a high number of users)
-- it’s requested too late
-- there may be intermittent problems but no expected downtime
-- the service is only partially down – the service should present the downtime message in the appropriate place
-- the request is sent out of hours – GDS will make changes during working hours for scheduled and unscheduled downtime
+> This service will be unavailable from 10am to 12 noon on 8 December 2026 for planned maintenance.
 
-## Asking GDS for downtime messages
+The second example is an illustration, **not a statement that any service has scheduled maintenance**. Do not invent telephone numbers, alternative transactions, dates or compensating legal arrangements.
 
-Ask for the downtime messages 5 working days in advance of the downtime. Give GDS as much time as possible if more than one service is affected. They’ll always try to give users at least a day’s notice of downtime.
+Where users might miss an application deadline or other entitlement, the competent authority must decide and explain the actual procedure. Editors must not promise an extension that has not been authorised.
 
-Use the [content requests form](https://support.publishing.service.gov.uhrblx.com/content_change_request/new) to make the request.
+## Request and publish the message
 
-You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
+Include the verified service information, affected URLs, the intended wording, publication timing and a contact who can confirm changes.
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content requests form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+For planned downtime, request a notice early enough for the required checks and publication. For unexpected failure, use the established incident route and publishing support as appropriate. Do not claim a fixed response time or an always-available support team unless this is part of the actual service arrangements.
 
-In your request, include:
+Review the notice for accessibility, accuracy and possible effects on related pages. Publish only after confirming the content with the responsible service owner.
 
-- the URLs of the pages which need the message and the position of the link to your service on the page
-- the date and time the service will be down
-- the date and time the service is going back up (if you know)
-- whether or not the downtime is confirmed
+## When the service is restored
+
+Check the actual transaction or user journey, not just its HTTP response. The responsible technical team should confirm recovery and any limitations.
+
+Remove or update the notice promptly, retain the relevant incident and publication records, and check that search results and linked content no longer give misleading information.
 
 *[GDS]: Government Digital Service
