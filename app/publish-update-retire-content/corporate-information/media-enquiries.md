@@ -10,7 +10,7 @@ lastUpdated:
 
 Use a media enquiries page to tell journalists who they should contact with specific types of enquiry. Only include people who act as the initial point of contact for journalists.
 
-Do not add a media enquiries page if you only have one or two contact numbers for media enquiries - just add the contact details to the organisation page.
+If the organisation has one established media contact route, use its organisation page rather than creating a separate media enquiries page.
 
 If you create a media enquiries page, a link to it will appear automatically in the 'Corporate information' section on your organisation and 'About us' pages.
 
@@ -25,37 +25,10 @@ In the summary, make it clear that the contact details on this page are for jour
 
 In the body section, group media contacts according to area of responsibility. Using this format means that media contacts can be entered into Whitehall Publisher correctly and reused across the site. 
 
-For example, if the Ministry of Justice (MOJ) had 4 press officers working across 2 different areas, their 'Media enquiries' page would be organised like this:
+Use the established press office or media contact route for the organisation. List the relevant contact team, the types of enquiry it handles and the verified method for reaching it. Include a telephone number, physical address or out-of-hours contact only where that channel genuinely exists and is authorised for publication.
 
->[!NOTE]
-> ### Criminal justice desk
-> 
-> Contact the criminal justice desk with questions about government policy on criminal justice cases.
->
-> #### Media officer name, job title
-> 
-> Telephone:    
-> 
-> #### Media officer name, job title
-> 
-> Telephone:    
-> 
-> ### Prisons desk
-> 
-> Contact the prisons desk with questions about government policy on life in prison.
-> 
-> #### Media officer name, job title
-> 
-> Telephone:    
-> 
-> #### Media officer name, job title
-> 
-> Telephone:    
-> 
-> 
-> ### Out of hours
-> 
-> Contact the duty officer on [phone number].  
+Do not copy UK Ministry of Justice press desk examples, or invent staff, duty officers or telephone contact arrangements for Havenstead.
+
 
 View [a good example of a 'Media enquiries' page](https://www.gov.uk/government/organisations/ofsted/about/media-enquiries). 
 

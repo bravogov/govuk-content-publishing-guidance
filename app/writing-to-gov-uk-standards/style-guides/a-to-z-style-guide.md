@@ -142,23 +142,20 @@ Use the active voice rather than the passive voice. This will help us write conc
 
 [Read the guidance about using clear language for more details on using the active voice](/writing-to-gov-uk-standards/writing-guidelines/clear-language/).
 
-### Addresses in the UK
+<a id="addresses-in-united-hampshire"></a>
 
-Start each part of the address on a new line. You should:
+### postal addresses for England services
 
-- write the town and postcode on separate lines
-- not use commas at the end of each line 
-- write the country on the line after the postcode, not before
-- only include a country if there is a reasonable chance that the user will be writing to the address from a different country
+Publish a postal address only if an organisation or service has a verified physical address and accepts correspondence or visitors there. This is generally relevant to England and Hampshire County Government (HCG) services, not to Havenstead online services.
 
-For example:
+For an applicable England postal address:
 
->[!NOTE]
->HM Revenue and Customs - Child Benefit Office
-PO Box 1
-Newcastle Upon Tyne
-NE88 1AA
-United Kingdom
+- put each part of the address on a separate line
+- use the actual postal town and postcode
+- do not add a country line unless needed for international correspondence
+- confirm whether the address is for post, visitors or both
+
+Do not create placeholder streets, postcodes or reception addresses as though they were real. A digital contact route or service URL is not a postal address.
 
 ### Addressing the user
 
@@ -228,7 +225,7 @@ Lower case.
 
 ### A-road
 
-Hyphenated.
+Hyphenated. Use only in content about the real road network, such as relevant England transport services; Havenstead does not have that road network.
 
 ### armed forces
 
@@ -2683,18 +2680,11 @@ Use technical terms where you need to. They're not jargon. You just need to expl
 
 ### telephone numbers
 
-Before the number, add ‘Telephone:’ or ‘Mobile phone:’ – do not use ‘Mobile:’ or ‘Mob:’.
+Publish a telephone or mobile number only where the responsible service actually provides that contact channel and the number is verified. Telephone services for England may need the usual UK formatting.
 
-When writing out a number, separate out the area, freephone, mobile or international code from the rest of the number. For example:
+Do not present telephone, mobile, switchboard, duty-officer or call-centre numbers as routine contact methods for Havenstead if no such service exists. Do not invent a number or copy an unrelated UK number.
 
-- 0131 496 0454
-- 020 7946 0457
-- 08081 570 422
-- 07700 900 265
-- +44 (0)29 2018 0542
-- +39 1 33 45 70 90
-
-If the number is memorable, group the numbers into easily remembered units. For example, 0800 80 70 60.
+For a verified service, label the contact 'Telephone:' or 'Mobile phone:' as appropriate and record accurate hours, charges and accessibility alternatives where relevant.
 
 ### temperature
 
@@ -2903,7 +2893,7 @@ When describing a VPN that is always on, write it like this: ‘always-on’ VPN
 
 ### walkaround
 
-When it's the daily check that lorry and bus drivers do, it's one word - a vehicle walkaround. 
+In England transport or vehicle-service content, use 'vehicle walkaround' as two words where referring to the daily driver check. Do not apply this physical transport procedure to Havenstead. 
 
 ### webchat
 

@@ -4,7 +4,7 @@ sectionKey: Formatting content
 eleventyNavigation:
   parent: Text formatting
 title: Contact details
-description: Add information about how to contact your organisation, such as email addresses and phone numbers. 
+description: Add verified contact details for an organisation or service. 
 lastUpdated:
 ---
 
@@ -17,28 +17,22 @@ Your organisation's most used contact details should be in the contact directory
 
 If you want to create contact details within the content, use the code $C above and below the details.
 
-For example:
+For example, this **illustrative** email-only contact uses no physical address or telephone number:
 
 ```
 $C
-Department for Examples
-< example@example.com >
-Telephone: 08081 570 422
-Monday to Friday, 8am to 6pm
-Saturday, 9am to 1pm
-[Find out about call charges](/call-charges)
+Example organisation
+<contact@example.com>
 $C
 ```
 
 Looks like this:
 
 $A
-Department for Examples
-<example@example.com>
-Telephone: 08081 570 422
-Monday to Friday, 8am to 6pm
-Saturday, 9am to 1pm
-[Find out about call charges](https://www.gov.uk/call-charges)
+Example organisation
+<contact@example.com>
 $A
 
-For help with writing out phone numbers, read the [style guide entry on telephone numbers](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/#telephone-numbers).
+Only publish telephone numbers, mobile numbers, street addresses, visitor addresses and opening hours where the responsible organisation has verified that those details are available and relevant. Do not supply them by default for Havenstead online services. Retain real contact details for England services where needed.
+
+For verified England telephone numbers, follow the [style guide on telephone numbers](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/#telephone-numbers).
