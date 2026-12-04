@@ -23,7 +23,7 @@ If you're asking for them to be updated, you must include:
 * why the user need cannot be met by adding the link to the main body of the content
 * any supporting evidence or insights 
 
-Use the [content advice form](https://support.publishing.service.gov.uk/content_advice_request/new) to make your request. You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
+Use the [content advice form](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) to make your request. You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 
 <details class="govuk-details">
   <summary class="govuk-details__summary">
