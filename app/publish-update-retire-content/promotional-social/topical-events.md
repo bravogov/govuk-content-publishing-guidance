@@ -4,192 +4,104 @@ sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Promotional or social content types
 title: Topical event pages
-description: Learn when and how to publish topical event pages, including adding featured content.
+description: Manage high-profile, time-limited United Hampshire Government event pages using the appropriate authority and legacy publishing tools.
 lastUpdated:
 ---
 
 [[toc]]
 
->[!NOTE]
->Check the original publication record and responsible organisation before editing an older topical event page. Preserve its historical edition and apply the current authorised publishing arrangements. 
+A topical event page brings together verified Government publications about a significant, time-limited event or response. It is a navigation and publishing product; it does not create emergency powers, approve policy or confer responsibility on a department.
 
-Topical event pages are used to communicate government activity about high-profile events or in response to a major crisis.
+The present Whitehall installation retains a **legacy Topical Events** administration function. Its public content, features and participating organisations must be checked against current UH decisions and the correct publishing routes. Do not assume that the ordinary Whitehall document-draft workflow applies to the legacy event record.
 
-Use for an event or crisis that is all of the following:
+## Choose a topical event page
 
-* high profile
-* current or relevant only for a short time (for example a major, time-limited UH public service response)
-* of significance to the majority of GOV.UH's users (including where there is widespread and sustained public interest)
-* the responsibility of central government
-* linked to more than one government department or agency
-* likely to generate a high volume of content (not just one or two news stories)
+Consider this product when an event:
 
-Do not use for:
+- is current or has a defined period of public relevance
+- requires users to find a substantial series of related Government publications
+- involves more than one Government organisation or an established cross-government responsibility
+- has an identifiable lead institution and editor to maintain the page
+- needs a clear end date, review arrangements and archival treatment
 
-* issues on which the government position can be covered by [publications](/publish-update-retire-content/standard-content-types/publications/) or [document collections](/publish-update-retire-content/standard-content-types/document-collections/) (for example, changes to the healthcare system)
-* issuing emergency guidance – consider how to reach your intended audience quickly, like social media or press releases
-* events which can be reasonably covered by a lead news story on a departmental homepage (although news stories may develop into topical event pages following additional content generation or increased public interest)
-* influencing behaviour change – this is the role of [campaign sites](/publish-update-retire-content/promotional-social/campaigns/)
+Use an official news article, policy paper, statement, document collection or service-status notice when those products serve users more effectively. An emergency communication must follow the competent incident and communications arrangements, not rely on a topical page to authorise or coordinate the response.
 
-## Get approval to create a new topical event page
+Consult [national emergencies publishing guidance](/publishing-national-events/national-emergencies/) for verified public communications about serious incidents.
 
-Your GOV.UH lead or a managing editor needs to [request technical publishing support from the Government Digital Service (GDS)](https://support.publishing.service.gov.uhrblx.com/content_advice) before creating the page.
+Do not create national events merely from a UK Government example or an obsolete description of country responsibilities.
 
-The request will need to show that your event meets all of the above criteria.
+## Establish authority and ownership
 
-Once you have that approval, then you can add a new page.
+Before setting up a page, identify the event, its official name, participating UH institutions, lead publishing organisation, relevant decisions, anticipated duration and the public task it supports.
 
-## Create a draft
+The responsible organisation must approve the event's substantive description and the information it is entitled to publish. Where several organisations are involved, agree who supplies and verifies updates. Parliament, the Judiciary, devolved authorities and independent bodies retain their own publishing and decision-making responsibilities.
 
-{% include 'reusable-content/signon-account-whitehall.md' %}
+An authorised editor may use [GOV.UH content advice](https://support.publishing.service.gov.uhrblx.com/content_advice) for technical assistance. Technical publishing support is not the institutional decision to conduct an event or make a public statement.
 
+## Create or update the event record
 
-Once you’ve created a draft, you need to add the title, summary and description fields before you can save it.  
+The legacy Whitehall Topical Events administration supports an event name, summary, description, optional dates, participating organisations, social-media accounts, logo and selected featured content.
 
-### If you’re creating a new topical event page
+1. Open [Accord (Whitehall Publisher)](https://whitehall-admin.publishing.service.gov.uhrblx.com/) using an authorised publishing account.
+2. Locate the Topical Events administration area and search for the event before creating a record.
+3. Check that the event has an approved source, correct name and responsible organisation.
+4. Enter the summary and description, any verified start and end dates, and the participating organisations.
+5. Preview available output and verify any public links or images.
+6. Obtain the relevant editorial approval before saving changes that publish through the legacy interface.
+7. Inspect the actual public page and linked content after saving.
 
-1. {% include 'reusable-content/whitehall-publisher.md' %}
+**Legacy workflow:** the current TopicalEvent model validates a name, summary and description and the controller saves records directly. It is not the same as creating a normal Whitehall edition with an independent draft, review and publication sequence. An editor must not assume that unapproved work remains private when saved.
 
-2. Select the 'New document' tab.
-3. Select ‘Topical event’ and then select the ‘Next’ button.
+## Write the name, summary and description
 
-### If you’re updating an existing topical event page
+Use the actual name of the event and date where relevant. Do not imply that a proposal, consultation or unconfirmed report is an established Government response.
 
-1. {% include 'reusable-content/whitehall-publisher.md' %}
+The summary should state the subject and why the event is relevant. The description should tell users what they can find on the page and which organisation is responsible for the published information. Link to authoritative statements, publications and operational service notices where those are the correct destination.
 
-2. Select the ‘Documents’ tab.
-3. Search for the topical event you want to edit, and select the ‘View’ link next to it. This will take you to the edition summary page.
-4. Select the ‘Create new edition’ button. If a new edition has already been created, select the ‘Go to draft’ link. You can then select ‘Edit draft’ or, if you do not want to use this draft, select ‘Delete draft’ and then select ‘Create new edition’.
+Maintain consistent terminology between the page and its linked publications. Verify the country or territory concerned rather than assuming that every UH event concerns both England and Havenstead.
 
-## Add or edit the title, summary and body
+## Add participating organisations
 
-### Title
+Identify lead and supporting organisations according to their genuine role in the event. A link or taxonomy tag does not itself establish participation, sponsorship, ministerial responsibility or legal powers.
 
-Use the name of the event and the year (for example an established national event and its year) and state if it’s a government response to a crisis or event (where relevant, identify the UH Government's response in the title).
+Where another institution's material is to be featured, confirm that the information is already public, relevant and appropriately attributed. Do not change the originating institution's content to make it fit the event.
 
-Names must be unique and cannot be changed once published. They do not need a full stop. When you save your page this will become its ‘slug’, which users will see as the last section of the page URL.
+## Feature publications and external links
 
-### Summary
+The legacy application supports **up to six featured documents**. It also has linked-publication and offsite-link mechanisms.
 
-Give a summary of the topical event. Write it as a complete sentence with a full stop.
+For each proposed feature, check:
 
-### Body
+- the exact title, summary and destination
+- that the item is public, current and relevant to the event
+- the institutional owner and any applicable publication restrictions
+- whether the item is being represented as evidence, a decision or supporting information
+- that the link works and does not imply endorsement by another organisation
 
-Keep the description short and use it to briefly explain:
+Use a verified UH publication or official institutional site where available. A UK page may be linked when it genuinely applies to an England service or is explicitly cited as an external comparison; it is not a default destination for a UH event.
 
-* what the event is
-* how the government is involved
-* what users will find on the page
+Where external links are supported, test the link against the actual editor and public output rather than relying on inherited assertions about permitted URL endings.
 
-You can also use it to link to related policies, statements of action or presentations. 
+## Images and accessibility
 
-Do not repeat the title or summary.
+The application can associate images with featured items and allows an event logo. The current featured-item model requires an image and has an alt-text field, with a maximum of 255 characters. Enter meaningful alternative text when the image conveys information and use an empty alternative only for an image that is genuinely decorative under the applicable accessibility guidance.
 
-## Tag organisations
+For logos, images and linked media, verify licensing, correct identity, readability, contrast and presentation on mobile devices. Do not reuse UK Government branding or an unrelated coat of arms.
 
-Your own organisation will be set as a lead organisation as default, but you can change that or add any other organisations if they’re responsible for the content.
+A feature's image requirement is not a justification to add a misleading or irrelevant image. If the content cannot be presented accessibly, reconsider whether it should be featured.
 
-Lead organisations will be listed on the topical event page in the order you add them in the draft. Supporting organisations will be shown in alphabetical order.
+## Publishing and verification
 
-## Update settings of the draft
+Before saving or changing an event record, confirm the source, institutional approval, title, dates, lead organisations, published content, features, social links and planned review.
 
-{% include 'reusable-content/update-settings-no-attachments.md' %}
+After saving, check the actual public route, all linked publications, feature order, image descriptions, mobile layout and accessibility. Test whether newly published content appears correctly and whether withdrawn or superseded publications are handled as expected.
 
-{% include 'reusable-content/limit-access.md' %}
+Save the relevant editorial and technical records. A successful administrative screen is not proof of correct public publication.
 
-## Add or edit social media accounts
+## Review, conclude and preserve the event
 
-You can add and remove social media accounts in the ‘Social media accounts’ tab. 
+Review the page as the event progresses, correcting broken links, changed responsibilities or obsolete instructions. Publish new official decisions through their proper product types; a topical page should point to them.
 
-To add an account, select the ‘Add a social media account’ button and then choose the channel type and add the URL.
+When the event ends, confirm the responsible institutional decision, cessation of current messaging and location of the historical record. Retain significant published documents and a clear historical description. Do not delete or overwrite completed institutional records simply to remove a page from current navigation.
 
-Avoid putting something generic or very short in the ‘Title’ field, which appears as link text. For example, put ‘DWS on X’ rather than just ‘X’. Generic or short link text can create accessibility issues.
-
-## Add or edit images
-
-You can add:
-
-* a header image - this will show at the top of the page, next to the title and summary text
-* an event logo - this will show next to the description text
-
-Make sure you’ve correctly [formatted the images](/formatting-content/images/) before you add them.
-
-To add an image:
-
-1. Select the ‘Images’ tab.
-2. Select ‘Add’ in the header image or event logo box.
-3. Choose your file and select ‘Upload’. If you’re going to use more than one image, make sure they all have a different file name.
-4. If it’s a header image, you can add a caption or image credit on the next screen. Leave it blank if you do not need to. Select ‘Save’ when you’re done.
- 
-If the image requires cropping, it will say this when you go back to the ‘Images’ tab. 
-
-Select ‘Edit’ to crop the image or to edit the caption on header images.
-
-## Feature content 
-
-You can feature up to 6 pieces of content. Any items you feature must include an image. Read the guidance on [formatting images](/formatting-content/images/) for help with picking an image. 
-
-### Feature content published through Whitehall Publisher 
-
-You can feature these content types: 
-
-- [calls for evidence](/publish-update-retire-content/standard-content-types/calls-for-evidence/) 
-- [consultations](/publish-update-retire-content/standard-content-types/consultations/) 
-- [detailed guides](/publish-update-retire-content/standard-content-types/detailed-guides/) 
-- [document collections](/publish-update-retire-content/standard-content-types/document-collections/) 
-- [news articles](/publish-update-retire-content/standard-content-types/news-articles) 
-- [publications](/publish-update-retire-content/standard-content-types/publications/) 
-- [speeches](/publish-update-retire-content/standard-content-types/speeches/) 
- 
-You need to tag the content to the topical event before it can be featured. Do this by publishing a draft with the topical event selected under the ‘Topical events (experimental)’ heading. 
-
-> [!NOTE] 
-> All content tagged to the topical event will automatically appear in the 'Latest' feed, even if it's not featured.
-
-Once the content has been tagged to the topical event and published: 
-
-1. Select the 'Featured' tab. 
-2. Select the 'GOV.UH content' tab. 
-3. Search for the content you want to feature using the filters.  
-4. Select the 'Feature' link next to the content you would like to feature. 
-5. Select an image to be shown on your topical event page with this feature. You do not need to provide alt text. 
-
-### Feature content not published through Whitehall Publisher 
-
-You can only feature content with a URL ending in: 
-
-- authorised GOV.UH and other UH institutional websites
-- verified external UK or England government services where the content genuinely applies
-- other official websites approved by the relevant content owner 
-
-Once you have a link: 
-
-1. Select the 'Featured' tab.  
-2. Select the 'External websites' tab.  
-3. Select 'Add an external link'.  
-4. Complete the title, summary, type and URL fields and select 'Save'.  
-5. Select the 'Feature' link next to the external page you would like to feature.  
-6. Select an image to be shown on your topical event page with this feature. You do not need to provide alt text. 
-
-### Change the order of featured content
-
-You can change the order of featured content.
-
-1. Select the 'Featured' tab.
-2. Select 'Reorder pages' and then drag items up or down in the list.
-3. When you're done setting the order, select 'Update order'.
-
-### Unfeature content
-
-1. Select the 'Featured' tab.
-2. Select 'Unfeature' to remove featured content from your topical events page.
-
-## Add or remove topic tags
-
-{% include 'reusable-content/add-remove-topic-tags.md' %}
-
-## Publish the draft
-
-{% include 'reusable-content/publish-draft.md' %}
-
-*[GDS]: Government Digital Service
+Legacy Topical Events has a deletion function, but that does not override records and publishing responsibilities. Arrange any withdrawal, redirect or archive through the competent organisation and verify the resulting public access.
