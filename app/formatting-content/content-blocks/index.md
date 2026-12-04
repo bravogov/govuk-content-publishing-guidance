@@ -21,7 +21,7 @@ You can use content blocks if you have access to Content Block Manager.
 
 Content Block Manager is currently in private beta. This means currently only some publishers are being given access for testing.
 
-If you’re given access, it will be on your list of applications on the [Signon homepage](https://signon.publishing.service.gov.uk/).
+If you’re given access, it will be on your list of applications on the [Signon homepage](https://signon.publishing.service.gov.uhrblx.com/).
 
 If it does not show on your applications list and you’re part of the private beta, email the Government Digital Service (GDS) Content Modelling team.
 

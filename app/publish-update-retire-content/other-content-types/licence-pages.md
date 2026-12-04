@@ -4,97 +4,52 @@ sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Other guidance content types
 title: Licence pages
-description: Learn when and how to use licence pages, including using Specialist Publisher and Licensify.
+description: Learn when and how to use licence pages, including the applicable licensing authority and Specialist Publisher.
 lastUpdated:
 ---
 
-Licence pages are a special type of content that tell users how to apply for licences. You'll see the word 'Licence' above the page title and it'll be listed on the ['Find a licence' tool](https://www.gov.uk/find-licences).
+# Licence pages
 
-## Add a new licence page
+Licence pages explain whether an applicant needs a licence, the competent authority, eligibility, fees, evidence, application process and any route for review or appeal.
 
-Before you start, you need to email the Department for Business and Trade (DBT) Services Regulations team. They need to know that you're creating a new licence so they can keep their information up to date.
+Use this content type only for a licence or registration requirement that exists under the law applicable to the service. An England licensing service must be identified as such. Do not describe a UK licence as a Havenstead or UH licence without a legal basis.
 
-> [!NOTE]
-> DBT Services Regulations team
-> <servicesregulations@businessandtrade.gov.uk>
+## Before publishing
 
+Establish:
 
-You should also email the Licensing team as they can help you with the process of creating a new licence.
+- the legal requirement and jurisdiction
+- the authority that grants, renews, varies, suspends or revokes the licence
+- who may apply, the eligibility criteria, required evidence and any fees
+- the actual application channel and the responsible organisation's verified contact details
+- the decision and appeal or review arrangements
+- the date the information takes effect
 
-> [!NOTE]
-> Licensing team
-> <licensing-authorities@digital.cabinet-office.gov.uk>
+The publishing team must check this information with the responsible licensing authority. A role in Specialist Publisher does not itself confer licensing powers.
 
-Once you've done that, you can create the new licence page.
+## Create a licence page
 
-You'll need to have access to the ['Licences' option on Specialist Publisher](https://specialist-publisher.publishing.service.gov.uk/licences). 
+Where the licence content type is available to the organisation, use [Specialist Publisher](https://specialist-publisher.publishing.service.gov.uhrblx.com/licences). Access requires the appropriate publishing permissions. The person making changes must be authorised by the organisation responsible for the information.
 
-If you do not have access, either:
+1. Select the licence content type and create a new draft.
+2. Enter the legal basis, territorial application, responsible authority, eligibility and requirements.
+3. Provide the verified application link or established offline procedure where relevant.
+4. Check accessibility and the complete route from reading the guidance to submitting the application.
+5. Obtain the responsible authority's substantive confirmation and the necessary editorial review.
+6. Publish through the configured workflow and verify the public page.
 
-- ask one of your organisation admins to give you access to Specialist Publisher with the 'licence transaction editor' permission
-- use the [accounts form](https://support.publishing.service.gov.uk/accounts_permissions_and_training_request/new) to ask for access to Specialist Publisher with the 'licence transaction editor' permission, if you're the only organisation admin
+Do not invent a public application form or publish a UK service link as a UH transaction.
 
-If you have access, select 'Add a new licence' and add all the content.
+## Update an existing page
 
-When you're done, select the 'Save as draft' button and then the 'Publish' button.
+Use Specialist Publisher for the content it manages. Check whether the application is administered by the issuing authority or a separate authorised system before editing any instructions, fees or contact details.
 
-## Update an existing licence page
+Where the service relies on local authority data for England, the relevant authority must verify its own details. Update the source system that actually controls the information, then test the public page and onward journey.
 
-There are different ways to make edits depending on the type of licence page.
+The inherited UK licensing administration application is not established as a UH service. Do not direct UH editors to the UK licensing administration interface or its departmental email addresses as if these were UH support routes.
 
-For pages where users select a button to apply on an external website (for example ‘[Food examiner appointment (England, Northern Ireland, Wales)](https://www.gov.uk/find-licences/food-examiner-appointment-england-northern-ireland-wales)’), you can update all of the content yourself in Specialist Publisher.
+## Correct, withdraw or redirect a page
 
-For pages where users enter their postcode and are directed to their local authority (for example ‘[Premises licence (England and Wales)](https://www.gov.uk/find-licences/premises-licence)’):
+Verify the legal or administrative change, effective date and treatment of existing applications. Preserve the public record and relevant source history. Where a licence is discontinued, explain the consequences and provide a replacement application route only if it exists.
 
-- you can update the first page, and anywhere else that same text appears on the following pages, in Specialist Publisher
-- for any other changes, you'll need to ask the relevant local authority to make the updates in the licensing tool
-
-For pages where users select the 'How to apply' link and apply through the methods specified on the following pages (for example ‘[Register as a number plate supplier](https://www.gov.uk/find-licences/register-as-number-plate-supplier/dvla)’):
-
-- you can update the first page in Specialist Publisher
-- someone in your organisation can update the other pages in the licensing tool
-
-### Update pages in Specialist Publisher
-
-You'll need to have access to the ['Licences' option in Specialist Publisher](https://specialist-publisher.publishing.service.gov.uk/licences). 
-
-If you do not have access, either:
-
-- ask one of your organisation admins to give you access to Specialist Publisher with the 'licence transaction editor' permission
-- use the [accounts form](https://support.publishing.service.gov.uk/accounts_permissions_and_training_request/new) to ask for access to Specialist Publisher with the 'licence transaction editor' permission, if you're the only organisation admin
-
-If you have access and the page is tagged to your organisation, you can make edits to the content:
-
-1. Select the relevant licence.
-2. Select the 'Edit document' button.
-3. Make the changes.
-4. Select the 'Save as draft' button. You might want to share the draft with someone else for them to review.
-5. When you're ready for the draft to go live, select the 'Publish' button.
-
-### Update pages in the licensing tool
-
-Pages in the [licensing tool](https://licensify-admin.publishing.service.gov.uk/) are part of a template. Only some very minor parts of the template can be edited through the licensing tool, like fees and contact details.
-
-If it's an editable part, you'll need to either get someone at the local authority or someone in your organisation to make the changes. Take a look at the 'from' line under the title to see who's responsible for the page.
-
-The person making the update will need to have access to the licensing tool with the 'authority administrator' permission.
-
-If they have those permissions, they can make edits:
-
-1. Select the 'Customisation' tab in the top banner of the licensing tool.
-2. Find the relevant licence and select the 'Customise' link next to it.
-3. Select the 'Edit' button next to the licence name.
-4. Make the changes.
-5. Select 'Save and edit' and then 'Publish'.
-
-You should contact the Licensing team if:
-
-- the person updating the page needs help making the changes
-- you want to make changes to the template itself and not just the editable parts
-- you want to give someone access to the licensing tool and the appropriate permissions to make the changes
-
-> [!NOTE]
-> Licensing team
-> <licensing-authorities@digital.cabinet-office.gov.uk>
-
-*[DBT]: Department for Business and Trade 
+For publishing access or technical faults, use [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/). Decisions about licensing remain with the competent authority.

@@ -311,7 +311,7 @@ Use 2 words when referring to an article published on a blog. A 'blog' is the si
 
 ### board
 
-Always lower case unless it's part of a proper title: so title case for the Judicial Executive Board, but lower case for the DFT's management board.
+Always lower case unless it's part of a proper title: so title case for the Judicial Executive Board, but lower case for a department's management board.
 
 ### bold
 
@@ -337,9 +337,9 @@ To emphasise words or phrases, you can:
 
 Use (round brackets).
 
-Do not use round brackets to refer to something that could either be singular or plural, like 'Check which document(s) you need to send to DVLA.' 
+Do not use round brackets to refer to something that could either be singular or plural, like 'Check which document(s) you need to provide.' 
 
-Always use the plural instead, as this will cover each possibility: 'Check which documents you need to send to DVLA.'
+Always use the plural instead, as this will cover each possibility: 'Check which documents you need to provide.'
 
 Use [square brackets] for explanatory notes in reported speech or for placeholder text:
 
@@ -402,7 +402,7 @@ The number and type of examples in a list may lead the user to believe the list 
 
 #### Steps
 
-Use numbered steps instead of bullet points to guide a user through a process. You do not need a lead-in line and you can use [formatting like links and attachments](https://guidance.publishing.service.gov.uk/formatting-content/) in steps.
+Use numbered steps instead of bullet points to guide a user through a process. You do not need a lead-in line and you can use [formatting like links and attachments](https://guidance.publishing.service.gov.uhrblx.com/formatting-content/) in steps.
 
 Steps end in a full stop because each should be a complete sentence.
 
@@ -2114,7 +2114,7 @@ Title case because it's the name of an organisation.
 
 ### Prime Minister
 
-Use Prime Minister Andy Burnham and the Prime Minister.
+Use 'Prime Minister' only when referring to that office in the United Kingdom. In UH government content, use 'Chief Minister' for the head of government.
 
 ### priority school building programme
 
@@ -2211,9 +2211,9 @@ Use [block quotes](/formatting-content/text-formatting/blockquotes/) for quotes 
 
 ### Real Time Information and RTI
 
-This is an HMRC programme and should only appear either with initial capitals or as an abbreviation when referring to the programme itself. 
+This is a UK HMRC payroll programme. Use its name or abbreviation only when discussing that programme, including England services. It is not a UH payroll programme. 
 
-When describing customer processes, use common language phrases like 'send your payroll information to HMRC' or 'operate your payroll in real time'. Do not say 'send your payroll under RTI' or use the abbreviation, for example 'in RTI' or 'under RTI'.
+When explaining a UK customer process, use clear terms such as 'send payroll information to HMRC' rather than abbreviations that readers may not recognise. Do not say 'send your payroll under RTI' or use the abbreviation, for example 'in RTI' or 'under RTI'.
 
 When using real time information in any other sense, it should be lower case.
 
@@ -2385,7 +2385,7 @@ If it's not clear from the context, you may need to clarify that it's a classifi
 
 ### self-assessment
 
-This compound noun should be hyphenated, unless it's an HMRC title.
+Hyphenate the compound noun except where reproducing an established official title, including an HMRC title when discussing a UK service.
 
 ### Self Assessment for Agents online service
 

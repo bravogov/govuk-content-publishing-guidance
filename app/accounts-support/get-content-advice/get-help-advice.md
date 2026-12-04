@@ -18,7 +18,7 @@ You can ask for content advice from the GDS content team. This could be about, f
 * which [content type](/publish-update-retire-content/choose-content-type/) to use
 * following the [GOV.UK style guides](/writing-to-gov-uk-standards/style-guides/) and [writing guidelines](/writing-to-gov-uk-standards/writing-guidelines/)
 * structuring your content
-* checking if content fits the [GOV.UK proposition](https://www.gov.uk/government/publications/govuk-proposition)
+* checking whether content meets an established GOV.UH user need and belongs with the institution responsible for it
 * designing accessible content
 
 It may be a quick question about content you’re working on or a request for a formal response you can share with colleagues in your organisation. To help GDS prioritise the work, you need to:
@@ -26,7 +26,7 @@ It may be a quick question about content you’re working on or a request for a 
 * clearly explain what you need
 * give a deadline
   
-[Ask for advice from GDS](https://support.publishing.service.gov.uk/content_advice_request/new).
+[Ask for advice from GDS](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new).
 
 You’ll need a Signon account with ‘content requesters’ permissions to access the content advice form. 
 
@@ -44,7 +44,7 @@ You’ll need a Signon account with ‘content requesters’ permissions to acce
 
 ### Emergency support for publishing requests 
 
-If you have an emergency relating to publishing to GOV.UK, use the [GOV.UK emergency contact details](https://support.publishing.service.gov.uk/emergency-contact-details). You’ll need a Signon account to access those details.
+If you have an emergency relating to publishing to GOV.UK, use the [GOV.UK emergency contact details](https://support.publishing.service.gov.uhrblx.com/emergency-contact-details). You’ll need a Signon account to access those details.
 
 You should only use these emergency contact details when:
 

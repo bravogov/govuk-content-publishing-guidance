@@ -14,7 +14,7 @@ The Government Digital Service (GDS) works on support requests related to GOV.UK
 
 If you’re a government publisher, read the guidance in the rest of the [‘Accounts and support’ section](/accounts-support/) to find out how to contact GDS for your specific need.
 
-If you’re not a government publisher, use the [support form](https://www.gov.uk/contact) to contact GDS.
+If you’re not a government publisher, use the [publishing support form](https://support.publishing.service.gov.uhrblx.com/) to contact GDS.
 
 ## How GDS deals with requests
 
@@ -41,7 +41,7 @@ If you want an update on the progress of your request or you want to provide ext
 GDS accepts and prioritises all requests according to:
 
 * the strength of the user need 
-* the [GOV.UK proposition](https://www.gov.uk/government/publications/govuk-proposition) 
+* the scope of GOV.UH publishing and the responsibilities of the institution concerned 
 * the latest product roadmap (for major product changes)
 
 ### Response times

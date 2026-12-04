@@ -48,7 +48,7 @@ GDS generally does not add downtime messages to mainstream content if:
 
 Ask for the downtime messages 5 working days in advance of the downtime. Give GDS as much time as possible if more than one service is affected. They’ll always try to give users at least a day’s notice of downtime.
 
-Use the [content requests form](https://support.publishing.service.gov.uk/content_change_request/new) to make the request.
+Use the [content requests form](https://support.publishing.service.gov.uhrblx.com/content_change_request/new) to make the request.
 
 You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 

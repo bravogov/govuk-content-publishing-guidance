@@ -65,7 +65,7 @@ Once that's done, you can add attachments.
 
 Go to the 'Attachments' tab. Your attachments can either be file attachments or HTML attachments.
 
-You can upload up to 500MB of file attachments at one time. If you want to upload a single file larger than 500MB, [report a technical fault](https://support.publishing.service.gov.uk/technical_fault_report/new) to get support.
+You can upload up to 500MB of file attachments at one time. If you want to upload a single file larger than 500MB, [report a technical fault](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new) to get support.
 
 If you're uploading a file attachment:
 

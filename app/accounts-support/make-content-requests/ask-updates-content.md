@@ -4,143 +4,72 @@ sectionKey: Accounts and support
 order: 1
 eleventyNavigation:
   parent: Make content requests
-title: Ask for updates to GOV.UK content
-description: Find out how to request new or updated mainstream content on GOV.UK.
+title: Ask for updates to GOV.UH content
+description: Find out how to request new or updated mainstream content on GOV.UH.
 lastUpdated:
 ---
 
 [[toc]]
 
-## When to ask the Government Digital Service (GDS) for help
+## Who is responsible for the content?
 
-There are different ways to ask for a change depending on whether you want to work on ‘Whitehall’ or ‘mainstream’ content.
+GOV.UH publishes information from organisations with different responsibilities. The organisation that owns the service or policy must establish the correct facts and authorise the substantive change.
 
-Whitehall content is managed by you and your organisation’s GOV.UK publishing team. If you need help making a change to Whitehall content, you can [contact GDS for help with publishing content](/accounts-support/get-content-advice/get-help-advice/).
+Content managed through Whitehall Publisher is maintained by the relevant organisation's authorised publishing staff. Mainstream GOV.UH guidance may be maintained through the publishing service by the Government Digital Service (GDS). A GDS editing role does not confer departmental policy or statutory authority.
 
-Mainstream content is managed by GDS. You need to ask them to create or update mainstream content. We explain how to do that in the following guidance.
+Before requesting an update, check the page's responsible organisation and the published route. Use the [guidance on planning content](/writing-to-gov-uh-standards/plan-manage-content/plan-new-govuk-content/) when deciding whether the request concerns mainstream information, an organisation publication, a specialist service or material owned by Parliament, the Judiciary or another competent institution.
 
-### If you’re not sure whether you’re working on Whitehall or mainstream content
+## Prepare your request
 
-If you want to create new content, read our [guidance on planning new content](/writing-to-gov-uk-standards/plan-manage-content/plan-new-govuk-content/) to decide whether you want Whitehall or mainstream content.
+Include:
 
-If you’re updating existing content, you can tell if something is mainstream content if it:
+- the exact public URL, page title and any relevant section
+- what is wrong or needs changing, and the corrected facts or proposed wording
+- the responsible organisation and the relevant policy or operational contact
+- the user need, supporting evidence and consequences if the change is not made
+- any legal, procedural or effective date relevant to the change
+- affected translations, attachments, links, related content or transaction routes
+- any deadline or publication restriction, with its reason
 
-- does not have ‘government’, ‘guidance’ or ‘find-licences’ in its URL
-- is not part of a specialist finder, such as any of the content in [‘Air Accidents Investigation Branch reports’](https://www.gov.uk/aaib-reports)
+For example, request **"Correct the contact details on an employment support page"** rather than referring to an unrelated UK benefit or department.
 
-For example, the [‘Register to vote’ guide](https://www.gov.uk/register-to-vote) is mainstream content.
+Do not ask the publishing team to publish an unverified decision or describe a service as available when it has not been established. The responsible authority must check the substance; the publishing team should ensure that users can understand and act on it.
 
-## Prepare your request for GDS
+## Submit the request
 
-GDS can work on your request faster if you include:
+Use [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/) for an applicable request. If the request is restricted to publishing staff, use the authorised staff account and the required access arrangements. Do not submit credentials or sensitive personal information in a general request.
 
-- a clear title that explains what needs to change – for example, ‘Update phone numbers on Universal Credit guide’
-- the section of content that needs to change – for example, ‘Overview chapter, first paragraph’
-- the reason for the change – how it helps meet [user needs](/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/)
-- how many users are affected (if you know)
-- the consequence for the user if the change is not made – for example, a user misses out on a benefit they’re entitled to because the eligibility criteria are wrong
-- evidence to support the change – for example, call centre feedback, user research or policy changes
-- any deadlines or embargoes, and why – for example, an upcoming policy change or a new service launch
+Make one coherent request for each distinct issue. Attach supporting evidence or identify where the responsible team holds it. If an issue is related to an existing ticket, update that ticket instead of opening a duplicate.
 
-If it’s urgent, you should also include:
+## Urgent or emergency corrections
 
-- URGENT in the title of the request
-- explain the impact on users if the issue is not resolved quickly
+Explain the actual consequences for users and why ordinary publication timing is insufficient. Examples include:
 
-Explain as much as you can in the request itself. Write your request clearly and in plain English. Avoid abbreviations, jargon and legal language.
+- materially incorrect eligibility or statutory deadlines
+- a broken link preventing access to an essential established service
+- inaccurate safety or security information within the responsible organisation's remit
+- a changed legal requirement that affects a live transaction
 
-It's fine to suggest wording if it helps to explain what's changed. However, the GOV.UK content team cannot put your copy straight onto GOV.UK, even if it's 'signed off'. They’re responsible for presenting information in a way that users will understand.
+Use the available [publishing support route](https://support.publishing.service.gov.uhrblx.com/) and the established incident arrangements for the affected service. Do not claim an emergency telephone number, an always-available team or a response time unless they have been verified.
 
-## Submit your request to GDS
+The operational response remains the responsibility of the competent authority. GOV.UH publishing support is not an emergency service.
 
-Use the [content requests form](https://support.publishing.service.gov.uk/content_change_request/new). 
+## Assessment and publication
 
-You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
+The publishing team should check the user need, factual and institutional ownership, accessibility, links, any translation requirements and the publication history. Where a change concerns policy or law, obtain the decision or confirmation from the responsible organisation.
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content requests form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+When publication is authorised:
 
-### If you need emergency support
+1. Update the correct source record or original document rather than only a downstream copy.
+2. Check related pages, attachments, navigation and redirects.
+3. Preview the full change and confirm that it does not misstate its jurisdiction.
+4. Publish through the appropriate institutional workflow.
+5. Check the public page and relevant user journey after publication.
 
-You can only ask for emergency support with a request if the public or government is facing immediate and significant financial, legal or physical risk because of an issue with mainstream content.
+If the request cannot proceed, explain the factual or technical blocker to the person responsible for resolving it rather than implying that an unavailable service exists.
 
-That might be:
+## Translation requests
 
-- an inaccurate figure in a guide (for example, student loan rates)
-- incorrect application dates for a government scheme
-- misleading information about benefit eligibility
-- a link to an online service which has had its security compromised
-- linking to a service that people rely on for information about their immediate safety (for example, flood warnings)
+Check whether the affected material has an authorised translation and whether corresponding changes are needed. Use the applicable language and editorial arrangements for the responsible UH institution. Do not apply the UK Government's Welsh departmental workflow to Havenstead or UH services by default.
 
-You cannot get emergency support for:
-
-- routine updates
-- last minute publication of factual information on government schemes
-- information about unscheduled service downtime
-
-You should just raise these as ‘urgent’ requests instead, and they’ll be picked up during working hours.
-
-If you need emergency support, complete the request form as usual and then use the [GOV.UK emergency contact details](https://support.publishing.service.gov.uk/emergency-contact-details) to flag it to GDS. You’ll need a Signon account to access those details.
-
-Emergency support is available at any time.
-
-## What happens after you submit your request
-
-You'll get a confirmation email with a Zendesk ticket number.
- 
-If you need to update the request, follow the link in the confirmation email.
- 
-Read about the [steps involved in getting something published](https://www.gov.uk/government/publications/how-content-requests-from-government-get-published/mainstream-content-publishing-process).
-
-### How your request is prioritised
-
-Small changes will usually be made the same day if they do not need a fact check. These are things like:
-
-- phone numbers 
-- postal addresses
-- email addresses
-- opening times for phone lines
-- fees
-- a supplier on a list
-
-If the same update needs to be made to the Welsh version, this will be done at the same time. 
-
-All other requests will be sent to the GDS team that works with your organisation. That team will prioritise your request against their other requests according to:
-
-- any deadlines
-- the impact on the user
-- whether the change is about factual accuracy or about improving wording
-- any evidence you provide that supports the requested change
-
-If you’re asking for a new Welsh version of existing mainstream content, your request is more likely to be prioritised if:
-
-- the content allows an end-to-end journey in Welsh – in particular, to a Welsh language government service, offering offline support for Welsh language users if needed
-- there’s evidence people in Wales are using a central government service
-
-### If you asked for new or updated Welsh mainstream content
-
-GDS will copy your Welsh language team into the Zendesk ticket to create and upload the translation if you’re from one of these organisations:
-
-- Department for Work and Pensions (DWP)
-- Driver and Vehicle Licensing Agency (DVLA)
-- HM Land Registry
-- HM Revenue & Customs (HMRC)
-- justice departments – including Ministry of Justice (MOJ), HM Courts and Tribunals Service (HMCTS), Office of the Public Guardian (OPG), Legal Aid Agency (LAA)
-
-If you’re from a different organisation, GDS will send the current English version of the content in a document. You will need to arrange for someone to translate it.
-
-Add the translated content to the document, keeping the same formatting code. This will help to keep the formatting consistent, and it will allow GDS to publish the content more quickly. Replace links to English content with links to Welsh content, where they’re available.
-
-Send the document back to GDS for them to publish.
-
-If it’s new Welsh content, GDS will add it to the [Welsh index](https://www.gov.uk/cymraeg).
-
-*[GDS]: Government Digital Service
+Where a page genuinely concerns England or another UK service, preserve the correct UK requirements and identify them as such.

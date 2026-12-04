@@ -26,11 +26,11 @@ When you create a publication scheme, a link to it will appear automatically in 
 
 This publication scheme specifies the categories of information that the department and its agencies regularly publish and explains how to get that information.
 
-You can find specific documents for this department using the [publication search](https://www.gov.uk/search/all?organisations[]=department-for-education&order=updated-newest&parent=department-for-education). 
+You can find specific documents for this department using the [publication search](https://www.gov.uhrblx.com/search/all). 
 
-If the information you want is not routinely published, you can [make a request for it](https://www.gov.uk/make-a-freedom-of-information-request) under the Freedom of Information Act.
+If the information you want is not routinely published, you can [make a request for it](https://www.gov.uhrblx.com/make-a-freedom-of-information-request) under the Freedom of Information Act.
 
-You can also search through [previous responses to Freedom of Information (FOI) requests](https://www.gov.uk/search/transparency-and-freedom-of-information-releases?content_store_document_type=foi_release&keywords=) (or amend this filtered search so it returns results for your organisation alone).
+You can also search through [previous responses to Freedom of Information (FOI) requests](https://www.gov.uhrblx.com/search/transparency-and-freedom-of-information-releases?content_store_document_type=foi_release&keywords=) (or amend this filtered search so it returns results for your organisation alone).
 
 ### Who we are and what we do
 
@@ -44,26 +44,26 @@ This includes:
 * [details of senior staff's meetings with external organisations] (create your own document collection to collate these and link to it)
 * [details of special advisers' meetings with external organisations] (create your own document collection to collate these and link to it)
 * information about the [organisations the department is responsible for, works in partnership with, or sponsors]
-* [legislation relevant to our functions](http://www.legislation.gov.uk/ukpga) 
-* [our answers to Parliamentary Questions](http://www.parliament.uk/business/publications/) on the Parliament website
-* [our location and contact details]
+* [legislation relevant to our functions](https://legislation.gov.uhrblx.com/) 
+* [our answers to Parliamentary Questions] (link to the applicable official records of the UH Parliament)
+* [our verified contact details and any actual premises or postal address]
 
 ### What we spend and how we spend it
 
 This is where we publish financial information about projected and actual income, expenditure, procurement, contracts and financial audits. This includes:
 
-* [departmental financial statements, budgets and variance reports], published by HM Treasury
-* [department spending for transactions over £25,000] (create your own document collection to collate these and link to it)
-* [any contracts and tenders worth over £10,000] (create your own document collection to collate these and link to it)
-* [any government procurement card spend over £500] (create your own document collection to collate these and link to it)
+* [departmental financial statements, budgets and variance reports], published by the responsible organisation or relevant treasury
+* [departmental spending information required under the applicable transparency arrangements] (create your own document collection to collate these and link to it)
+* [contracts and tenders published under the applicable procurement requirements] (create your own document collection to collate these and link to it)
+* [government procurement card expenditure required under the applicable transparency arrangements] (create your own document collection to collate these and link to it)
 * our [capital programme] (create your own document collection to collate these and link to it)
 * our [spending reviews] (create your own document collection or filtered search to link to it)
 * the [financial audit reports published by the National Audit Office](http://www.nao.org.uk/search/type/report/) 
 * our [ministers' allowances and expenses] (create your own document collection to collate these and link to it)
 * our [senior staff and board members' allowances and expenses] (create your own document collection to collate these and link to it)
-* our [senior staff pay and grading structures] (link directly to these on GOV.UK, or to relevant data.gov information)
-* our [junior staff pay and grading structures] (link directly to these on GOV.UK, or to relevant data.gov information)
-* our [senior advisers' salaries and salary ranges] (link directly to these on GOV.UK, or to relevant data.gov information)
+* our [senior staff pay and grading structures] (link directly to these on GOV.UH or in an applicable official data publication)
+* our [junior staff pay and grading structures] (link directly to these on GOV.UH or in an applicable official data publication)
+* our [senior advisers' salaries and salary ranges] (link directly to these on GOV.UH or in an applicable official data publication)
 * our [procurement procedures] (link to the organisation’s actual published policies, contracts or procurement information, where applicable)
 * our [financial statements for projects and events] (remove this if not applicable, or create a collection to collate these and link to them)
 * [internal financial regulations]

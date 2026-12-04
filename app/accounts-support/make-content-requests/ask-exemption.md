@@ -4,78 +4,58 @@ sectionKey: Accounts and support
 order: 6
 eleventyNavigation:
   parent: Make content requests
-title: Ask for an exemption from GOV.UK
+title: Ask for a separate GOV.UH website or domain
 description: Find out how to get permission to publish government content on a separate website or domain, and how to migrate content if your site is closing.
 lastUpdated:
 ---
-You need to get approval from the Government Digital Service (GDS) before you create any new government website or public-facing domain. 
 
-This approval is known as getting an ‘exemption’ and applies to domains ending in gov.uk and non-government domains (like org.uk, co.uk or .com).
+This guidance concerns proposals for new or separate government websites and domains that would otherwise be served by GOV.UH. The Government Digital Service (GDS) manages the technical publishing arrangements within its remit.
 
-> [!NOTE]
-> Getting an exemption from GDS is not the only approval you’ll need. You must also make sure you have the correct [spend approval](https://www.gov.uk/government/publications/digital-and-technology-spend-control-version-6) before you create your website.
+The responsible organisation retains authority over its functions, publications, decisions and resources. Parliament, the Judiciary, devolved governments and independent bodies retain their own publishing responsibilities. Access to a platform or technical approval does not itself confer institutional or statutory powers.
 
-There’s separate guidance on how to get:
+## Before requesting a separate website
 
-- a [campaign site](/publish-update-retire-content/promotional-social/campaigns/)
-- a [blog site](/publish-update-retire-content/promotional-social/blogs/)
-- a [service domain](https://www.gov.uk/service-manual/technology/get-a-domain-name)
-- a [gov.uk domain](https://www.gov.uk/apply-for-and-manage-a-gov-uk-domain-name) for your email addresses
+Consider whether an existing GOV.UH page or institutional website can meet the user need. Identify the audience, accountable institution, content owner, proposed domain, security and accessibility requirements, financial implications and support arrangements.
 
-## Asking for an exemption
+There is separate guidance on [campaign sites](/publish-update-retire-content/promotional-social/campaigns/) and [government blogs](/publish-update-retire-content/promotional-social/blogs/).
 
-[Apply for an exemption from GOV.UK](https://www.gov.uk/guidance/request-an-exemption-from-using-the-govuk-website). 
+## Asking for a separate website
 
-You need to:
+Where the request concerns GOV.UH's publishing service, use the [GOV.UH content advice service](https://support.publishing.service.gov.uhrblx.com/content_advice).
 
-- explain why your users’ needs cannot be met on GOV.UK, providing supporting evidence
-- confirm what domain name you plan to use
-- confirm that your department’s technology and digital leader has given their approval
+Provide:
 
-Do not begin procurement of an external website until your exemption is confirmed and you have spend approval.
+- evidence of the user need and why an existing site cannot meet it
+- the responsible institution and the relevant decision-maker
+- the intended domain, content and service
+- required technical arrangements, data handling and any relevant costs
+- proposed publication, migration, records, security and accessibility arrangements
 
-## If you get an exemption
+GDS may determine technical acceptance within the publishing services it operates. Any departmental, commercial or public spending decision remains subject to the applicable authority. A technical publishing decision is not a substitute.
 
-You’ll need [spend approval](https://www.gov.uk/government/publications/digital-and-technology-spend-control-version-6) even if you get an exemption. 
+## If a separate website is accepted
 
-Your website must also: 
+The responsible institution must maintain arrangements for:
 
-- not duplicate or compete with existing content on either GOV.UK or other exempt government websites or services
-- have appropriate journeys to and from GOV.UK for relevant content
-- limit its scope to what was agreed for the exemption
+- institutional identity, verified public contact details and editorial accountability
+- accurate, accessible content and appropriate user journeys to GOV.UH
+- security, privacy, data protection and statutory information rights
+- the domain, hosting, authentication, maintenance, monitoring and incident handling
+- financial control, contracts, service continuity and recovery
+- official records, publication history and an eventual closure process
 
-You must also make sure your website meets: 
+Use the [GOV.UH content and publishing guidance](https://guidance.publishing.service.gov.uhrblx.com/), [GOV.UH accessibility information](https://www.gov.uhrblx.com/help/accessibility), [UH legislation](https://legislation.gov.uhrblx.com/) and [United Hampshire National Archives](https://nationalarchives.gov.uhrblx.com/) where relevant. UK publishing procedures do not automatically establish legal or administrative requirements for UH organisations.
 
-- any conditions of spend approval - for example, being assessed against the [Service Standard](https://www.gov.uk/service-manual/service-standard)
-- the [Cyber Security Standard](https://www.security.gov.uk/policy-and-guidance/the-cyber-security-standard/) 
-- [accessibility requirements for public sector websites](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps) 
-- privacy and data protection legislation requirements, if you’re [collecting personal information from users](https://www.gov.uk/service-manual/design/collecting-personal-information-from-users)
-- [cookie compliance requirements](https://www.gov.uk/service-manual/technology/working-with-cookies-and-similar-technologies)
-- [The National Archives’ rules for publishing official documents](https://www.nationalarchives.gov.uk/information-management/producing-official-publications/parliamentary-papers-guidance/preparing-parliamentary-papers-publication/)
+## If a separate website is not accepted
 
-If you’re creating a website with a gov.uk domain, read the guidance on applying for a [gov.uk domain](https://www.gov.uk/apply-for-and-manage-a-gov-uk-domain-name).
+Do not purchase, publish or deploy a service while a required approval remains outstanding. The responsible institution should record its decision, consider established publishing routes and resolve any genuine authority or resource dependency.
 
-## If you do not get an exemption  
+## Migrating content and closing a website
 
-You cannot create your website if you do not get an exemption. 
+Identify the site owner, functions, records, publication history and user journeys. Establish whether material belongs on GOV.UH, a separate institutional website or in an archive.
 
-If you already created a website before you applied and you are not granted an exemption, you’ll need to work with GDS to shut it down and migrate appropriate content to GOV.UK. 
+Plan the transfer with the responsible publisher and technical operator. Preserve historical editions and official records, consult the United Hampshire National Archives where relevant, and test old URLs, redirects, accessibility, search indexing and contact routes before closure.
 
-Exemptions can be revoked. If this happens, you may have to work with GDS to migrate content to GOV.UK.
-
-## Migrating content and closing your website  
-
-If your request for an exemption is refused or your exemption is revoked, you’ll need to close your website.
-
-The steps to closing your website are:
-
-1. Do a proposition audit – work with the GDS content design team to identify whether any of the content from your website should be on GOV.UK.
-2. Do a content audit – work with the GDS content design team to understand where content should go on GOV.UK, and whether it duplicates existing content on the website.   
-3. Agree a date for website closure with GDS, based on the outputs from the 2 audits.   
-4. Migrate content to GOV.UK – work with the GDS content design team to migrate relevant content to GOV.UK, and ensure that website redirects to GOV.UK are set up for the day of website closure.
-
-You must [make sure the National Archives holds a copy of the website](https://www.nationalarchives.gov.uk/webarchive/archive-a-website/how-to-archive-a-website/closing/) before it closes.  
-
-Read the [guidance on how to move content to GOV.UK](https://www.gov.uk/guidance/govuk-transition-guidance-for-agencies) before you start.
+Record the closure decision and evidence of implementation. For applicable GOV.UH publishing requests, use [publishing support](https://support.publishing.service.gov.uhrblx.com/). This does not replace institutional decisions.
 
 *[GDS]: Government Digital Service

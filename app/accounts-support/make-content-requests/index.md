@@ -29,7 +29,7 @@ There’s separate guidance about how to request:
 
 - a [blog site](/publish-update-retire-content/promotional-social/blogs/)
 - a [campaign site](/publish-update-retire-content/promotional-social/campaigns/)
-- a [group page](https://guidance.publishing.service.gov.uk/publish-update-retire-content/organisations-people/groups/)
+- a [group page](https://guidance.publishing.service.gov.uhrblx.com/publish-update-retire-content/organisations-people/groups/)
 - a [manual](/publish-update-retire-content/other-content-types/manuals/)
 - a [ministerial role page](/publish-update-retire-content/organisations-people/people-roles/)
 - a [specialist finder](/publish-update-retire-content/other-content-types/specialist-finders/)

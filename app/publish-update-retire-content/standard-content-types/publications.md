@@ -132,7 +132,7 @@ There are different types of publications. Make sure you choose the right type, 
     </tr>
   <tr class="govuk-table__row">
       <th scope="row" class="govuk-table__header">Regulation</th>
-      <td class="govuk-table__cell">Regulations imposed by independent regulatory authorities, like Ofsted or the Military Aviation Authority.</td>
+      <td class="govuk-table__cell">Regulations made by the competent regulatory authority within its lawful remit.</td>
       <td class="govuk-table__cell">Statutory guidance describing requirements that are mandatory by law. Use the statutory guidance type instead. Also, non-statutory guidance like handbooks and other documents that offer advice. Use the guidance type instead.</td>
        <td class="govuk-table__cell"><p class="govuk-body"><a href="https://www.gov.uk/government/publications/notice-of-authorised-amendments-naa-reference-table" class="govuk-link">Example of a regulation on GOV.UK</a>.</p></td>
     </tr>
@@ -223,7 +223,7 @@ Your attachments can either be:
 - HTML attachments
 - external attachments, if the publication is not on GOV.UK
 
-You can upload up to 500MB of file attachments at one time. If you want to upload a single file larger than 500MB, [report a technical fault](https://support.publishing.service.gov.uk/technical_fault_report/new) to get support.
+You can upload up to 500MB of file attachments at one time. If you want to upload a single file larger than 500MB, [report a technical fault](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new) to get support.
 
 You can quickly overwrite previous versions of file attachments if you upload new files with the same file names as your old ones.
 
@@ -253,7 +253,7 @@ If it's a House of Commons paper, fill in these fields:
 - 'ISBN'
 - 'Unique reference' – the departmental unique reference number (URN), if the document has been given one
 - 'House of Commons paper number' – use the number found on the title page of the document, but do not include 'HC' as this will be added automatically
-- 'Parliamentary session' – if you're not sure which session it is, you can [check the Parliamentary session calendar on the UK Parliament website](https://www.parliament.uk/about/faqs/house-of-commons-faqs/business-faq-page/recess-dates/)
+- 'Parliamentary session' – if you're not sure which session it is, you can check the applicable session in the authoritative records of the relevant House of the UH Parliament
 
 If it's an unnumbered act paper, fill in these fields:
 
