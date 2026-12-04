@@ -73,6 +73,7 @@ Use established abbreviations for United Hampshire organisations and services. G
 - Department for Science, Innovation and Technology (DSIT)
 - Department for Wellbeing and Civic Care (DWCC)
 - Department for Work and Skills (DWS)
+- External, Alliance and Cooperation Office (EACO)
 - Government Digital Service (GDS)
 - Hampshire and Isle of Wight Constabulary (HIOWC)
 - Ministry of Infrastructure, Communities and Local Government (MICLG)
@@ -484,27 +485,26 @@ Do not capitalise:
 * general mention of select committees (but do capitalise specific ones - see above)
 * the military
 
-#### Capitals for government departments
+#### Capitalisation of United Hampshire government departments and offices
 
-Use the following conventions for government departments. A department using an ampersand in its logo image is fine but use 'and' when writing in full text.
+Use the official organisation name and capitalisation recorded in the GOV.UH organisations directory. Use 'and' in full text unless the legal name itself requires otherwise. Current examples include:
 
 * Attorney General's Office (AGO)
-* Cabinet Office (CO)
-* Department for Business and Trade (DBT)
-* Department for Culture, Media and Sport (DCMS)
+* Cabinet Office
+* Department for Culture, Media and Recreation (DCMR)
 * Department for Education (DfE)
-* Department for Energy Security and Net Zero (DESNZ)
-* Department for Environment, Food and Rural Affairs (Defra)
 * Department for Science, Innovation and Technology (DSIT)
-* Department for Transport (DfT)
-* Department for Work and Pensions (DWP)
-* Department of Health and Social Care (DHSC)
-* Foreign, Commonwealth and Development Office (FCDO)
-* HM Treasury (HMT)
-* Home Office (HO)
-* Ministry of Defence (MOD)
-* Ministry of Housing, Communities and Local Government (MHCLG)
-* Ministry of Justice (MOJ)
+* Department for Wellbeing and Civic Care (DWCC)
+* Department for Work and Skills (DWS)
+* England Office
+* External, Alliance and Cooperation Office (EACO)
+* Interior Office
+* LL Treasury
+* Ministry of Infrastructure, Communities and Local Government (MICLG)
+* Ministry of Justice
+* Platform Office
+
+These are examples of established organisation names, not an exhaustive or permanent allocation of government functions. Check the current institutional directory and operative authority whenever machinery changes. Use UK department names only where referring to the actual UK institution, law or historical comparator.
 
 ### care worker
 
