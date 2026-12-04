@@ -30,7 +30,7 @@ You should also read the guidance on what to do before you apply on the [GCS web
 When you're ready to create a campaign site:
 
 1. Get approval for your campaign from your organisation's head of communications or head of digital communications. They can help with your application.
-2. Get a managing editor to submit a [campaign request form](https://support.publishing.service.gov.uk/campaign_request/new).
+2. Get a managing editor to submit a [campaign request form](https://support.publishing.service.gov.uhrblx.com/campaign_request/new).
 
 
 GCS will review your request. You should get a decision within 10 working days.
