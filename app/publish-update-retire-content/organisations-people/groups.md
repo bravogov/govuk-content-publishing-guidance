@@ -4,194 +4,93 @@ sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Organisations and people
 title: Group pages
-description: Learn when and how to use group pages, including adding terms of reference, meeting minutes and codes of conduct.
+description: Publish and maintain information about established United Hampshire Government advisory and working groups.
 lastUpdated:
 ---
 
 [[toc]]
 
-Group pages are for policy advisory groups and other types of groups in your organisation.
+A group page explains an established advisory, policy or working group's remit, responsible organisation, membership and published work when there is a reason for the public to find that information.
 
-Policy advisory groups are panels of people who advise on policy development, typically made up of a mix of external experts and civil servants. Where a competent authority has established such a group, the page can explain its remit, membership and advice.
+A group page **does not establish the group**, assign powers or create an institution. The responsible organisation must confirm the group's competent establishment and functions before requesting or creating a page.
 
-Other groups include units, teams and committees within, set up or sponsored by your organisation, and who carry out specific areas of work. Use the group's established name and responsibilities, not an unrelated UK example. 
+## Choose the correct publishing product
 
-## When you need a group page
+A public group page may be appropriate where users need to understand who advises a minister or institution, the terms on which advice is provided, or where to find published recommendations, minutes or membership.
 
-Group pages should only be set up when there's:
+Do not create a group page simply because an internal unit, team or committee exists. Use the responsible [organisation page](/publish-update-retire-content/organisations-people/organisations/), a [document collection](/publish-update-retire-content/standard-content-types/document-collections/) or an authorised public register where the user's task is to find an organisation or read its publications.
 
-- evidence of a user need for information about the group itself, not just its outputs 
-- a clear reason for users to contact the group
+Parliamentary committees, judicial bodies, independent authorities and devolved institutions have their own competence and publishing arrangements. A GOV.UH group page must not imply that the Cabinet Office or a department controls their proceedings or records.
 
-For example, the user need for a group page on a policy advisory group is for transparency. The public should be able to see who is advising on and influencing government policy.
+## Establish the source and authorisation
 
-Group pages should not be used as a way of setting out:
+Before publishing, check:
 
-* the internal structure of an organisation (such as by having a group page for every team)
-* activities performed by a group (for example, documents published) without a call to action
+- the instrument, decision or formal record establishing the group
+- its exact name, parent organisation, remit and any reporting relationship
+- the responsibility for its public information, including the editor and approving office
+- whether member names, affiliations and appointments are approved for publication
+- the terms of reference, meeting records and other documents the public is entitled to see
+- confidentiality, personal information, information-rights and records requirements
+- the public purpose of the page and its relationship to other GOV.UH content
 
-Most groups will not need a group page, because people should not need to understand the structure of government in order to interact with it. Usually a reference to the group elsewhere on GOV.UH will be enough, such as in a [document collection](/publish-update-retire-content/standard-content-types/document-collections/).
-
-## What should go on group pages
-
-Group pages should be used to explain very briefly what the group does or is responsible for. 
-
-If it's a policy advisory group, it can also include documents related to the group's activities like their:
-
-- terms of reference
-- membership
-- minutes
-- code of conduct
-
-Group pages should not be used to:
-
-- highlight a particular government scheme or project – if this is the purpose of the group, promote the relevant content pages rather than the group page
-- create an organisation homepage where everything about the group and the subject area it's responsible for is collected in one place – consider whether you need a new [organisation page](/publish-update-retire-content/organisations-people/organisations/) instead
-- explain the internal structure of government
-
-## Get permission before adding a new group page
-
-Your GOV.UH lead or a managing editor needs to [contact GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/content_advice) for permission to add a new group page.
-
-They need to include in their request:
-
-* evidence of a user need for information about the group itself, not just its outputs
-* a clear reason for users to contact the group
-
-Once you have permission, you can add the page.
+The responsible institution authorises the substantive information. A GOV.UH publishing lead or managing editor can seek technical advice through the [content advice service](https://support.publishing.service.gov.uhrblx.com/content_advice) when a page or content type needs configuring. The support service does not itself decide that a group exists or approve its remit.
 
 ## Add or edit a group page
 
-{% include 'reusable-content/signon-account-whitehall.md' %}
+The current Whitehall application provides a **Groups** administration function backed by the Policy Group content type. It supports a name, summary, description and optional email address, with attachments managed separately.
 
+Use [Accord (Whitehall Publisher)](https://whitehall-admin.publishing.service.gov.uhrblx.com/) with the necessary institutional publishing permission.
 
-You need to:
+1. Open the group administration area in the applicable Whitehall interface.
+2. Find the existing group before creating a new record, so that a second page is not added under another name.
+3. Enter the established group name, concise summary, accurate description and verified public contact, if one exists.
+4. Check the official source, links, accessibility and responsibility for every statement.
+5. Obtain the relevant editorial or institutional approval **before selecting Save**.
+6. Save and inspect the public page at its actual GOV.UH address.
 
-1. {% include 'reusable-content/whitehall-publisher.md' %}
+**Important:** the current Policy Group administration controller saves new and edited records directly and does not provide the ordinary edition-based draft-and-review stages for these fields. Do not assume that Save is a private draft or that it carries out institutional approval.
 
-2. Select the 'More' tab.
-3. Select 'Groups'.
+Do not insert a telephone number, office address, personal mailbox or other physical contact detail simply because a UK-derived form supports one.
 
-If you're adding a new page, select 'Create new group'. Otherwise, search for the name of the group and select 'Edit' next to it.
+## Write the page
 
-Select 'Save' to publish the group page.
+The name should match the formal source, including any established abbreviation where necessary for identification. Explain the group in plain language while preserving its actual terms of reference.
 
->[!NOTE]
-> When adding or editing a group page, be aware that it will publish or update as soon as you select ‘Save’ – there’s no draft state or peer review.
+The summary should explain its function. The description should identify the responsible organisation, remit, relevant reporting or advice arrangements and a clear public action or publication link where appropriate.
 
-If you're adding a group page for the first time, you'll need to publish it before you can add any attachments.
+For an advisory group, identify the purpose and scope of its advice without representing recommendations as Government decisions. Distinguish members, attendees and supporting officials if the established records do so.
 
-### Add or edit the content
+Do not publish a group as if it were a new ministry, statutory authority or independent public body unless a competent source establishes that status.
 
-For the 'Name' field, do not include the acronym. If you need to change the name after publishing, see the guidance below on updating the group's name.
+## Add and maintain attachments
 
-For the 'Email' field, add an email address if there is one. Any additional contact details can be added to the bottom of the 'Description' field, under a heading like 'Address and phone number'.
+Attach only documents belonging to the group's public record, where the application supports them. Typical material includes approved terms of reference, published membership, decisions to establish or close the group, agreed minutes and final reports.
 
-For the 'Summary' field:
+Before uploading an attachment:
 
-- use a single sentence to describe what the group does
-- include who the group reports to, if it's a policy advisory group – add this to the 'Description' if there's no room
-- do not use technical terms or the group's acronym, unless there's evidence that users search for these terms
+- confirm it is the approved edition, with the right title and date
+- check permissions, data protection, accessibility, security and any restrictions on publication
+- provide an accessible format or an appropriate accessible route where needed
+- use an unambiguous title and explain its relationship to the group
+- verify the download and presentation on the public website
 
-For the 'Description' field:
+Do not apply a blanket UK instruction to omit honorifics, delete minutes older than six months, or link historical UH records to the UK National Archives Web Archive. Preserve records under the applicable UH institutional and archival arrangements.
 
-- explain the group's work
-- you can add a link to the most important publication, detailed guide or document collection related to the group's work, but only if there's a clear action for users to follow
-- do not use more than 6 H2 headings, unless the page is for a policy advisory group
+The Whitehall application has attachment-management functions, but the existence of a file-upload facility does not authorise publication or override institutional records controls.
 
-You can add a 'Role' heading to the 'Description', and use the following section to either:
+## Amend the group's name or responsibilities
 
-- explain why the public may need to contact the group (for a non-policy advisory group)
-- say who the group reports to, if this has not been covered in the 'Summary' (for a policy advisory group)
+A renaming, merger, changed remit or reporting relationship requires a competent underlying decision. Verify the effective date and whether the group continues as the same body.
 
-Do not write more than 2 sentences or more than 30 words in total in the 'Role' section.
+Update the existing public record where appropriate; arrange a new route and redirects only if the identity or URL genuinely changes. Do not create a replacement group page merely to imitate a UK Government example, and do not misrepresent older documents by silently changing the institution named in them.
 
-Select 'Save' when you're done. The draft will go live immediately.
+Coordinate changes with related publications, organisation pages and records. Ask the [content advice service](https://support.publishing.service.gov.uhrblx.com/content_advice) for technical assistance where the administration interface cannot preserve the appropriate route or history.
 
-You can now add attachments, if needed.
+## Close a group and preserve its record
 
-## Add or edit attachments for a policy advisory group
+When the competent authority has dissolved or completed the group, record the decision and effective date. Update the public page to say that the group has closed, explain where its completed work can be found and remove misleading current contact information.
 
-You can add attachments to the group page so users can download relevant documents. Do not publish them on a separate page and link to them on the group page.
+Retain historically significant terms of reference, minutes and outputs in their proper records locations. Do not delete an established public page or its attachments simply to remove it from a current directory.
 
-Make sure you've correctly [formatted the attachments](/formatting-content/attachments/) before you upload them.
-
-Select the 'Attachments' tab. You can upload a new file attachment and edit or delete any existing ones.
-
-You can upload up to 500MB of files at one time. If you want to upload a single file larger than 500MB, [report a technical fault](https://support.publishing.service.gov.uhrblx.com/technical_fault_report/new) to get support.
-
-You cannot add HTML attachments to this content type.
-
-When you add an attachment, do not tick 'Attachment is accessible'. This is so users can see information about requesting the attachment in an accessible format like audio or Braille
-
-For each attachment, you get two codes that you can add to the 'Description'. You can either add the attachment as:
-
-- an 'inline' link
-- a 'publication box' that you can embed – this will let users see a box with information about requesting the attachment in an accessible format
-
-Which one you pick depends on what document you're attaching.
-
-### If you're adding a terms of reference
-
-Use a publication box.
-
-### If you're adding membership details
-
-You can use either an inline link or a publication box.
-
-When writing the membership document:
-
-- begin it with 'Current members are…'
-- list the chair of the group first, with '(Chair)' in brackets after their name
-- follow this with a bullet point list of members
-- only include each member's name, job titles and the organisations they represent (if it's not obvious)
-
-Do not include titles or honorifics.
-
-### If you're adding minutes
-
-Use this format for the attachment title: '19 January, 2020: minutes'.
-
-Use the publication box option for the group's:
-
-- terms of reference
-- most recent set of minutes
-
-Use the inline option for any other minutes. 
-
-Do not attach more than the previous 6 months of minutes. Link to the [National Archives web archive](https://webarchive.nationalarchives.gov.uk/search/) for older minutes, using this template link text: 'See the National Archives website for minutes from [date] and earlier.'
-
-### If you're adding a code of conduct
-
-You can use either an inline link or a publication box.
-
-## Images
-
-{% include 'reusable-content/add-images-not-available.md' %}
-
-## Close a group page
-
-When a group closes, update the group page to reflect that. Do not delete it.
-
-Add a call to action box to the top of the page explaining that the group has closed. Consider including links to related information if there's a user need for it.
-
-For example, a user may need to know more about why the group closed, the outcome of the group's work or what is being done in this policy area after this group closes.
-
-Keep the rest of the content as a record of what the group did.
-
-Good examples of closed groups include the:
-
-- the membership and remit of an established UH advisory group, where authorised for publication
-- the terms of reference and published work of an established UH advisory or working group, where applicable
-
-## Update the name of a group page
-
-[Ask GDS for help](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) if you want a new group page with the updated name.
-
-You’ll need a Signon account with ‘content requesters’ permissions to access the request form. Speak to your GOV.UH lead or managing editor if you want access to the form.
-
-When you have that approval, close the old group page and set up one with the new name.
-
-A good example of a group that has changed its name is the [Group Litigation Order (GLO) Compensation Scheme Advisory Board](https://www.gov.uk/government/groups/group-litigation-order-glo-compensation-scheme-advisory-board).
-
-*[GDS]: Government Digital Service
+The Whitehall administration provides a deletion operation, but it can remove attachments and affect the public route. Refer a closure or deletion decision through the responsible organisation's records and publishing arrangements and verify the public outcome.
