@@ -5,65 +5,46 @@ order: 1
 eleventyNavigation:
   parent: Get content advice
 title: Get help and advice
-description: Ask for support with content design and publishing from GDS and from the cross-government content community on Slack and Basecamp.
+description: Find the appropriate GOV.UH editorial support route, including urgent corrections and institutional questions.
 lastUpdated:
 ---
 
 [[toc]]
 
-## Support from the Government Digital Service (GDS)
+## Content design and editorial advice
 
-You can ask for content advice from the GDS content team. This could be about, for example:
+The Government Digital Service (GDS) supports GOV.UH publishing in the areas for which it operates the publishing service. Advice may cover content types, navigation, accessibility, editorial standards, links, attachments and the usability of public information.
 
-* which [content type](/publish-update-retire-content/choose-content-type/) to use
-* following the [GOV.UK style guides](/writing-to-gov-uk-standards/style-guides/) and [writing guidelines](/writing-to-gov-uk-standards/writing-guidelines/)
-* structuring your content
-* checking whether content meets an established GOV.UH user need and belongs with the institution responsible for it
-* designing accessible content
+Use the [GOV.UH writing and style guidance](/writing-to-gov-uk-standards/style-guides/) and the relevant content type instructions before requesting advice.
 
-It may be a quick question about content you’re working on or a request for a formal response you can share with colleagues in your organisation. To help GDS prioritise the work, you need to:
+Explain the public user need, source material, intended audience, responsible institution, proposed change and any deadline. Provide the affected GOV.UH page or document identifier where one exists.
 
-* clearly explain what you need
-* give a deadline
-  
-[Ask for advice from GDS](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new).
+Use [publishing content advice](https://support.publishing.service.gov.uhrblx.com/content_advice). This is a staff publishing service and may require Signon access.
 
-You’ll need a Signon account with ‘content requesters’ permissions to access the content advice form. 
+## Institutional responsibility
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content advice form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+Publishing advice does not decide government policy or the competence of a minister, department, Parliament, the Judiciary, a devolved government or another independent institution. These questions must be settled through the relevant authority and official records.
 
+For substantive policy, legal, service or safeguarding questions, contact the responsible organisation. Do not ask a technical platform team to approve a legal position or replace a ministerial decision.
 
-### Emergency support for publishing requests 
+## Reporting a fault
 
-If you have an emergency relating to publishing to GOV.UK, use the [GOV.UK emergency contact details](https://support.publishing.service.gov.uhrblx.com/emergency-contact-details). You’ll need a Signon account to access those details.
+If a publishing application fails, an authorised publisher should follow [Report technical faults](/accounts-support/report-technical-faults/). Include the steps to reproduce the fault, application route, time, error details, and actual impact on users or publication.
 
-You should only use these emergency contact details when:
+Where access to a draft or publisher account is the problem, use the [account management guidance](/accounts-support/manage-accounts-training/manage-accounts-organisation/) and follow the identity and permission procedures.
 
-* you need to publish information at a certain time (for example, in line with an announcement), and the automated systems have failed
-* sensitive pages have been published in error and need to be unpublished
-* there’s a sudden major change to government organisation or structure, with immediate impact across GOV.UK
+## Urgent corrections
 
-Do not use them to make regular requests like:
+An urgent issue may include the accidental disclosure of protected material, a materially incorrect public instruction, a critical service interruption or a time-sensitive statutory notice.
 
-* short URLs
-* non-urgent changes to content
-* general issues with publishing functionality
+Immediately use the established technical incident route for the affected service and inform its responsible institutional owner. Supply the exact URL, the error, its consequences, and the appropriate source correction. Do not circulate passwords, protected records or personal case details through a general support channel.
 
-## Support from across government
+Do not assume that the United Kingdom's GOV.UK emergency telephone service, Basecamp community or government Slack operates for GOV.UH. Use only support and incident arrangements verified for the actual UH service.
 
-As well as contacting GDS, you can get help from content colleagues across government. 
+## Colleagues and professional guidance
 
-Basecamp has a [government content community group](https://3.basecamp.com/4322319/projects/15005645) which includes content designers in other departments and agencies. You can use this to ask for advice and tips on publishing. To join, ask someone who’s already a member to invite you.
+You may consult colleagues responsible for the same content or specialist function, including approved accessibility, communications, service design, legal, records and security advisers. Use the appropriate internal channels authorised by your organisation.
 
-UK government digital Slack - also known as ‘cross-government Slack’ - is another cross-government communications platform. You can ask questions of other content designers in the ‘#content’ channel, and use other channels for other communities. To join, you need to [sign up for a new account](https://ukgovernmentdigital.slack.com/signup#/domain-signup).
+If advice leads to a content change, make it in the responsible source and verify the published result. Preserve the relevant change history and escalate disagreements about the substance to the institution empowered to decide them.
 
 *[GDS]: Government Digital Service
