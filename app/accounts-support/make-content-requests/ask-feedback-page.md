@@ -5,50 +5,51 @@ order: 11
 eleventyNavigation:
   parent: Make content requests
 title: Ask for a feedback page
-description: Get a GOV.UK feedback page for your service before a beta assessment.
+description: Request and manage an appropriate feedback route for an established GOV.UH service.
 lastUpdated:
 ---
-If you create a service, you must allow users to tell you what they think of your service once they’ve finished using it.
 
-You can do this with a GOV.UK feedback page when your service moves into the beta phase.
+A service should provide an appropriate means for users to report difficulties and give feedback. The responsible service owner must decide how that feedback is collected, protected, analysed and used.
 
-You’ll need to ask the Government Digital Service (GDS) to create this feedback page for you. It follows a set template.
+GOV.UH publishing guidance and a feedback form do not establish a new government transaction or substitute for a statutory complaint, appeal or review procedure.
 
-[See an example of a GOV.UK feedback page in the Service Manual](https://www.gov.uk/service-manual/service-assessments/get-feedback-page) to help decide if the template works for your service.
+## Decide what feedback is needed
 
-You can also [find out more about the expectations for getting feedback in the Service Manual](https://www.gov.uk/service-manual/measuring-success/measuring-user-satisfaction).
+Identify the service, responsible institution, intended users and decisions that feedback will inform.
 
-## Submit your request to GDS
+Use a method appropriate to the service: a simple feedback question after a completed transaction, a monitored contact route, user research or another established channel. Do not imply an unbuilt feedback application is available.
 
-Submit your request at least 1 month before your beta assessment.
+Where a beta service is being assessed, confirm the actual assessment requirements rather than adopting the United Kingdom's GOV.UK assessment arrangements automatically.
 
-In your request, explain:
+## Request a feedback page
 
-- the full name of the service
-- which phase the service is in
-- when the feedback page needs to be ready
+If the GOV.UH publishing system supports the required feedback page, an authorised service or content owner can use [publishing support](https://support.publishing.service.gov.uhrblx.com/) to request it.
 
-The feedback page will be hidden from search engines, so it can be published before the service is made public.
+Include:
 
-Use the [content requests form](https://support.publishing.service.gov.uhrblx.com/content_change_request/new) to submit your request.
+- the existing service's public URL and responsible organisation
+- the stage in the user journey at which feedback should be collected
+- the questions or issues the team needs to understand
+- the contact responsible for responding to problems
+- the relevant privacy, safeguarding, accessibility and information rights requirements
+- the arrangements for reviewing and retaining feedback
 
-You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
+The publishing team should check that the request fits the available product type and does not duplicate an established service feedback route.
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content requests form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+## Protect personal information
 
-## Access the collected feedback
+Ask only for information needed to address the user need. Explain how any personal information will be processed and ensure access, retention and disclosure arrangements are appropriate.
 
-Use [Feedback Explorer](https://support.publishing.service.gov.uhrblx.com/anonymous_feedback/explore) to review feedback from the page.
+A general feedback form should not solicit case details, passwords, documents about children or medical information unless it is specifically designed and protected for that purpose.
 
-You need a Signon account to access Feedback Explorer.
+## Test the page and its onward route
 
-*[GDS]: Government Digital Service
+Before publication, test the feedback page with a representative service journey, including users of assistive technology. Confirm that submissions reach the responsible team and that the team can use and respond to them.
+
+Check empty and invalid submissions, duplicate entries, consent or privacy information where relevant, and failure handling. Do not publish a form that simply displays a success message without actually recording or routing feedback.
+
+## Review and improve
+
+The service owner should periodically examine feedback alongside appropriate operational evidence, user research and service data. Record significant changes and check whether they improve the user journey.
+
+Preserve feedback and any formal complaints under their respective retention and accountability arrangements. Refer statutory complaints, appeals or safeguarding matters to the competent institution.
