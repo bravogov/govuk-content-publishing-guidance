@@ -11,112 +11,70 @@ lastUpdated:
 
 [[toc]]
 
-If you have organisation admin permissions, you can do the following for people in your organisation:
+An organisation administrator manages Signon accounts and selected application permissions within the scope of their authorised organisation. A super organisation administrator may have additional responsibility for established sub-organisations, where explicitly configured.
 
-+ [request training and accounts](/accounts-support/manage-accounts-training/request-training-accounts-organisation/)
-+ view their accounts and the applications they have access to
-+ suspend, unsuspend and unlock accounts
-+ reset their 2-step verification
-+ resend their account signup emails
-+ manage access and permissions for some applications (for example, access to Manuals Publisher or the ‘editor’ permission in Whitehall Publisher)
-+ change their personal or organisation details
-+ [remove their account](https://support.publishing.service.gov.uhrblx.com/remove_user_request/new)
+The administrative role does not confer authority over departmental policy, statutory functions or another institution's records.
 
-You cannot give anyone the ‘managing editor’ permission for Whitehall Publisher. You must submit a request using the [accounts request form](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new) instead.
+## Request administrator permissions
 
-Super organisation admins can do all the same things as other organisation admins, but for all sub-organisations that your organisation looks after.
+An existing authorised organisation lead should submit the request through [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new).
 
-## How to get organisation admin or super organisation admin permissions
-Ask your GOV.UK lead to make a request using the [accounts request form](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new).
+The request should identify the user, the organisation, the required administrative scope, the reason for access and the person responsible for approving that scope. Access to another organisation or sub-organisation must not be inferred from a technical parent-child relationship alone.
 
-Your GOV.UK lead will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
+## View your organisation's accounts
 
-You can get super organisation admin permissions if you manage the accounts of people in your department’s agencies who have access to GOV.UK tools. 
+Sign in to [Signon user administration](https://signon.publishing.service.gov.uhrblx.com/users), using the permissions assigned to your account.
 
-## View your organisation’s accounts
-You manage your users through the [‘Users’ tab in the Signon dashboard](https://signon.publishing.service.gov.uhrblx.com/users).
+Where the user administration interface provides them, use its filters for account status, verification status, organisation, application and granted permissions. Confirm that you are working with the correct account before making a change.
 
-You can then search for a specific name or email address, or filter your users by their:
+Exports of account or permission information are institutional records. Store and share them only through the applicable authorised arrangements.
 
-+ account status - active, suspended, invited or locked
-+ 2-step verification (2SV) status - enabled, not set up or exempted
-+ role - normal user, organisation admin or super organisation admin
-+ access to publishing apps and permissions
+## Suspend or disable access
 
-You can export a CSV of your users to see what permissions they have across all applications.
+When a person leaves, changes role or no longer requires access, the relevant manager or account owner should ensure their permissions are reviewed promptly.
 
-## Suspend accounts
-You should suspend an account if the user has left their role or they do not need access to publishing applications anymore.
+1. Open the correct account in Signon.
+2. Check the user's organisation and existing access.
+3. Select the available suspension or removal action within your role.
+4. Record the reason and apply the required confirmation.
+5. Check that the relevant publishing applications no longer grant inappropriate access.
 
-You need to select an individual user account to suspend them.
+Do not remove another organisation's institutional records when disabling a person's account.
 
-Select ‘Suspend user’ under the ‘Actions’ heading.
+## Unlock or restore an account
 
-Tick the box next to ‘Suspended’ and give a reason for the suspension. Then select ‘Save’.
+Confirm the person's identity, continuing role and current requirement for access. Where the Signon user page offers an unlock or unsuspend action, use it within your permissions.
 
-## Unsuspend and unlock accounts
-You need to select an individual user account to unsuspend or unlock their account. 
+Review any previous suspension reason, current application roles and recovery arrangements before restoring access. Escalate suspicious activity through the relevant security procedure.
 
-On the user account page, there are 2 relevant links below the ‘Actions’ heading:
+## Reset two-step verification
 
-+ ‘View account access log’
-+ ‘Unsuspend user’ or ‘Unlock account’
+Use the account's verification reset control where available and authorised. Confirm that the request is genuine before resetting the method. The user must enrol an acceptable verification method at their next sign-in.
 
-The account access log will show you the account history, for example if they’ve entered an invalid password or if they’ve successfully logged in.
+Do not bypass authentication controls or send shared verification codes.
 
-The unsuspend link will take you to another screen. You need to untick the suspended box and save to unsuspend the user’s account.
+## Resend invitations and correct account details
 
-The unlock account link will only appear when a user’s account is locked. Select it to unlock an account.
+Where Signon provides an invitation resend action, confirm the registered email address and the user's continuing eligibility first.
 
-You can only unsuspend and unlock accounts in your department’s sub-organisations if you’ve got the super organisation admin permission.
+Use the appropriate account update request for personal details, organisation transfers or changes requiring higher administrative permissions. Preserve the access history and relevant records.
 
-## Reset 2-step verification (2SV) on accounts
-Select an individual user account to reset their 2SV. Select ‘Reset 2-step verification’ under the ‘Actions’ heading.
+## Manage publishing application permissions
 
-The user will be prompted to set up 2SV again the next time they sign in.
+The available applications may include Whitehall Publisher, Manuals Publisher, Specialist Publisher, Content Data, Local Links Manager and publishing support. Check the applications actually registered and their current roles rather than treating an inherited UK service list as authoritative.
 
-## Resend signup email
-Select ‘Resend signup email’ under the ‘Actions’ heading. This will automatically resend the signup email.
+To amend an account, where Signon permits:
 
-## Manage access and permissions for applications
-You’ll need to have access to the application to give (‘grant’) access or manage permissions for another user account.
+1. Open the account and select the application's permission management control.
+2. Check the current role and the precise access needed.
+3. Grant, vary or remove the selected permission within your delegated authority.
+4. Save and verify the effective permissions in the receiving application.
+5. Record the reason, responsible authorisation and resulting access.
 
-You can manage permissions for:
+Editor, managing editor, administrator and publishing roles are not interchangeable. Where a permission cannot be granted through your role, request the change through the established publishing support and organisation authority.
 
-+ Content Data - grant or remove access
-+ Contacts - grant or remove access
-+ GovSearch - grant or remove access
-+ Local Links Manager - grant or remove access
-+ Manuals Publisher - grant or remove access, add or remove ‘editor’ permission
-+ Places Manager - grant or remove access
-+ Specialist Publisher - grant or remove access, add or remove ‘editor’ permission
-+ Support - grant or remove access, add or remove permissions for content advice and request forms (‘content_requesters’) and campaign request form (‘campaign_requesters’)
-+ Whitehall Publisher - add or remove ‘editor’ permission
+## Account review
 
-For any other applications, you need to submit a [change user account request](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new) to change permissions for an account.
+Review accounts after staff changes, security incidents and changes to an organisation's responsibilities. Reconcile users, roles and application access; remove unnecessary privileges and preserve evidence of completed corrections.
 
-To change permissions for an account, select an individual user account in the ‘Users’ section of Signon and then select ‘Manage permissions’ under the ‘Actions’ heading.
-
-To give access to an application which the account does not have access to already, select ‘Grant’.
-
-To remove access to an application, select ‘Remove’ and select ‘Confirm’ on the confirmation page.
-
-To add a permission for an application:
-
-1. Select ‘Update’ under the ‘Permissions’ heading.
-2. Select the permissions you want to add to the account.
-3. Select ‘Update permissions’ to save the changes.
-
-To remove a permission for an application:
-
-1. Select ‘Update’ under the ‘Permissions’ heading.
-2. Find the permission and untick the box for the permission.
-3. Select ‘Update permissions’ to save the changes.
-
-## Change personal or organisation details
-
-To change someone’s details on an existing account, you can [submit a request](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new).
-
-This includes personal details such as surname and the organisation.
-
-*[2SV]: 2-step verification
+*[2SV]: Two-step verification

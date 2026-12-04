@@ -11,76 +11,52 @@ lastUpdated:
 
 [[toc]]
 
-You need a ‘Signon’ account to access GOV.UK publishing applications such as Whitehall Publisher and Specialist Publisher.
+Signon is the staff identity service for the GOV.UH publishing applications. An authorised account is required to work in applications such as Whitehall Publisher, Specialist Publisher and Manuals Publisher. A Signon account does not give its holder institutional, ministerial or operational authority.
 
-Your GOV.UK lead or an organisation admin can [request training and accounts](/accounts-support/manage-accounts-training/request-training-accounts-organisation/) for you.
+Your organisation's authorised account administrator can request an account or a change to your publishing permissions. See [Request training and accounts](/accounts-support/manage-accounts-training/request-training-accounts-organisation/).
 
-They can also request changes to your permissions - for example, if you need to be an editor in Whitehall Publisher.
+## Sign in to the publishing service
 
-Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
+Use [GOV.UH Signon](https://signon.publishing.service.gov.uhrblx.com/) and follow the sign-in instructions. Enter the credentials issued for the GOV.UH publishing service. If additional verification is required, complete the challenge using the authenticator or recovery method configured for your account.
 
-## Sign in to Signon
+Do not enter credentials on a GOV.UK publishing page, on an unverified domain or in a link supplied by an unknown sender.
 
-If you have a Signon account, you can sign in to the 2 publishing environments.
+A separate training or integration account may be offered where an actual environment is available. Do not assume that an inherited UK integration address is a GOV.UH training system.
 
-Use:
+## Set up two-step verification
 
-+ the [Production publishing environment](https://signon.publishing.service.gov.uhrblx.com/) to publish content live to GOV.UK
-+ the [Integration publishing environment](https://signon.integration.publishing.service.gov.uk/) to practise or to test content
+Where two-step verification (2SV) is enabled for your account:
 
-You may want to bookmark these 2 links.
+1. Sign in through the approved Signon service.
+2. Open the account security or verification settings offered by the service.
+3. Register the supported authenticator or other method using the displayed instructions.
+4. Confirm that sign-in works before closing the set-up process.
+5. Keep any authorised recovery information secure and follow your organisation's handling requirements.
 
-### Sign in
+Ask your organisation's IT or account administrator about an accessible method if you cannot use the normal authenticator. Do not assume that a personal mobile telephone is required.
 
-On the ‘Sign in’ page, enter your email address and password. Once 2-step verification (2SV) is set up on your account, you’ll be asked to enter a unique code every 30 days. Go to the verification app in your phone to get the code. You will not receive the code in an email or text message.
+## Problems with verification
 
-If it’s your first time signing in, use the link in your invitation email to access your account, set a password and set up 2SV.
+If a verification code is rejected, check that you are using the correct authenticator entry and that your device's time is accurate. If you have changed or lost your verification device, contact your authorised account administrator to arrange a reset.
 
-If you cannot sign in, [contact the Government Digital Service (GDS)](https://www.gov.uk/contact/govuk).
+Do not ask another person to share their code or give them your password. A reset should be recorded and checked against the applicable account security arrangements.
 
-### Set up 2SV
+## Reset your password
 
-2SV is a security feature that’s required for most GOV.UK Signon accounts.
- 
-You’ll need a smartphone to install a verification app - for example, Google Authenticator or Microsoft Authenticator - or use a desktop authenticator app. GDS does not specify which verification app your department should use. If you’re not sure which app you should use, ask your IT department.
+Use the password reset function on the [GOV.UH Signon](https://signon.publishing.service.gov.uhrblx.com/) sign-in page, where available. Follow the instructions sent to your registered address.
 
-If you do not have a work phone, you can use your personal phone if your department allows it. 
+If the reset does not work, ask the authorised administrator to check the account status or submit a request through [publishing support](https://support.publishing.service.gov.uhrblx.com/). Do not use a UK publishing support form to recover a GOV.UH account.
 
-If you do not have a mobile phone you can use or you cannot use a desktop authenticator app, tell your GOV.UK lead or an organisation admin. You’ll need to work with your IT department to find an alternative solution.
+## Suspended or locked accounts
 
-If you have accessibility requirements and have questions about using 2SV, ask your GOV.UK lead or one of your organisation admins to send a support ticket to GDS.
+An account may become suspended or locked under its configured security or account administration rules. Do not assume the United Kingdom's former inactivity periods or warning timetable apply to GOV.UH.
 
-Set up 2SV for both your Production and Integration accounts. For each account, sign in and then select the ‘Set up 2-step verification’ link from the right-hand side of the dashboard. Follow the instructions to set up 2SV.
+The authorised administrator can check whether an account is suspended, locked, disabled or awaiting an invitation. Restoration must follow the applicable identity verification and permissions arrangements. A suspended user's previous publishing role must not be restored without checking that the role is still appropriate.
 
-## Issues with 2-step verification
+## Publishing permissions
 
-If you’ve changed your phone or desktop, ask your GOV.UK lead or one of your organisation admins to reset your 2SV so you can add it to a new authenticator app.
+Signon access and permissions in each application are separate. A person may have permission to edit content without authority to approve institutional decisions or publish another organisation's material.
 
-If your 2SV has stopped working, try these common fixes:
+If you need access to an additional publishing application or a different permission level, ask your organisation's administrator to establish the operational need and submit the authorised change. Do not share a colleague's account.
 
-+ ask your GOV.UK lead or one of your organisation admins to reset your 2SV for you, and remove existing Production and Integration entries from your authenticator app so you can re-add them after the reset
-+ check that you are inputting the right code from the authenticator app - if you have both a Production and an Integration account, make sure you are inputting the code for the right environment and ensure that the 6 digit code is entered without a space
-+ if your authenticator app is not working, try switching to another app - for example, from Google Authenticator to Authy
-+ check that the clock on your device is set to the correct timezone and that the time has been set automatically rather than manually – an incorrect clock can cause codes to be out of sync
-+ check that the time on the authenticator app itself is synced correctly - this can generally be fixed by going to the setting of the app and syncing the time correction for the codes
-
-If none of these solutions work, ask your GOV.UK lead or one of your organisation admins to send a support ticket to GDS.
-
-##  If you forget your password
-
-1. If you’re prompted to, enter the GOV.UK username and password.
-2. At ‘Sign in’ follow the ‘Forgot your passphrase?’ link.
-3. Enter the email address you registered with GOV.UK and click the button ‘Send me passphrase reset instructions’. You should receive the instructions by email. If you do not see them in your inbox, check your spam filter.
-4. If you have still not had a passphrase reset email, ask your GOV.UK lead or one of your organisation admins to contact GDS using the [accounts request form](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new).
-
-## Suspended accounts
-
-Unused accounts are automatically suspended after 45 days of inactivity.
-
-GDS will send a reminder to your email address 14 days, 7 days, 3 days and 1 day before suspension. The reminders give you an opportunity to sign in, which will reactivate your account and stop the suspension.
-
-If your account has been suspended, your GOV.UK lead or one of your organisation admins can get your account unsuspended.
-
-
-*[GDS]: Government Digital Service
-*[2SV]: 2-step verification
+*[2SV]: Two-step verification

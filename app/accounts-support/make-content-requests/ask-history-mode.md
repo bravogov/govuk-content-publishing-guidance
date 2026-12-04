@@ -5,54 +5,46 @@ order: 9
 eleventyNavigation:
   parent: Make content requests
 title: Ask for history mode to be removed
-description: Ask GDS to turn off history mode on Whitehall content.
+description: How to review historical publishing restrictions without altering the original official record.
 lastUpdated:
 ---
 
-If Whitehall content is in ‘history mode’, you cannot update or unpublish it.
+History mode protects documents associated with an earlier administration or institutional period from being edited as though they were current. Historical publications and statements must retain their dates, authorship and original context.
 
-You can ask the Government Digital Service (GDS) to:
+A change of Chief Minister or ministry does not automatically authorise the rewriting of historical official records. The relevant authority and the document's purpose determine how they should be retained, corrected or superseded.
 
-- turn off history mode
-- change the ‘associated government’ of content in history mode, if the content was first published under a different government
+## Establish why the document is in history mode
 
-Use the [content advice form](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) to make your request. You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
+Check:
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content advice form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+- the document's published edition, source record, date and authoring institution
+- the administration or period to which it belongs
+- whether the document is an historical statement, an operative policy, a procedure or a legal instrument
+- the reason for the restriction and the actual correction needed
+- who currently owns the relevant function and publication
 
-> [!NOTE]
-> Read more about [when history mode will be applied to content](/writing-to-gov-uk-standards/plan-manage-content/retire-content/#when-history-mode-gets-applied).
+Do not treat a technical history-mode flag as proof that an instrument has ceased to have legal effect.
 
-## Asking GDS to turn off history mode
+## Correct a historical error
 
-GDS can turn off history mode if you need to:
+Where an historical record contains a genuine factual or editorial error, preserve the original record and the relevant correction history. Consider a correction notice, publication note or new edition where the product and authority permit it.
 
-- fix an error like a broken link or a typo - they will turn history mode back on when you’re done
-- add a response to a consultation or a call for evidence - if it’s a response from a new government, history mode can be kept off
-- remove an associated minister if they should not be tagged to the current content - this may be the thing putting the content into history mode
+Do not change past ministerial decisions, dates, responsibilities or institutional titles to reflect today's arrangements.
 
-GDS cannot turn off history mode if you only want to update the content to keep it current.
+## Request an access or historical classification review
 
-If you want to see all the content you have that’s in history mode, go to the ‘Documents’ tab in Whitehall Publisher. Filter the search results as needed, and then select ‘Export as CSV’. The CSV file will have a column saying if the content has history mode applied.
+An authorised editor or the institution responsible for the record may use [GOV.UH publishing support](https://support.publishing.service.gov.uhrblx.com/content_advice) to request technical examination of the history-mode setting.
 
-### If GDS cannot turn off history mode
+Explain the document identifier, relevant period, responsible authority, evidence of the requested correction and the effect of leaving the restriction unchanged.
 
-If you have content in history mode that’s still current, consider if it should be in a [different content type](https://guidance.publishing.service.gov.uhrblx.com/publish-update-retire-content/choose-content-type/) that will not go into history mode.
+The publishing service may administer access controls within its remit. It cannot determine the constitutional status of an administration, confer powers or approve changes to substantive policy.
 
-For example, if it has current guidance for users, consider using a [detailed guide](/publish-update-retire-content/standard-content-types/detailed-guides/) or a ['guidance' or 'statutory guidance' publication](/publish-update-retire-content/standard-content-types/publications/). You could then either:
+## Publish current guidance without rewriting history
 
-- create a new version of the content with an explanation that it’s an updated version of the content in history mode, and ask GDS to withdraw the content in history mode
-- ask GDS to change the existing content into the new content type, if you chose the wrong content type initially
+Where users need current instructions, publish or update the operative guidance under the responsible institution, link to the historical record when appropriate and distinguish the two.
 
-If you need to add new attachments to content in history mode, consider creating a new [document collection](/publish-update-retire-content/standard-content-types/document-collections/). You could then create separate publications for the new attachments and group the old and new content together in the document collection.
+If a policy or organisation has been superseded, verify the competent decision and effective date, correct current navigation and retain the former edition in the proper history or archive.
 
-*[GDS]: Government Digital Service
+## After an authorised change
+
+Test the affected editorial permissions, the live page, source history, links and any related pages. Confirm that public users can distinguish current information from historical material and that no original decision has been silently changed.
