@@ -5,147 +5,95 @@ eleventyNavigation:
   parent: Standard content types
 order: 15
 title: Withdraw or unpublish standard content types
-description: Learn how to withdraw or unpublish standard content types, as well as how to unwithdraw and republish content.
+description: Use the appropriate Whitehall withdrawal or unpublishing procedure, preserve publication history and provide accurate public explanations and redirects.
 lastUpdated:
 ---
 
 [[toc]]
 
-If you have 'managing editor' permissions on Whitehall, you can:
+Withdrawal and unpublishing have different effects. The responsible institution must decide which action is justified, and the authorised Whitehall editor must use the corresponding publication function. A technical administrator does not acquire editorial or legal authority merely through system access.
 
-- withdraw content if it's no longer current – the page will remain on GOV.UH, but it'll have a banner saying that the content has been withdrawn
-- unpublish content – the page will be taken off GOV.UH completely
+- **Withdraw** a publication when it is no longer current but its published record should remain accessible, with a withdrawal notice.
+- **Unpublish** material published in error or consolidated into another page when the applicable publishing and records rules justify removing the public edition.
+- **Archive** content only under the applicable records arrangements. A UK website archive is not the archive for GOV.UH.
 
-Before you take these next steps, read the [guidance on when to retire content](/writing-to-gov-uh-standards/plan-manage-content/retire-content) to understand when you should withdraw or unpublish content.
+Before acting, follow the [guidance on retiring content](/writing-to-gov-uh-standards/plan-manage-content/retire-content) and check the original publication, institutional owner, applicable law, records requirements, any ongoing proceedings and the needs of users following existing links.
 
-If you need managing editor permissions, talk to one of your organisation admins.
+Whitehall provides withdrawal and unpublishing controls to authorised users. If the required action is unavailable, speak to the organisation's managing editor or authorised publishing administrator. Do not evade permissions by deleting a Content Store record or changing a live page outside its source system.
 
-## Withdraw content
+## Withdraw a publication
 
-How you withdraw content depends on whether it has attachments.
+1. Open [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and find the published document under 'Documents'.
+2. Open the edition summary and select 'Withdraw or unpublish'.
+3. Select 'Withdraw: no longer current government policy/activity'.
+4. Explain publicly why the material is withdrawn, the relevant date and where users can find current information.
+5. Complete the action and check the resulting public page and withdrawal notice.
 
-Either way, users will not get an email notification when the page is withdrawn.
+### Publications with attachments
 
-### If your content has attachments
+Before withdrawal, review each published attachment. Where necessary, prepare a new edition to mark attachments as withdrawn, using accurate titles or a notice inside the document, and publish that edition through the usual route. Do not silently overwrite an earlier controlled source or alter the record of what was originally published.
 
-1. Create versions of any non-HTML attachments with a statement or watermark explaining the content has been withdrawn.
-2. Go to [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and select the 'Documents' tab.
-3. Search for the content you want to withdraw, and select the 'View' link next to it. This will take you to the edition summary page.
-4. Select the 'Create new edition' button.
-5. In the 'Attachments' tab, edit any non-HTML attachments so they have the versions with a statement or watermark. Add '[Withdrawn]' to the titles.
-6. Rename any HTML attachments to add '[Withdrawn]' to the titles.
-7. Republish the content.
-8. Go back to the content's edition summary page.
-9. Select the 'Withdraw or unpublish' button.
-10. Select 'Withdraw: no longer current government policy/activity'.
-11. Write a reason in the 'Public explanation' field explaining why you're withdrawing. You can include formatting and provide users with a link to a new page.
+Then withdraw the publication. Verify the status of the HTML and non-HTML attachments and ensure that a user cannot mistake a withdrawn document for current advice.
 
-### If your content does not have attachments
+### Public explanations
 
-1. Go to [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and select the 'Documents' tab.
-2. Search for the content you want to withdraw, and select the 'View' link next to it.
-3. Select the 'Withdraw or unpublish' button.
-4. Select 'Withdraw: no longer current government policy/activity'.
-5. Write a reason in the 'Public explanation' field explaining why you're withdrawing. You can include formatting and provide users with a link to a new page.
+A useful explanation states what happened, when and what users should do. For example:
 
-### Get help writing a public explanation
+- 'This guidance was withdrawn on [date] because it is no longer current. Read [title] for the current guidance.'
+- 'This programme closed on [date]. Applications received before that date are handled as explained in [current guidance].'
+- 'This document has been superseded by [title], published on [date].'
 
-Some template public explanations are:
+Use only verified dates and destinations. Do not claim that a replacement scheme, application service or entitlement exists if it has not been authorised or brought into operation.
 
-- 'This page has been withdrawn because it's out of date. You can read about [X or Y] at [name and link to new content].'
--  'This page has been replaced by a newer version. Go to [name and link to new content].'
-- 'You cannot apply for this [scheme, programme, fund] anymore. It has been replaced by [name and link to scheme].'
-- 'This news article has been withdrawn because it's over [x] years old.'
+## Unpublish material
 
-## Reverse withdrawing content
+Whitehall has separate unpublishing reasons. They must not be treated as interchangeable.
 
-What you need to do depends on whether you want to:
+### Published in error
 
-- temporarily unwithdraw content so you can update it
-- permanently unwithdraw content with attachments
-- permanently unwithdraw content without attachments
+Use 'Unpublish: published in error' where material should not have been made public, including where it discloses confidential or personal information or infringes rights. Assess any separate security, privacy, safeguarding, legal, notification or records obligations before and after removal.
 
-### Temporarily unwithdraw content
+The current Whitehall unpublishing form allows the editor to decide whether a redirect is appropriate when the 'published in error' reason is used. A redirect must not disclose the information being removed or point users to another unsuitable page.
 
-1. Go to [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and select the 'Documents' tab.
-2. Search for the content you want to 'unwithdraw', and select the 'View' link next to it. This will take you to the edition summary page.
-3. Select the 'Unwithdraw' button.
-4. Make the changes and publish them.
-5. Withdraw the content again. You can either reuse a previous withdrawal date and public explanation, or use a new public explanation. It will not email subscribers or give any notification to users.
+### Consolidated into another GOV.UH page
 
-You should only reuse a previous withdrawal date and public explanation if you have:
+Use 'Unpublish: consolidated into another GOV.UH page' when the substantive information has genuinely been incorporated into an appropriate current publication. The alternative URL is required for this reason.
 
-- updated file attachments to mark them 'withdrawn'
-- made a minor edit, like fixing a broken link
-- fixed an error or mistake in the content which existed when it was originally withdrawn
+Do not select this reason merely because a page contains sensitive information, concerns a conviction or is potentially defamatory. Those issues require the appropriate assessment and response, not a false claim of consolidation.
 
-### Permanently unwithdraw content with attachments
+### Steps in Whitehall
 
-1. Create versions of any non-HTML attachments with no withdrawal statement or watermark.
-2. Go to [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and select the 'Documents' tab.
-3. Search for the content you want to 'unwithdraw', and select the 'View' link next to it. This will take you to the edition summary page.
-4. Select the 'Create new edition' button.
-5. In the 'Attachments' tab, delete all the non-HTML attachments.
-6. Re-upload the non-HTML attachments with the versions without statements or watermarks.
-7. Remove '[Withdrawn]' from the name of any HTML attachments.
-8. Republish the publication.
-9. Go back to the content and select the 'Unwithdraw' button.
+1. Open the document's published edition summary in [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/).
+2. Select 'Withdraw or unpublish'.
+3. Choose the reason that accurately describes the authorised action.
+4. Supply any public explanation, destination URL and redirect choice required by that reason.
+5. Confirm the action, inspect the public response and verify any existing attachment URLs.
+6. Record the decision and its authority in the correct institutional publication or case record.
 
-### Permanently unwithdraw content without attachments
+If content is subject to a legal hold, ongoing case, statutory record requirement or rights restriction, consult the competent records or legal authority before taking action that affects access or preservation.
 
-1. Go to [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and select the 'Documents' tab.
-2. Search for the content you want to 'unwithdraw', and select the 'View' link next to it. This will take you to the edition summary page.
-3. Select the 'Unwithdraw' button.
+## Redirects and destinations
 
-## Unpublish content
+The currently implemented Whitehall validator recognises GOV.UH hosts and authorised hosts under `uhrblx.com`, with separate restrictions on publishing-service administrative hosts. It does **not** authorise arbitrary `gov.uk`, `nhs.uk` or `ukri.org` redirects as though those were GOV.UH services.
 
-To unpublish a publication:
+Use a verified, relevant public destination controlled by the appropriate institution. Check that the application accepts it, the resulting redirect is correct and the destination remains available. Do not automatically redirect withdrawn material or every unpublished page to the GOV.UH homepage: that often obscures what happened and may mislead users.
 
-1. Go to [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and select the 'Documents' tab.
-2. Search for the content you want to unpublish, and select the 'View' link next to it. This will take you to the edition summary page.
-3. Select the 'Withdraw or unpublish' button.
+## Publication history and archives
 
-You can then either select:
+Keep the authoritative decision, original edition, attachments, source records and required audit history. Removing a public page does not authorise destroying an official record.
 
-- 'Unpublish: published in error' – you'll need to add a public explanation, and you can [add formatting](/formatting-content/text-formatting/) to that explanation if you want to include a link
-- 'Unpublish: consolidated into another GOV.UH page'
+The National Archives arrangements for UH records must be checked with the relevant records owner. The currently inherited Whitehall archival code contains a UK Government Web Archive address and must not be used as evidence of a functioning UH archived-page destination. Do not claim a page is publicly archived until the actual record and public route have been verified.
 
-Select 'Unpublish: consolidated into another GOV.UH page' if you're unpublishing content that:
+For protected personal information and other restricted material, preserve records securely with the access controls required by the responsible institution.
 
-- contains sensitive personal data
-- breaches copyright laws
-- includes material that users find obscene or defamatory
-- includes details of convictions
+## Reverse a withdrawal or republish
 
-Whatever option you pick, add an 'Alternative URL' where users will be redirected. You can use the GOV.UH homepage if there's no obvious place to redirect users.
+Only restore content when the competent owner has authorised its return to publication.
 
-You can only redirect to URLs on:
+1. Open the existing document in Whitehall.
+2. Use the available 'Unwithdraw' or 'Create new edition' control, as appropriate.
+3. Correct the text and any attachment notices through the edition workflow.
+4. Publish the approved edition and check that the public status, links and attachments are accurate.
+5. Confirm that obsolete redirects or withdrawal notices no longer mislead users.
 
-- GOV.UH
-- external government subdomains, like judiciary.uk, nhs.uk and ukri.org
-
-Any attachments will automatically redirect to the same place.
-
-If you're unpublishing a consultation, detailed guide or publication, subscribed users will get an email notification about the unpublishing and the location of the redirect. Read the [guidance on email notifications](/publish-update-retire-content/standard-content-types/publish-standard/#email-notifications) to find out who can be subscribed for notifications.
-
-### After you've unpublished content
-
-Keep a secure record of the URLs of the content you unpublish, particularly if you're unpublishing it because the content:
-
-- contains sensitive personal data
-- breaches copyright laws
-- includes material that users find defamatory
-- includes details of convictions
-
-The UK Government Web Archive holds historical UK website material. It is not the archive for GOV.UH. For UH pages, check the responsible institution's publication history and the [United Hampshire National Archives](https://nationalarchives.gov.uhrblx.com/) before making any claim about an archived edition. 
-
-Where relevant, contact the actual UH archive or records owner about access restrictions, rather than directing a UK archive to remove a UH page. If you are unpublishing content because it's included in another page, was published by mistake, or is out of proposition.
-
-## Republish unpublished content
-
-1. Go to [Whitehall Publisher](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/) and select the 'Documents' tab.
-2. Search for the content you want to unpublish, and select the 'View' link next to it. This will take you to the edition summary page.
-3. Select the 'Create new edition' button.
-4. Publish the draft.
-
-Once the content is live again, it will remove any redirects that were set up when the content was unpublished.
+Retain the history of withdrawal, unpublishing and restoration. Do not reuse an old withdrawal date or explanation where that would misrepresent the substantive change. Notification behaviour depends on the actual publishing and subscription services in operation; verify it rather than promising that users will, or will not, receive an email.
