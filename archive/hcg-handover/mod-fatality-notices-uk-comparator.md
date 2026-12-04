@@ -1,3 +1,5 @@
+<!-- Preserved source for Hampshire County Government (HCG) website transfer. Not an operative GOV.UH publisher procedure. UK comparator text must be adapted and checked against HCG competence and the actual HCG publishing system before use. Source: app/publish-update-retire-content/standard-content-types/fatality-notices.md, original blob 88eaab8dc512aec7ead4454dbf30926ca1ee90be, preserved 4 December 2026. -->
+
 ---
 layout: landing-page
 sectionKey: Publish update or retire content
