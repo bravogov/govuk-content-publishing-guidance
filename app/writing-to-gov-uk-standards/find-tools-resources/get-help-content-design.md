@@ -11,7 +11,7 @@ lastUpdated:
 
 ## Write for the user's task
 
-The [GOV.UH A to Z style guide](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/) and [writing guidelines](/writing-to-gov-uk-standards/writing-guidelines/) provide the applicable editorial conventions.
+The [GOV.UH A to Z style guide](/writing-to-gov-uh-standards/style-guides/a-to-z-style-guide/) and [writing guidelines](/writing-to-gov-uh-standards/writing-guidelines/) provide the applicable editorial conventions.
 
 Start with the actual function, user need and responsible institution. Check the evidence and the operative rules before deciding which content type, headings, links and instructions to use.
 
