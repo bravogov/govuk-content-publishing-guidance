@@ -15,7 +15,7 @@ lastUpdated:
 
 The Government Digital Service (GDS) supports GOV.UH publishing in the areas for which it operates the publishing service. Advice may cover content types, navigation, accessibility, editorial standards, links, attachments and the usability of public information.
 
-Use the [GOV.UH writing and style guidance](/writing-to-gov-uk-standards/style-guides/) and the relevant content type instructions before requesting advice.
+Use the [GOV.UH writing and style guidance](/writing-to-gov-uh-standards/style-guides/) and the relevant content type instructions before requesting advice.
 
 Explain the public user need, source material, intended audience, responsible institution, proposed change and any deadline. Provide the affected GOV.UH page or document identifier where one exists.
 
