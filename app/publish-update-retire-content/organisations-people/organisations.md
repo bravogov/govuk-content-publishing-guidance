@@ -12,7 +12,7 @@ lastUpdated:
 
 Organisation pages give an overview of an organisation's work, responsibilities and priorities. Organisation pages use specific headings and a set structure. 
 
-Organisations include departments, agencies and public bodies. Every government department, agency and arms-length body must have an organisation page on GOV.UH, even if they also have a separate website.
+Organisations include departments, agencies and public bodies. Departments, agencies and public bodies within GOV.UH publishing scope should have appropriate organisation information, even where they also have a separate website. Parliament, the Judiciary, devolved governments and other independently governed institutions retain their own publishing competence and should not be represented as subordinate government organisations.
 
 ## Request a new organisation page
 
@@ -55,9 +55,9 @@ You can feature some content not published using Accord (Whitehall Publisher), i
 * campaigns
 * manuals
 * services
-* job adverts published on Civil Service Jobs
+* vacancies published through a verified recruitment service used by the responsible organisation
 * emergency alerts
-* content not on GOV.UH, but with a .gov.uk domain
+* relevant content on a separate official institutional website, where the destination and publishing responsibility have been verified
 
 ### Feature content published using Accord (Whitehall Publisher)
 
@@ -212,7 +212,7 @@ For the ‘Title’ field, avoid:
 
 The ‘Title’ field is used as link text, and generic or short link text can create accessibility issues.
 
-A good example of a title is ‘DWP on X’.
+A useful title identifies the responsible organisation and the actual subject, for example ‘Department for Work and Skills: published statistics’. Do not use the name of a UK department as if it were the UH publishing organisation.
 
 ## 'Our ministers' and 'Our management'
 
@@ -313,7 +313,7 @@ If there's already an image there, it'll replace it with your new image after yo
 
 ## Add or update the jobs information
 
-You can let users know how to apply for jobs at your organisation by adding a link in the 'Recruitment URL' section. For example, you can link to the Civil Service Jobs website.
+You can let users know how to apply for jobs at your organisation by adding a link in the 'Recruitment URL' section. For example, link to the actual recruitment service or vacancies page used by the responsible organisation.
 
 The link will appear as 'Jobs' under the 'Corporate information' section of your organisation page.
 
