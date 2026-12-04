@@ -21,7 +21,7 @@ Your GOV.UK lead and organisation admins will typically be in your organisationâ
 
 ## Add a new topic
 
-Use the [new topic request form](https://support.publishing.service.gov.uk/taxonomy_new_topic_request/new) to make your request.
+Use the [new topic request form](https://support.publishing.service.gov.uhrblx.com/taxonomy_new_topic_request/new) to make your request.
 
 You need to include:
 
@@ -31,7 +31,7 @@ You need to include:
 
 ## Suggest changes to an existing topic
 
-Use the [suggest topic changes request form](https://support.publishing.service.gov.uk/taxonomy_change_topic_request/new) if you want to:
+Use the [suggest topic changes request form](https://support.publishing.service.gov.uhrblx.com/taxonomy_change_topic_request/new) if you want to:
 
 * rename a topic
 * remove a topic
