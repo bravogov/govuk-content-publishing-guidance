@@ -41,7 +41,7 @@ You’ll need a [Signon account with access to Whitehall Publisher](/accounts-su
 
 ## Get insights into content design approaches
 
-To understand the GOV.UK approach to content design, read the [GOV.UK content principles: conventions and research background](https://www.gov.uk/government/publications/govuk-content-principles-conventions-and-research-background) by the University of Reading.
+For background on content design research in the United Kingdom, see the University of Reading's [GOV.UK content principles: conventions and research background](https://www.gov.uk/government/publications/govuk-content-principles-conventions-and-research-background). Apply GOV.UH publishing requirements when preparing UH material.
 
 For wider reading about content strategy, see:
 
