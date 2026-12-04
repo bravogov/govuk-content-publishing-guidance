@@ -11,13 +11,13 @@ lastUpdated:
 
 [[toc]]
 
-For some of the tools on this page, you'll need a GOV.UK Google Analytics account. If you do not have an account, your organisation's analytics 'single point of contact' (SPOC) will need to raise a ticket. If you do not know who your SPOC is, [raise an analytics ticket](https://support.publishing.service.gov.uk/analytics_request/new).
+For some of the tools on this page, you'll need a GOV.UK Google Analytics account. If you do not have an account, your organisation's analytics 'single point of contact' (SPOC) will need to raise a ticket. If you do not know who your SPOC is, [raise an analytics ticket](https://support.publishing.service.gov.uhrblx.com/analytics_request/new).
 
 When you use Google Analytics, keep in mind that:
 
 - the data is only from users who opt in by clicking 'Accept additional cookies' in the cookies banner
 - the numbers found in different data tools like Content Data will differ slightly, so avoid comparing data from different sources
-- you'll usually not get accurate data from time periods before October 2023 – you can get accurate data from before then if you [raise an analytics ticket](https://support.publishing.service.gov.uk/analytics_request/new)
+- you'll usually not get accurate data from time periods before October 2023 – you can get accurate data from before then if you [raise an analytics ticket](https://support.publishing.service.gov.uhrblx.com/analytics_request/new)
 - you'll see a red warning symbol if the data has been sampled – you can click on the symbol and select 'More detailed results' to reduce sampling or you can request unsampled data
 
 ## Check how many users have viewed your content
@@ -27,7 +27,7 @@ This can help you find out:
 - how many users could be reading your content
 - how many times users come back to your content in one visit to GOV.UK
 
-Use [Content Data](https://content-data.publishing.service.gov.uk/content). 
+Use [Content Data](https://content-data.publishing.service.gov.uhrblx.com/content). 
 
 This shows you a page's:
 
@@ -144,7 +144,7 @@ Take a look at the search terms they're using when they're on your content.
 7. Select 'Apply'.
 8. If you want to change the time period, select 'Last 28 days' in the 'Variables' column and choose the new time period. Looking at short date ranges will give you a greater chance of seeing full, unsampled data.
 
-You can also use [Content Data](https://content-data.publishing.service.gov.uk/content) if you just want to see how many users are searching when on your content.
+You can also use [Content Data](https://content-data.publishing.service.gov.uhrblx.com/content) if you just want to see how many users are searching when on your content.
 
 ### Look at feedback comments
 
@@ -155,14 +155,14 @@ Feedback comments can show if users:
 - are struggling to navigate content
 - do not understand something
 
-Use [Feedback Explorer](https://support.publishing.service.gov.uk/anonymous_feedback/explore) (also known as 'Feedex') to find out what users are saying about your content.
+Use [Feedback Explorer](https://support.publishing.service.gov.uhrblx.com/anonymous_feedback/explore) (also known as 'Feedex') to find out what users are saying about your content.
 
 Users submit this feedback:
 
 - via the 'Is there anything wrong with this page?' form at the bottom of GOV.UK pages
 - by filling out the satisfaction survey at the end of a transaction that started on GOV.UK
 
-You can also use [Content Data](https://content-data.publishing.service.gov.uk/content) to see how many users answered 'Yes' to the 'Is this page useful?' survey linked to from the footer of every GOV.UK page.
+You can also use [Content Data](https://content-data.publishing.service.gov.uhrblx.com/content) to see how many users answered 'Yes' to the 'Is this page useful?' survey linked to from the footer of every GOV.UK page.
 
 The more users who responded, the more reliable the score is. For a more reliable score on a page that does not have many responses, choose a longer time period.
 
@@ -171,7 +171,7 @@ If a lot of users say they did not find the page useful, it could indicate a pro
 - did not like the answer it gave them
 - are reacting to an unpopular government policy
 
-If you want to see comments left by users who selected 'No' to the 'Is this page useful?' survey, [raise an analytics ticket](https://support.publishing.service.gov.uk/analytics_request/new) to get access.
+If you want to see comments left by users who selected 'No' to the 'Is this page useful?' survey, [raise an analytics ticket](https://support.publishing.service.gov.uhrblx.com/analytics_request/new) to get access.
 
 ## Conduct user research
 
