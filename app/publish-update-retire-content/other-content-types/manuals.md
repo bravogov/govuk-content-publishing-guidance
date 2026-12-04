@@ -31,7 +31,7 @@ Use them for:
 * content that is too long to be easily readable in a [publication](/publish-update-retire-content/standard-content-types/publications/) or [detailed guide](/publish-update-retire-content/standard-content-types/detailed-guides/)
 * content users think of as a single body or document
 * legal or guidance documents that need to be browsable
-* content that has a valid [user need](/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/)
+* content that has a valid [user need](/writing-to-gov-uh-standards/plan-manage-content/identify-user-needs/)
 
 Do not use them for:
 
@@ -70,7 +70,7 @@ You'll also need to ask for the 'editor' permission to publish your draft, or fi
 
 ## Create a draft
 
-Read the [writing guidelines](/writing-to-gov-uk-standards/writing-guidelines/) and [formatting guidance](/formatting-content/) for help with writing the content.
+Read the [writing guidelines](/writing-to-gov-uh-standards/writing-guidelines/) and [formatting guidance](/formatting-content/) for help with writing the content.
 
 ### If you're creating a new manual
 
@@ -91,7 +91,7 @@ If you have approval from GDS, you can get started:
 2. Select 'View' next to the manual you want to update.
 3. If you want to update the title, summary or body of the main page of the manual, select 'Edit' next to the 'Front page' heading.
 4. If you want to update specific sections, go to the 'Sections' area, select 'View' next to the relevant section and then 'Edit section'.
-5. Each time you update a section, decide whether you need to [write change notes](/writing-to-gov-uk-standards/tone-of-voice/change-notes/). If you do, select 'Major change' and add your change notes.
+5. Each time you update a section, decide whether you need to [write change notes](/writing-to-gov-uh-standards/writing-guidelines/change-notes/). If you do, select 'Major change' and add your change notes.
 6. You can reorder the sections if you select 'Reorder' next to the 'Sections' heading.
 
 ## Add or remove accordions
@@ -181,7 +181,7 @@ To unpublish sections of a manual:
 
 1. Select 'View' next to a section you want to unpublish.
 2. Select 'Withdraw section'.
-3. Decide whether you need to [write change notes](/writing-to-gov-uk-standards/tone-of-voice/change-notes/). If you do, select 'Major change' and add your change notes.
+3. Decide whether you need to [write change notes](/writing-to-gov-uh-standards/writing-guidelines/change-notes/). If you do, select 'Major change' and add your change notes.
 4. When you've done this for every relevant section, publish the draft.
 
 To unpublish the manual as a whole, [contact GDS using the content advice form](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) and explain why the manual needs to be unpublished.
