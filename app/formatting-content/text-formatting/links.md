@@ -58,7 +58,7 @@ To add an anchor link to a heading on a different page:
 
 For example, to link to the heading 'Risk management' on another page, use '/management-guidance#risk-management'.
 
-Either way, if the heading starts with any numbers, remove them from after the #. For example, to link to the heading '10 Downing Street', use '#downing-street'.
+Either way, if the heading starts with any numbers, remove them from after the #. For example, to link to the heading '10 important checks', use '#important-checks'.
 
 ## Include links in translations for languages that read right to left
 
@@ -67,5 +67,5 @@ If you're creating a translation for a language that reads from right to left �
 For example:
 
 ```
-(https://www.gov.uhrblx.com/vehicle-tax)[قم بتجديد قرص الضرائب الخاص بك].
+(https://www.gov.uhrblx.com/help/cookies)[قم بتجديد قرص الضرائب الخاص بك].
 ```
