@@ -76,6 +76,8 @@ Once you’ve created a block using the instructions in 'Create a new content bl
 * telephone 
 * contact link (a URL that takes users to a form, contact page or similar)
 
+Choose only contact methods the organisation actually provides. For Havenstead online services, use an approved online contact link or verified email address where available. Do not create telephone, mobile or postal contact details simply because these fields exist. Keep verified physical contact details for applicable England and Hampshire County Government (HCG) services.
+
 Each method has different fields to fill in. For example, for an email address, you can give a default subject line and body content. This will then be generated for the users when they select the link.
 
 #### Adding telephone numbers
