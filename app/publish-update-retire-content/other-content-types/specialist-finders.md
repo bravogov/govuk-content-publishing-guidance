@@ -4,89 +4,70 @@ sectionKey: Publish update or retire content
 eleventyNavigation:
   parent: Other guidance content types
 title: Specialist finders
-description: Learn when and how to use specialist finders, including using Specialist Publisher.
+description: Plan, request, publish and maintain a specialist finder for an authorised GOV.UH collection.
 lastUpdated:
 ---
 
-Specialist finders help users find and navigate large collections of documents. 
+A specialist finder helps users search and filter a substantial collection of structured publications, records or documents. It is appropriate when the collection and the questions users ask justify filters that an ordinary document collection or topic page cannot provide.
 
-They're aimed at specialist or professional audiences who need to find documents among a large collection by filtering for specific criteria.
+Specialist finders are maintained through [Specialist Publisher](https://specialist-publisher.publishing.service.gov.uhrblx.com/) where the necessary publication type and permissions are available.
 
-They're published using Specialist Publisher.
+## Choose the right publishing product
 
-Use specialist finders for document collections that:
+Consider a specialist finder when:
 
-+ contain over 100 documents 
-+ have new documents added regularly
-+ require complex searches on multiple filters, such as 'Region' or 'Category'
+- a named institution owns a collection with a clear public purpose and continuing publication arrangements
+- users need to refine results by meaningful characteristics such as document type, organisation, status or relevant geography
+- records have consistent fields and controlled vocabularies
+- the collection will be updated and the responsible organisation can maintain the data and filters
 
-Do not use them for:
+There is no universal UH rule that a finder must contain 100 documents. The correct product depends on the user need, complexity, maintenance arrangements and what the live publishing service supports.
 
-+ complex content with numbered or named chapters or clauses – these are more suited to [manuals](/publish-update-retire-content/other-content-types/manuals/)
-+ grouping pages that contain different types of content – these are more suited to [topic pages](https://guidance.publishing.service.gov.uhrblx.com/writing-to-gov-uk-standards/plan-manage-content/organise-group-govuk-content/)
-+ collections that will have fewer than 100 documents and will not be used or updated regularly – these are more suited to [document collections](/publish-update-retire-content/standard-content-types/document-collections/)
+Use a [document collection](/publish-update-retire-content/standard-content-types/document-collections/) for a manageable series of publications where filters are unnecessary. Use a [manual](/publish-update-retire-content/other-content-types/manuals/) where the primary task is to read structured chapters or instructions. An organisation directory, public register or transaction may require a different service and source of legal authority.
 
-> [!NOTE]
-> See an [example of a specialist finder](https://www.gov.uk/algorithmic-transparency-records).
+## Request a new specialist finder
 
-## Ask for a new specialist finder
+The institution responsible for the content must establish what will be published, its authority to do so, the publication owner and any restrictions on the records concerned.
 
-Use the [content advice form](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) to make your request.
+Use the [GOV.UH content advice service](https://support.publishing.service.gov.uhrblx.com/content_advice) to request an assessment of the proposed finder. The support service requires an authorised Signon account. Include:
 
-You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
+- the collection's title, purpose and target audience
+- the issuing institution, accountable editor and authorised source of the information
+- expected record types, data fields, volume and frequency of publication
+- proposed filters and the options for each, with evidence that users need them
+- effective dates, publication statuses, withdrawn items and historical treatment
+- accessibility, privacy, security and information-rights requirements
+- the intended route, related publications and migration or redirect needs
+- dependencies on Specialist Publisher, search indexing or another current service
 
-<details class="govuk-details">
-  <summary class="govuk-details__summary">
-    <span class="govuk-details__summary-text">
-      If you do not have access to the content advice form
-    </span>
-  </summary>
-  <div class="govuk-details__text">
-    Speak to your GOV.UK lead or one of your organisation admins if you want access to the form. Your GOV.UK lead and organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  
-  </div>
-</details>
+A developer may implement the technical configuration after the necessary institutional publishing decision, but technical access does not authorise the underlying information or establish an organisation.
 
-After you've submitted the form, you'll be asked more questions to determine whether a specialist finder is suitable for your content.
+Do not apply UK Government creation timescales, training rules or administrative region labels automatically to UH. The service owner should agree and record the actual implementation and acceptance arrangements.
 
-If a specialist finder is suitable, you'll then be asked to complete an online form. You'll need to send over details like the finder's:
+## Set up the finder
 
-+ title
-+ description
-+ related links
-+ search filters (like 'Region') and the options for each filter (like 'North East' and 'South West')
+Where the application supports the required product, authorised editors should:
 
-After that, your request will be passed to developers. They'll contact you to make sure they can do everything you've asked for.
+1. Confirm the title, description and public task.
+2. Configure filters using fields that genuinely exist in the documents or records.
+3. Use short, unambiguous labels that reflect the terminology of the responsible institution.
+4. Associate the appropriate organisation and other verified content.
+5. Test the result lists, empty results, filter combinations, sorting and pagination.
+6. Check accessible labels, keyboard operation, mobile display and error handling.
+7. Verify that a published record appears in the finder and a withdrawn or restricted record is handled correctly.
 
-New specialist finders can usually be created within 3 months. It can take up to 6 months during busy periods. Any urgent deadlines you have will be taken into account.
+Do not create a Havenstead physical region, postal location or telephone number merely because a UK-derived interface offers a field for it.
 
-If no one in your organisation has access to Specialist Publisher already, you'll be given it by developers when your new specialist finder is ready.
+## Change an existing finder
 
-## Ask for changes to an existing specialist finder
+Use the authorised Specialist Publisher interface for changes available to the responsible editor. If filter configuration, structure or indexing requires technical work, use the [content advice service](https://support.publishing.service.gov.uhrblx.com/content_advice) and give the exact finder address, proposed change, reason, evidence, owner and intended effective date.
 
-You can ask for changes if both:
+Test additions and removals against actual public results after the change. Where several organisations contribute records, coordinate with their publication owners before changing fields or filters that affect them.
 
-+ you have access to [Specialist Publisher](https://specialist-publisher.publishing.service.gov.uhrblx.com/)
-+ your organisation is tagged to the specialist finder you want to change
+Do not represent an unverified one-month developer turnaround as a GOV.UH service standard.
 
-If you can ask for changes, go to Specialist Publisher and choose the specialist finder you want to change. Select 'Finder setup'.
+## Writing and maintaining finder records
 
-You can then select 'Request changes' next to either 'Finder details' or 'Filters and options'. 
+Follow the [GOV.UH style guide](/writing-to-gov-uh-standards/style-guides/) and relevant content-type instructions. Use precise titles and descriptions, controlled metadata and clear links to the underlying documents.
 
-Make any edits you want and then select 'Submit changes'.
-
-Your request will be passed to developers at the Government Digital Service (GDS). 
-
-It will usually take developers up to 1 month to make the changes. You can ask for them to be made on a specific day in the request form.
-
-If you expect multiple changes over a period of time, it'll be easier if you group these together in your request.
-
-If you need access to Specialist Publisher, ask one of your organisation admins. Your organisation admins will typically be in your organisation’s GOV.UK content, digital content, publishing or digital communications team.  If they cannot give you access themselves, they can [submit an account change request](https://support.publishing.service.gov.uhrblx.com/change_existing_user_request/new).
-
-## Writing and formatting requirements for specialist finders
-
-All content should follow the [GOV.UK style guide](/writing-to-gov-uk-standards/style-guides/) and [writing guidelines](/writing-to-gov-uk-standards/writing-guidelines/). Read these to find out how to write your title, summary and body copy.
-
-Name the specialist finder with a verb, like 'Find funding for land or farms'. Specialist finders are used to do a specific task, which is usually to 'find' a document related to a specialist interest. 
-
-Specialist finders also have a range of filters you can give to users. These can include different topics, like 'Region' and 'Company', and different selection options, like multiple choice and date ranges. Do user research to find out which filters users will need.
-
+Review publication status, source data, links and search accuracy regularly. Preserve records and revision history, identify a replacement route when discontinuing a finder, and correct or withdraw its public listing through the relevant workflow.
