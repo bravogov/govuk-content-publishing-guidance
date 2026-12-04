@@ -3,31 +3,26 @@ layout: landing-page
 sectionKey: Formatting content
 eleventyNavigation:
   parent: Text formatting
-title: Addresses
-description: Add addresses to GOV.UK content with Govspeak Markdown code.
+title: Postal addresses
+description: Format verified physical addresses for services that genuinely use them.
 lastUpdated:
 ---
 
-For addresses, use the code $A above and below the address text.
+Only include a postal or visitor address if the responsible organisation actually has the premises or postal service and the details have been verified. This is relevant principally to England and Hampshire County Government (HCG) services. Do not add physical addresses to Havenstead online services by default.
 
-For example:
+For a verified address, use the Govspeak code `$A` before and after the address. Do not put invented or illustrative addresses into published content.
+
+The following is **formatting guidance only**, with field names that must be replaced with the real, verified address:
+
 ```
 $A
-10 Downing Street
-London
-SW1A 2AA
+[Official organisation name]
+[Verified postal or visitor address]
+[Postal town]
+[Postcode]
 $A
 ```
 
-Looks like this:
+Keep the address lines separate. Do not use bold as a substitute for an address heading.
 
-
-$A
-10 Downing Street
-London
-SW1A 2AA
-$A
-
-Do not use bold for the address title. This is not accessible because it looks like a heading and can be confusing for users of assistive technology.
-
-See the ['Addresses in the UK' section of the A to Z style guide](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/#addresses-in-the-uk) for more information on writing addresses.
+See the [postal address entry in the A to Z style guide](/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/#addresses-in-united-hampshire).
