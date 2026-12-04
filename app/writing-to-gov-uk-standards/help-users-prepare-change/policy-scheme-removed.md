@@ -12,7 +12,7 @@ If a policy or scheme is being removed or phased out, users will no longer be ab
 
 ### What to do in advance
 
-Before you change anything, you'll need to identify all content that refers to the policy or scheme. Your [content audit](/writing-to-gov-uk-standards/plan-manage-content/manage-existing-govuk-content/) should tell you this.
+Before you change anything, you'll need to identify all content that refers to the policy or scheme. Your [content audit](/writing-to-gov-uh-standards/plan-manage-content/manage-existing-govuk-content/) should tell you this.
 
 Users normally need to know in advance that a policy or scheme is being removed. You'll need to update the existing content to tell users:
 
