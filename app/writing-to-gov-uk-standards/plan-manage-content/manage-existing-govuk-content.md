@@ -30,7 +30,7 @@ Govsearch will not show content that's published using non-GOV.UK tools, includi
 + service domains
 + some 'mainstream' smart answers that are published using Github, like ['Check benefits and financial support you can get'](https://www.gov.uk/check-benefits-financial-support)
 
-[Ask the Government Digital Service (GDS) for help](https://support.publishing.service.gov.uk/content_advice_request/new) if you would like to search this other content.
+[Ask the Government Digital Service (GDS) for help](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) if you would like to search this other content.
 
 You'll be taken to a content advice form. You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 
@@ -48,7 +48,7 @@ You'll be taken to a content advice form. You’ll need a Signon account with �
 
 ### If you're only interested in Whitehall Publisher
 
-You can [use the Whitehall Publisher search tool](https://whitehall-admin.publishing.service.gov.uk/government/admin/editions) to look through content on Whitehall Publisher.
+You can [use the Whitehall Publisher search tool](https://whitehall-admin.publishing.service.gov.uhrblx.com/government/admin/editions) to look through content on Whitehall Publisher.
 
 This will give you details you cannot get through Govsearch, such as:
 
@@ -113,7 +113,7 @@ If the page is also tagged to other organisations, you should contact their cont
 
 If the page is tagged to other organisations and not yours, contact their contact teams and ask them to work on the changes.
 
-[Ask GDS for help](https://support.publishing.service.gov.uk/content_advice_request/new) if you need contact information for other content teams.
+[Ask GDS for help](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new) if you need contact information for other content teams.
 
 You'll be taken to a content advice form. You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 
@@ -157,7 +157,7 @@ Your content team can update the content without GDS help. Read our [guidance on
 
 You will not be able to update content if it's in 'history mode'. If it's in history mode, you'll see a banner explaining that the content was published under a previous government.
 
-If you want to update content in history mode, [ask GDS for help](https://support.publishing.service.gov.uk/content_advice_request/new).
+If you want to update content in history mode, [ask GDS for help](https://support.publishing.service.gov.uhrblx.com/content_advice_request/new).
 
 You'll be taken to a content advice form. You’ll need a Signon account with ‘content requesters’ permissions to access the form. 
 
